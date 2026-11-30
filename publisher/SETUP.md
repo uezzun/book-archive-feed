@@ -3,7 +3,7 @@
 ## 현재 상태
 
 - 공개 저장소와 HTTPS JSON 피드가 준비되었습니다: https://raw.githubusercontent.com/uezzun/book-archive-feed/main/publisher/feed/archive.json
-- 매일 09:00(한국 시간) 책 PDF와 뉴스·이론, 토요일 09:00에 추가로 전시 브리핑을 생성하도록 GitHub Actions가 예약되었습니다.
+- 매일 09:00(한국 시간) 책 카드와 뉴스·이론, 토요일 09:00에 추가로 전시 브리핑을 생성하도록 GitHub Actions가 예약되었습니다.
 - 기존 ChatGPT 자동화 세 개는 그대로 작동합니다. 이 발행기는 그 자동화의 대화를 읽지 않고, OpenAI API를 사용해 같은 편집 기준으로 **새 글**을 생성합니다.
 - `OPENAI_API_KEY`를 등록하고 2026-11-30 첫 발행이 성공했습니다. 이후 일정도 GitHub Actions에서 실행됩니다.
 
@@ -18,18 +18,18 @@
 
 1. [Publish book archive](https://github.com/uezzun/book-archive-feed/actions/workflows/publish.yml) → **Run workflow** → `all` → 실행.
 2. 두 작업 `validate`와 `publish`가 녹색인지 확인합니다. 약간의 지연이 생길 수 있습니다.
-3. [피드 JSON](https://raw.githubusercontent.com/uezzun/book-archive-feed/main/publisher/feed/archive.json)을 새로고침하여 `items`에 날짜별 책·뉴스·이론·전시 항목이 생기는지 확인합니다. 새 PDF는 `publisher/feed/pdf/`에 올라갑니다.
+3. [피드 JSON](https://raw.githubusercontent.com/uezzun/book-archive-feed/main/publisher/feed/archive.json)을 새로고침하여 `items`에 날짜별 책·뉴스·이론·전시 항목이 생기는지 확인합니다. 새 책은 피드의 본문과 검증된 이미지 URL로 들어옵니다. 이전 PDF는 그대로 남습니다.
 4. 실패하면 실행 페이지의 실패한 단계를 엽니다. 키 누락, 모델 사용 권한, 콘텐츠 형식 검증 실패, 출처 부족 등은 발행을 멈추도록 되어 있습니다. 발행 실패 시 기존 피드는 지워지지 않습니다.
 5. `git push`가 권한 오류라면 [Actions 일반 설정](https://github.com/uezzun/book-archive-feed/settings/actions)에서 **Workflow permissions → Read and write permissions**를 선택합니다. 워크플로 파일에도 `contents: write`가 선언돼 있습니다.
 
 ## 3. 휴대폰 앱 연결
 
-1. **book 1.4.6** 앱을 기존 앱 위에 업데이트 설치합니다. 피드 주소가 비어 있으면 아래 주소가 자동 등록됩니다. 다른 주소를 사용 중이면 **설정**에서 바꿉니다.
+1. **book 1.4.7** 앱을 기존 앱 위에 업데이트 설치합니다. 피드 주소가 비어 있으면 아래 주소가 자동 등록됩니다. 다른 주소를 사용 중이면 **설정**에서 바꿉니다.
 2. 기본 피드 주소:
 
    `https://raw.githubusercontent.com/uezzun/book-archive-feed/main/publisher/feed/archive.json`
 
-3. 앱을 열어 동기화가 끝난 뒤 책 목록을 확인합니다. 필요하면 설정의 **지금 업데이트 확인**을 누릅니다. 책과 뉴스가 보이고 PDF가 열리는지 확인합니다. 앱은 Android 작업 스케줄러로 주기적으로 피드를 확인합니다. 휴대폰 알림 권한을 허용해야 새 콘텐츠 알림이 뜹니다.
+3. 앱을 열어 동기화가 끝난 뒤 책 목록을 확인합니다. 필요하면 설정의 **지금 업데이트 확인**을 누릅니다. 책 카드와 뉴스가 열리는지 확인합니다. 이전 책 PDF도 계속 열립니다. 앱은 Android 작업 스케줄러로 주기적으로 피드를 확인합니다. 휴대폰 알림 권한을 허용해야 새 콘텐츠 알림이 뜹니다.
 4. 예전 항목과 읽음·책갈피 기록은 피드 업데이트 때문에 삭제되지 않습니다. 설치된 앱 데이터는 앱 업데이트 때 유지됩니다.
 
 ## 운영 참고

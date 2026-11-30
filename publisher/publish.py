@@ -21,7 +21,7 @@ FONT_URL = "https://raw.githubusercontent.com/orioncactus/pretendard/main/packag
 BASE = "https://raw.githubusercontent.com/uezzun/book-archive-feed/main/publisher/feed/"
 TODAY = datetime.now(ZoneInfo("Asia/Seoul")).date()
 MODEL = os.getenv("OPENAI_MODEL", "gpt-6.2-sol")
-INTERESTS = "35mm 도자 도판, 유약 표면의 우연성, AI 유사도 배열, 펜플로터 잉크 번짐, 조이트로프, 생성 시스템"
+INTERESTS = "유약의 우연성, 생성 시스템, 도자 표면 영상, AI 배열, 조이트로프, 영상 역사와 이론, 디지털 LED 스크린 원리, 화면 기술, 예술철학, 랜덤과 우연성"
 
 def txt(v, name, length=5):
     if not isinstance(v, str) or len(v.strip()) < length:
@@ -36,8 +36,16 @@ def url(v, name):
 def sections(raw, name, count):
     if not isinstance(raw, list) or len(raw) < count:
         raise ValueError(f"{name}: 섹션 부족")
-    return [{"title": txt(s.get("title"), name + ".title", 2),
-             "body": txt(s.get("body"), name + ".body", 80)} for s in raw]
+    result = []
+    for s in raw:
+        item = {"title": txt(s.get("title"), name + ".title", 2),
+                "body": txt(s.get("body"), name + ".body", 80)}
+        if s.get("image"):
+            item["image"] = url(s["image"], name + ".image")
+            item["caption"] = txt(s.get("caption"), name + ".caption", 8)
+            item["image_source"] = url(s.get("image_source"), name + ".image_source")
+        result.append(item)
+    return result
 
 def ask(prompt):
     response = OpenAI().responses.create(
@@ -128,27 +136,34 @@ def book_pdf(book, item_id):
     return output
 
 def book():
+    existing = json.loads(FEED.read_text(encoding="utf-8"))["items"]
+    titles = [x.get("title", "") for x in existing if x.get("type") == "book"]
     raw = ask(
-        f"한국 날짜 {TODAY}. {INTERESTS}를 연구하는 작가를 위한 현대미술 이론서 심층 해설. "
-        "Tim Ingold Making과 Lev Manovich The Language of New Media는 최근에 다뤘으니 제외. "
-        "실제 서지·출판사/저자 출처를 웹에서 확인. 왜 골랐는지, 검증한 장과 범위, 목차별 내용, "
-        "현대미술 사례, 비판, 도자 작업 연결, 전체 요약을 정확하게. 확인하지 않은 부분은 명시. "
+        f"한국 날짜 {TODAY}. {INTERESTS}에 관한 책 중 이전 책 제목 {titles[-100:]}와 중복되지 않는 이론서 한 권을 골라라. "
+        "책의 실제 서지·출판사/저자 소개 및 확인 가능한 목차·장별 자료를 웹으로 확인. "
+        "실제 책 전체의 흐름과 핵심 주장, 특히 흥미롭고 중요한 장을 깊게 해설하라. "
+        "선정 이유와 사용자 작업 적용은 각각 짧게, 실제 목차·장별 논증·예시·비판에 분량을 집중. "
+        "전체 원문을 못 봤다면 정확히 어디까지 확인했는지 밝히고 장별 본문을 지어내지 말라. "
+        "원문에서 확인한 짧은 인용만 출처를 붙여 쓰되 저작권상 긴 인용이나 인용의 과도한 반복은 피한다. "
+        "공식 출처에서 공개한 원서 도판이나 표지를 찾았다면 이미지 주소와 출처·캡션을 제공한다. 이미지를 생성하거나 원본인 척하지 않는다. "
         'JSON {"title":"","author":"","summary":"","source":"출판사/저자 공식 HTTPS URL",'
-        '"sections":[{"title":"","body":"한국어 200자 이상"}],'
-        '"diagram_labels":["과정 1","과정 2","과정 3"]}. 섹션 6~10개.')
+        '"sections":[{"title":"","body":"충분히 자세한 한국어 해설",'
+        '"image":"검증된 실제 이미지 HTTPS 주소가 있을 때만","caption":"이미지 설명과 저작권 표기",'
+        '"image_source":"이미지 제공 기관의 공식 HTTPS 페이지"}]}. '
+        "이미지가 없는 섹션에는 image·caption·image_source 필드를 생략. "
+        "8~12개 섹션으로 모바일에서 나눠 읽는 6장 이상 분량, 마지막 섹션에 원문/출판사 링크. ")
     d = str(TODAY)
     value = {"id": "book-" + d, "type": "book", "date": d,
              "title": txt(raw.get("title"), "book.title"),
              "author": txt(raw.get("author"), "book.author", 2),
              "summary": txt(raw.get("summary"), "book.summary", 12),
              "source": url(raw.get("source"), "book.source"),
-             "sections": sections(raw.get("sections"), "book", 6),
-             "diagram_labels": raw.get("diagram_labels", [])}
-    if any(len(s["body"]) < 170 for s in value["sections"]):
-        raise ValueError("책 해설이 짧아 발행 중단")
-    book_pdf(value, value["id"])
-    value["pdf_url"] = BASE + "pdf/" + value["id"] + ".pdf"
-    value["pdf_revision"] = 2
+             "sections": sections(raw.get("sections"), "book", 8),
+             "presentation": "cards"}
+    if any(t.strip().casefold() == value["title"].strip().casefold() for t in titles):
+        raise ValueError("이미 다룬 책을 다시 선정해 발행 중단")
+    if sum(len(s["body"]) for s in value["sections"]) < 2800:
+        raise ValueError("전체 책 해설 분량이 부족해 발행 중단")
     value["original_url"] = value["source"]
     value["original_label"] = "책 원문·소개"
     return [value]
@@ -157,12 +172,18 @@ def news():
     raw = ask(
         f"한국 날짜 {TODAY}. {INTERESTS}. 지난 24~72시간 현대미술 뉴스와 이론 한국어 브리핑. "
         "뉴스 3~5건을 검색해 원 기사·날짜·출처를 확인. 확인 안 된 내용은 제외하고 건수를 억지로 "
-        "채우지 말 것. 각 기사별로 사실, 쟁점, 작업 연결을 충분히 설명. 이론 개념 한 건은 "
-        "쉬운 정의, 연구자, 작품 사례, 적용과 한계를 담을 것. 사실과 해석 구분. "
+        "채우지 말 것. 각 기사별로 사실, 근거, 맥락, 쟁점을 충분히 설명하고 사용자 작업 연결은 최대 한두 문장. "
+        "이론은 개념 하나 또는 연구자 한 명을 골라 쉬운 정의, 주요 저작·연구자, 작품 사례, 비판과 한계를 깊게 설명. "
+        "적용 제안은 짧게 하고 사실과 해석을 분명히 구분. "
+        "이미지는 실제 기관·작가·원 기사에서 공개한 것만 출처와 캡션을 붙여 제공하며 직접 생성하지 말 것. "
         'JSON {"news":[{"title":"","summary":"한 줄","source":"원 기사 HTTPS URL",'
-        '"published_date":"YYYY-MM-DD","sections":[{"title":"","body":"한국어 설명"}]}],'
+        '"published_date":"YYYY-MM-DD","sections":[{"title":"","body":"한국어 설명",'
+        '"image":"이미지를 실제로 확인한 경우에만 HTTPS URL","caption":"이미지 설명",'
+        '"image_source":"이미지의 공식 출처 HTTPS URL"}]}],'
         '"theory":{"title":"","summary":"한 줄","source":"학술 HTTPS URL",'
-        '"sections":[{"title":"","body":"한국어 설명"}]}}. 이론 섹션 4개 이상.')
+        '"sections":[{"title":"","body":"한국어 설명","image":"있으면 HTTPS URL",'
+        '"caption":"있으면 저작권 표시","image_source":"있으면 공식 HTTPS URL"}]}}. '
+        "이미지 없으면 해당 세 필드 생략. 이론 섹션 4개 이상.")
     d = str(TODAY)
     out = []
     for i, n in enumerate(raw.get("news", [])[:5], 1):
