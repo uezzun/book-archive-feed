@@ -1,0 +1,84 @@
+name: Publish book archive
+
+on:
+  schedule:
+    # 00:00 UTC = 09:00 in Seoul. GitHub can start a scheduled run late.
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'daily, weekly, or all'
+        type: choice
+        options:
+          - all
+          - daily
+          - weekly
+        default: all
+  push:
+    paths:
+      - 'publisher/publish.py'
+      - 'publisher/feed/archive.json'
+      - '.github/workflows/publish.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-book-archive
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check openai fpdf2
+      - run: python -m py_compile publisher/publish.py
+      - run: python publisher/publish.py --mode check
+
+  publish:
+    if: github.event_name != 'push'
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check openai fpdf2
+      - name: Generate and validate content
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-6.2-sol' }}
+          REQUESTED_MODE: ${{ inputs.mode }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ -z "$OPENAI_API_KEY" ]; then
+            echo "Add OPENAI_API_KEY to repository Actions secrets." >&2
+            exit 1
+          fi
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            if [ "$(TZ=Asia/Seoul date +%u)" = "6" ]; then
+              python publisher/publish.py --mode all
+            else
+              python publisher/publish.py --mode daily
+            fi
+          else
+            python publisher/publish.py --mode "$REQUESTED_MODE"
+          fi
+      - name: Publish JSON and PDF
+        run: |
+          git config user.name "book archive publisher"
+          git config user.email "actions@users.noreply.github.com"
+          git add publisher/feed/archive.json publisher/feed/pdf
+          if git diff --cached --quiet; then
+            echo "No new content"
+          else
+            git commit -m "Publish book archive $(TZ=Asia/Seoul date +%F)"
+            git push origin HEAD:main
+          fi
