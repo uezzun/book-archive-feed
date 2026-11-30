@@ -72,6 +72,17 @@ def book_pdf(book, item_id):
     pdf.set_margins(10, 12, 10)
     pdf.set_auto_page_break(auto=True, margin=15)
     pdf.add_font("Pretendard", fname=str(font()))
+    # The model sometimes returns Markdown citations with very long URLs.
+    # Print a short reference in the text and keep the full URL as a clickable
+    # entry on the sources page. Long unbroken URLs previously made orphan pages.
+    references = {book["source"]: 1}
+    def pdf_text(value):
+        def cite(match):
+            address = match.group(2)
+            if address not in references:
+                references[address] = len(references) + 1
+            return f"(출처 {references[address]})"
+        return re.sub(r"\[([^]]+)\]\((https://[^\s)]+)\)", cite, value)
     def page(label):
         pdf.add_page()
         pdf.set_fill_color(54, 51, 50)
@@ -88,14 +99,14 @@ def book_pdf(book, item_id):
     page(book["date"])
     line(book["title"], 21, 10)
     line(book["author"], 12)
-    line(book["summary"], 14, 8)
+    line(pdf_text(book["summary"]), 14, 8)
     page("목차")
     for i, s in enumerate(book["sections"], 1):
         line(f"{i:02d}  {s['title']}", 11)
     for i, s in enumerate(book["sections"], 1):
         page(f"{i:02d}  /  {book['date']}")
         line(s["title"], 18, 9)
-        line(s["body"], 12, 7.5)
+        line(pdf_text(s["body"]), 12, 7.5)
         if i == 1 and pdf.get_y() < 125:
             for label in book.get("diagram_labels", [])[:4]:
                 pdf.set_draw_color(162, 161, 149)
@@ -104,8 +115,15 @@ def book_pdf(book, item_id):
                 pdf.set_xy(16, y + 2)
                 line(label, 10, 5)
     page("출처")
-    line(book["source"], 9, 5)
-    line("원서와 공식 출처를 함께 확인하세요. 도식은 이해를 돕기 위해 새로 그린 것입니다.", 11)
+    line("아래 출처 이름을 누르면 원문이 열립니다.", 11)
+    for address, number in references.items():
+        if pdf.get_y() > 167:
+            page("출처 · 계속")
+        domain = urlsplit(address).netloc.removeprefix("www.")
+        pdf.set_font("Pretendard", size=10)
+        pdf.cell(0, 8, f"{number:02d}  {domain}  ↗", link=address)
+        pdf.ln(9)
+    line("확인 범위와 추론은 해설 본문에 표시했습니다.", 10)
     pdf.output(str(output))
     return output
 
@@ -130,6 +148,7 @@ def book():
         raise ValueError("책 해설이 짧아 발행 중단")
     book_pdf(value, value["id"])
     value["pdf_url"] = BASE + "pdf/" + value["id"] + ".pdf"
+    value["pdf_revision"] = 2
     value["original_url"] = value["source"]
     value["original_label"] = "책 원문·소개"
     return [value]
