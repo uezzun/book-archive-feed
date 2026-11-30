@@ -1,1 +1,380 @@
-{"items":[]}
+{
+  "items": [
+    {
+      "id": "book-2026-11-30",
+      "type": "book",
+      "date": "2026-11-30",
+      "title": "Metacreation: Art and Artificial Life",
+      "author": "Mitchell Whitelaw",
+      "summary": "완성된 이미지를 만드는 일과 이미지가 생겨나는 조건을 만드는 일은 어떻게 다른가? 휘틀로는 1990년대 인공생명 예술을 인공 진화, 상호작용 환경, 로봇과 물리적 장치, 추상적 형태 생성이라는 네 갈래로 살핀 뒤, 생명과 자율성에 관한 문화적 전제와 창발의 의미를 검토한다. 35mm 도판 작업에 적용하면 유약과 잉크는 표면을 만들고, AI는 기록된 표면의 관계를 재배열하며, 조이트로프는 그 배열을 지각되는 시간으로 바꾼다. 이 셋을 모두 ‘생성’으로 뭉뚱그리지 않고 각 단계가 실제로 무엇을 만드는지 구별하는 데 이 책의 가치가 있다. ([mitpress.mit.edu](https://mitpress.mit.edu/9780262232340/metacreation/?utm_source=openai))",
+      "source": "https://mitpress.mit.edu/9780262232340/metacreation/",
+      "sections": [
+        {
+          "title": "선정 이유와 검증 범위",
+          "body": "The MIT Press 공식 서지에서 초판 하드커버(2004년 2월 27일, ISBN 9780262232340)와 페이퍼백(2006년 2월 17일, ISBN 9780262731768)을 확인했다. 출판사 표기는 두 판 모두 296쪽이다. 아래 장별 쪽수는 초판 목차의 시작 쪽이며, 1–7장의 목차와 각 장에서 해설하는 대목을 온라인 초판 전사본에서 대조했다. 전사본은 출판사 제공본이 아니며, 전 장을 통독하거나 도판·주석·색인·부록 링크 및 두 판의 본문 일치 여부를 확인한 것은 아니다. 선정 이유는 결과에 대한 통제를 일부 넘겨주는 일을 작가의 퇴장으로 보지 않고, 무엇을 정하고 무엇을 열어 둘지 설계하는 일로 읽을 수 있기 때문이다. 현대미술 비교 사례는 책의 본문 사례와 구분했다. ([mitpress.mit.edu](https://mitpress.mit.edu/9780262232340/metacreation/?utm_source=openai))"
+        },
+        {
+          "title": "1장 Introduction — 결과가 아니라 결과를 낳는 조건, 1쪽",
+          "body": "서두에서 휘틀로는 스스로 움직이거나 반응하는 듯한 작품을 제시한 뒤, 그렇게 보이는 자율성이 작가의 의지를 포기한 결과인지, 오히려 그 의지를 실현하는 방식인지 묻는다. 인공생명 기술을 차용한 작품은 과학적 시연에 그치지 않는다. 무엇을 보고 우리가 ‘살아 있는 것 같다’고 판단하는지까지 문제 삼는다. 도판 작업으로 옮기면 ‘어떤 무늬를 그릴까’와 ‘어떤 조건에서 내가 그리지 않은 무늬가 생길까’를 구별하게 된다. 35mm라는 규격은 차이를 없애는 틀이 아니라 표면의 차이를 비교하게 하는 공통 조건이다. 규격, 채택 기준, 전시 순서는 작가가 정하고 세부 무늬는 미리 확정하지 않는다는 식으로 개입의 경계를 기술할 수 있다. ([scribd.com](https://www.scribd.com/document/457456974/Whitelaw-Mitchell-Metacreation-Art-and-Artificial-Life))"
+        },
+        {
+          "title": "2장 Breeders — 선택이 다음 변이를 바꿀 때, 24쪽",
+          "body": "이 장에서 인공 진화는 이미지를 무작위로 많이 만드는 기술에 그치지 않는다. 칼 심스의 《Genetic Images》(1993)에서 관객은 마음에 드는 이미지 앞의 센서에 서고, 선택된 이미지가 다음 세대의 출발점이 된다. 관객은 개별 형태를 직접 그리지 않지만 이후에 탐색할 가능성의 범위를 바꾼다. 반면 이미 구운 도판 사진을 AI 유사도에 따라 정렬하는 일은 그 자체로 진화가 아니라 기존 표본의 편집이다. 그 차이를 작업에 활용하려면 한 회차에서는 배열을 그대로 전시하고, 다른 회차에서는 배열에서 발견한 인접쌍을 다음 도판군의 제작 조건에 반영해 보라. 두 번째 경우에만 앞선 선택이 이후 표면의 생산에 되먹임된다. ([scribd.com](https://www.scribd.com/document/457456974/Whitelaw-Mitchell-Metacreation-Art-and-Artificial-Life))"
+        },
+        {
+          "title": "3장 Cybernatures — 관객은 무엇을 바꿀 수 있는가, 62쪽",
+          "body": "크리스타 조머러와 로랑 미뇨노의 《Interactive Plant Growing》에서 관객이 실제 식물과 접촉하면 화면 속 가상 식물의 성장이 달라진다. 휘틀로가 살피는 것은 자연을 닮은 이미지뿐 아니라 실제 식물, 관객의 몸, 계산 환경을 잇는 인터페이스다. 도판 조이트로프에서도 관객이 손잡이를 돌려 속도만 바꾸는 경우와, 관객의 선택이 다음 회전의 프레임 순서까지 바꾸는 경우를 나눠 보라. 전자는 같은 배열을 다른 속도로 보는 일이고, 후자는 배열 자체를 바꾸는 일이다. 어느 쪽이 더 발전된 형식인지를 묻기보다, 작품이 관객에게 표면을 낱낱이 비교하게 할지, 아니면 다음 배열의 편집에 참여하게 할지를 먼저 정하는 편이 유용하다. ([scribd.com](https://www.scribd.com/document/457456974/Whitelaw-Mitchell-Metacreation-Art-and-Artificial-Life))"
+        },
+        {
+          "title": "4장 Hardware — 명령과 물리적 결과 사이, 102쪽",
+          "body": "이 장은 화면에 생명체를 재현하는 문제에서 벗어나, 물리적 공간에서 관객과 마주치는 장치가 어떻게 행위 주체처럼 보이는지 살핀다. 확인한 대목에서 사이먼 페니의 《Petit Mal》은 관객이 장치에 감각이나 의도를 읽어 넣는 문제를 드러낸다. 펜플로터는 이 로봇과 같은 종류의 자율적 장치일 필요가 없다. 오히려 동일한 경로 명령을 주고 지지체만 바꿔 그린 뒤, 명령 경로와 실제 잉크 가장자리를 나란히 놓으면 무엇이 코드에서 왔고 무엇이 접촉에서 생겼는지 비교할 수 있다. 책 밖의 비교 사례로, 리시아 허의 2024년 작업 《I’d like to talk to the Press.》는 플로터와 혼합 수성 매체를 함께 사용한다. 코드가 경로를 정한다고 해서 화면에 남을 물질적 결과까지 모두 정해지는 것은 아니라는 점에서 참고할 만하다. ([mitpress.mit.edu](https://mitpress.mit.edu/9780262232340/metacreation/?utm_source=openai))"
+        },
+        {
+          "title": "5장 Abstract Machines — 닮은꼴이 아니라 형태가 생기는 법, 146쪽",
+          "body": "이 장에서 생명체를 닮게 만드는 일은 필수가 아니다. 에르빈 드리선스와 마리아 페르스타펀의 《Ima Traveller》를 다루는 대목에서는 셀룰러 오토마타의 고정 격자를 그대로 쓰기보다 셀이 계속 분할되도록 바꾼 규칙이 중요하다. 관객이 보는 것은 생명체의 초상보다는 형태가 계속 생겨나는 과정이다. 도판에서는 예컨대 프레임마다 표면의 경계가 옆 프레임의 어디에 이어질지를 정하는 배열 규칙을 만들 수 있다. 다만 유약 얼룩이 계산 결과와 닮았다고 해서 둘이 같은 원리로 생겼다고 결론 내려서는 안 된다. 유약은 실물 표면을 만드는 과정이고, 배열 규칙은 그 표면들을 이어서 또 다른 형태를 보게 하는 과정이다. 둘의 차이를 유지할 때 비교가 더 흥미롭다. ([scribd.com](https://www.scribd.com/document/457456974/Whitelaw-Mitchell-Metacreation-Art-and-Artificial-Life))"
+        },
+        {
+          "title": "6장 Theorizing A-Life, Art, and Culture — 누가 유사성의 기준을 정하는가, 180쪽",
+          "body": "확인한 대목에서 휘틀로는 N. 캐서린 헤일스와 스테판 헬름라이히를 통해, 인공생명 모델이 생명을 중립적으로 옮겨 놓기보다 생명에 대한 기존의 이야기와 가치관을 설계 안에 들일 수 있음을 검토한다. 이를 AI 배열에 적용하는 것은 이 해설의 확장이다. 모델이 두 도판을 가깝게 놓았다고 해서 유약 자체가 비슷하다는 뜻은 아니다. 촬영 조명의 반사, 배경, 색조가 배열을 좌우했을 가능성도 있다. 같은 도판군을 조명과 배경을 통일해 다시 찍고, 모델 배열과 작가가 표면 경계를 기준으로 만든 배열을 비교해 보라. 책 밖의 사례로 레픽 아나돌의 《Unsupervised》는 MoMA 자료를 분류·배열하는 단계와 새 영상을 생성하는 단계를 함께 사용한다. 이 사례는 두 단계가 연결될 수 있음을 보여 주지만, 둘이 같은 작업임을 뜻하지는 않는다. ([scribd.com](https://www.scribd.com/document/457456974/Whitelaw-Mitchell-Metacreation-Art-and-Artificial-Life))"
+        },
+        {
+          "title": "7장 Emergence — 표면의 우연과 관객의 발견, 206쪽",
+          "body": "후반부에서 휘틀로는 피터 캐리아니의 논의를 빌려, 시스템의 행동이 관찰자가 갖고 있던 설명 모델에서 벗어나는 경험에 주목한다. 작품은 유한한 장치로 만들어져도 관객과 해석을 만나는 과정에서는 그 장치만으로 예측할 수 없는 효과를 낳는다는 것이다. 따라서 예상 못 한 유약 자국 하나, 여러 도판에 걸쳐 보이는 패턴, 회전 중 관객이 발견한 움직임을 모두 같은 의미의 ‘창발’이라고 부르지 않는 편이 정확하다. 책 밖의 비교 사례인 맷 콜리쇼의 《All Things Fall》(2014)은 모터와 LED를 사용한 조이트로프다. 이 작품을 도판에 연결할 때 핵심은 새 물체가 계속 생산되는 것이 아니라, 배열된 물체가 정지 상태에서는 보이지 않던 움직임을 지각하게 한다는 점이다. ([scribd.com](https://www.scribd.com/document/457456974/Whitelaw-Mitchell-Metacreation-Art-and-Artificial-Life))"
+        },
+        {
+          "title": "비판 — 자율성이라는 말이 지워 버리는 것",
+          "body": "이 책의 강점은 자율성을 작품의 신비로 남겨 두지 않고, 그것이 어떤 설계와 관람 조건에서 성립하는지 묻는 데 있다. 다만 2004년의 인공생명 예술을 중심으로 세운 분류를 오늘날의 AI 유사도 모델이나 도자 공정에 그대로 적용할 수는 없다. 도판이 ‘스스로 생성됐다’는 설명만으로는 배치 위치를 정한 사람, 버릴 표본을 고른 사람, 촬영과 보정을 한 사람의 판단이 보이지 않는다. 반대로 이 책을 물질을 무시하는 이론으로 읽는 것도 부정확하다. 4장은 물리 공간의 행위를 다루고, 저자는 별도의 2015년 논문에서 《Accretor》의 제작 가능성이 계산 규칙에 거꾸로 제약을 준다고 분석한다. 그 후속 논문을 도자에 적용하면, 소성 후 수축이나 장착 공차 때문에 배열 규칙을 바꿔야 하는 순간도 시스템 설계의 일부가 된다. ([mitpress.mit.edu](https://mitpress.mit.edu/9780262232340/metacreation/?utm_source=openai))"
+        },
+        {
+          "title": "종합 — 같은 35mm 도판군으로 세 가지 시간 만들기",
+          "body": "실천 제안은 도판군 하나를 세 번 배열하는 것이다. 먼저 도판마다 ID를 붙이고 제작 순서, 소성 배치, 채택·탈락 여부를 기록한다. 같은 도판을 ① 제작 순서, ② 모델이 판단한 시각적 유사도 순서, ③ 작가가 표면 경계의 연속성을 기준으로 고른 순서로 놓는다. 플로터로 각 배열의 연결선을 동일한 조건에서 그려 번짐은 별도로 기록하고, 조이트로프에서는 회전 조건을 같게 한 채 순서만 바꿔 무엇이 이어지고 어디에서 루프가 끊겨 보이는지 비교한다. 전시에서는 실물 도판, 연결선, 회전 영상을 나란히 두면 관객이 차이의 출처를 추적할 수 있다. 책 전체를 이 작업의 언어로 요약하면, 생성 시스템을 설계한다는 것은 모든 결과를 통제하거나 우연에 맡기는 것이 아니라, 어느 단계에 무엇을 맡겼고 그 결과를 누가 다시 선택하는지 드러내는 일이다. ([mitpress.mit.edu](https://mitpress.mit.edu/9780262232340/metacreation/?utm_source=openai))"
+        }
+      ],
+      "diagram_labels": [
+        "물질 변이 — 35mm 도판의 유약 표면과 플로터 잉크 기록",
+        "관계 편집 — 제작 순서·AI 유사도·작가 배열 비교",
+        "시간 변환 — 조이트로프에서 연속성과 끊김 관찰"
+      ],
+      "pdf_url": "https://raw.githubusercontent.com/uezzun/book-archive-feed/main/publisher/feed/pdf/book-2026-11-30.pdf",
+      "original_url": "https://mitpress.mit.edu/9780262232340/metacreation/",
+      "original_label": "책 원문·소개"
+    },
+    {
+      "id": "news-2026-11-30-01",
+      "type": "news",
+      "date": "2026-11-30",
+      "title": "브뤼셀 카날 미술관 개관: 시간이 지나며 형태를 잃는 인권선언",
+      "summary": "옛 시트로엥 정비소에 문을 연 카날에서 바누 젠네토을루가 세계인권선언 30개 조항을 서서히 수축하는 풍선 설치로 제시했다.",
+      "source": "https://www.lemonde.fr/en/culture/article/2026/11/28/after-multiple-setbacks-brussels-kanal-museum-finally-opens-in-partnership-with-paris-s-centre-pompidou_6790786_30.html",
+      "published_date": "2026-11-28",
+      "sections": [
+        {
+          "title": "확인된 사실",
+          "body": "르몽드에 따르면 파리 퐁피두센터와 협력하는 브뤼셀의 카날은 11월 28일 일반에 개방됐다. 개관작 《right?》에서 바누 젠네토을루는 세계인권선언의 30개 조항을 각각 금색 글자 풍선 묶음으로 제시한다. 카날은 작가가 30개 조항을 한자리에 모은 것은 이번이 처음이라고 밝혔다. 풍선은 전시 중 서서히 공기가 빠지며 글자 형태가 변한다. ([lemonde.fr](https://www.lemonde.fr/en/culture/article/2026/11/28/after-multiple-setbacks-brussels-kanal-museum-finally-opens-in-partnership-with-paris-s-centre-pompidou_6790786_30.html))"
+        },
+        {
+          "title": "쟁점 — 해석",
+          "body": "풍선의 변형은 장식적 우연이 아니다. 카날의 설명에서 글자가 읽기 어려워지는 과정은 권리가 선언만으로 유지되지 않는다는 문제와 연결된다. 형식적으로 보면 작가는 초기 상태와 변화의 방향을 정하지만, 관객이 어느 상태를 마주할지는 방문 시점에 맡긴다. ([kanal.brussels](https://kanal.brussels/en/calendar/banu-cennetoglu?utm_source=openai))"
+        },
+        {
+          "title": "작업 연결 — 제안",
+          "body": "작품의 정치적 의미를 빌리기보다, 물질 변화가 읽는 순서를 바꾸는 구조를 참고할 만하다. 같은 펜플로터 경로를 여러 번 출력해 건조 전후의 번짐 경계를 기록하고, 선이 또렷한 프레임부터 경계가 흐려진 프레임까지 조이트로프에 배치해 보라. 첫 프레임과 마지막 프레임의 이음새를 일부러 남기면, 회전이 실제로 되돌릴 수 없는 변화를 어떻게 반복 가능한 이미지로 바꾸는지 드러난다."
+        }
+      ]
+    },
+    {
+      "id": "news-2026-11-30-02",
+      "type": "news",
+      "date": "2026-11-30",
+      "title": "아니나 메이저의 《The Sacred Mangrove》: 야자 잎을 엮는 기술을 점토로 옮기다",
+      "summary": "CULTURED의 마이애미 아트위크 프리뷰는 바하마의 엮기 기술을 대형 도자 설치로 전환한 메이저의 전시를 조명했다.",
+      "source": "https://culturedmag.com/article/2026/11/28/art-miami-art-week-exhibitions-galleries/",
+      "published_date": "2026-11-28",
+      "sections": [
+        {
+          "title": "확인된 사실",
+          "body": "CULTURED의 이사벨라 번스타인은 페레즈 아트 뮤지엄 마이애미에서 진행 중인 아니나 메이저의 개인전을 소개했다. 메이저는 할머니에게 배운 바하마의 야자 잎 엮기 방식을 점토 띠에 적용한다. 전시에는 대형 도자 조각과 병을 매단 나무 형태, 잘게 부순 조개껍데기가 함께 놓인다. 11월 28일은 기사 발행일이며, 전시 개막일은 미술관 발표 기준 10월 1일이다. ([culturedmag.com](https://culturedmag.com/article/2026/11/28/art-miami-art-week-exhibitions-galleries/))"
+        },
+        {
+          "title": "쟁점 — 해석",
+          "body": "이 작업에서 엮기는 완성된 표면의 무늬만이 아니라 몸으로 배워 전해 온 기술이다. 야자 잎 대신 점토를 썼다는 사실은 어떤 형태가 닮았는지뿐 아니라, 재료가 바뀌어도 어떤 동작과 지식이 남는지를 묻게 한다. 표면의 유사도만으로 작품을 읽으면 할머니에게서 이어받은 기술과 생계의 맥락이 빠진다. ([culturedmag.com](https://culturedmag.com/article/2026/11/28/art-miami-art-week-exhibitions-galleries/))"
+        },
+        {
+          "title": "작업 연결 — 제안",
+          "body": "35mm 도자 도판을 두 방식으로 배열해 보라. 하나는 표준 조명에서 촬영한 이미지의 AI 유사도 순서, 다른 하나는 시유 동작과 소성 배치 등 제작 기록에 따른 순서다. 두 배열에서 이웃이 달라지는 도판을 나란히 보여주면, 비슷해 보이는 표면이 같은 공정을 뜻하지 않고 같은 공정도 다른 표면을 낳을 수 있다는 점을 작품 안에서 검토할 수 있다."
+        }
+      ]
+    },
+    {
+      "id": "news-2026-11-30-03",
+      "type": "news",
+      "date": "2026-11-30",
+      "title": "아트바젤 ‘Zero 10’ 프리뷰: 감옥에서 발견된 드로잉을 AI와 브라운관으로 다시 보여주기",
+      "summary": "The Circuit Report는 아비 셰후의 작업을 통해 AI가 덧붙인 이미지와 역사적 기록을 어떻게 구분해 보여줄지 살폈다.",
+      "source": "https://thecircuitreport.com/articles/karen-archey-zero-10-abi-shehu-jon-rafman-2026/",
+      "published_date": "2026-11-29",
+      "sections": [
+        {
+          "title": "확인된 사실",
+          "body": "The Circuit Report의 데이비드 슈스터먼은 11월 29일 아트바젤 마이애미비치의 디지털 섹션 ‘Zero 10’을 예고했다. 큐레이터 캐런 아키의 공식 인터뷰에 따르면 아비 셰후는 알바니아의 한 감옥에서 발견된 드로잉을 AI로 보완하고 그 결과를 브라운관(CRT) 모니터에 제시한다. 아트바젤 공식 프로그램에서 확인되는 일반 공개 일정은 12월 4~6일이므로, 이 기사는 개막 후 관람기가 아니다. ([thecircuitreport.com](https://thecircuitreport.com/articles/karen-archey-zero-10-abi-shehu-jon-rafman-2026/?utm_source=openai))"
+        },
+        {
+          "title": "쟁점 — 해석",
+          "body": "AI가 덧붙인 부분이 원본과 매끄럽게 이어질수록 관객은 그 부분까지 실제 기록으로 받아들이기 쉽다. 브라운관도 중립적인 출력 장치가 아니다. 화면의 물성이 과거의 기록을 보고 있다는 인상을 강화할 수 있기 때문이다. 핵심은 AI 개입을 없애는 것이 아니라, 관객이 기록과 개입을 구분할 단서를 어디에 둘 것인가다. ([thecircuitreport.com](https://thecircuitreport.com/articles/karen-archey-zero-10-abi-shehu-jon-rafman-2026/?utm_source=openai))"
+        },
+        {
+          "title": "작업 연결 — 제안",
+          "body": "AI가 도판 이미지를 새로 생성하지 않고 순서만 정한다면, 그 차이를 전시에서 명시하라. 도판 번호, 모델이 제안한 순서, 작가가 수정한 위치를 함께 남기고, 같은 도판으로 AI 배열과 제작 순서 배열을 각각 회전시켜 보라. 정지 상태에서는 닮았던 표면이 조이트로프에서 반드시 부드러운 움직임을 만드는지, 아니면 특정 전환에서 튀는지 비교할 수 있다."
+        }
+      ]
+    },
+    {
+      "id": "theory-2026-11-30",
+      "type": "news",
+      "date": "2026-11-30",
+      "title": "생성예술에서의 부분적 자율성 — 필립 갤런터",
+      "summary": "생성예술은 작가가 결과를 전부 미리 정하는 대신, 규칙을 만들고 결과의 일부를 시스템에 맡기는 제작 방식이다.",
+      "source": "https://philipgalanter.com/downloads/ga2003_paper.pdf",
+      "sections": [
+        {
+          "title": "쉬운 정의",
+          "body": "작가가 모든 선을 직접 정하지 않고, 정해 둔 조건 안에서 규칙·기계·프로그램이 결과의 일부를 결정하게 하는 방식이다. AI나 무작위 수는 필수가 아니다. 예를 들어 도판의 치수와 시유 조건은 작가가 정하되, 소성 뒤 생긴 표면 차이가 다음 배열을 실제로 바꾸도록 설계할 수 있다. ([philipgalanter.com](https://philipgalanter.com/downloads/ga2003_paper.pdf))"
+        },
+        {
+          "title": "연구자와 핵심 구분",
+          "body": "필립 갤런터(Philip Galanter)는 2003년 논문 《What Is Generative Art?》에서 작가가 가동한 시스템이 어느 정도 자율적으로 완성작에 기여하는지를 기준으로 삼았다. 이 정의는 작품이 어떻게 만들어졌는지를 설명하지, 그 작품이 무엇을 뜻하는지나 얼마나 뛰어난지를 판정하지 않는다. 그는 복잡성을 논하면서도 단순히 무작위성을 늘리는 것과 질서와 변이가 함께 작동하는 것을 구분했다. ([philipgalanter.com](https://philipgalanter.com/downloads/ga2003_paper.pdf))"
+        },
+        {
+          "title": "작품 사례 — 게오르크 네스의 《Schotter》",
+          "body": "스팔터 디지털 컬렉션은 소장본을 1968년 잉크 플로터 드로잉으로 기록한다. 화면 상단의 사각형은 격자에 가깝게 놓이지만, 아래로 갈수록 위치와 각도의 편차가 커진다. 이 사례에서 작가가 정한 것은 사각형이 하나씩 놓일 정확한 모양이 아니라, 격자를 유지하면서 어긋남의 폭을 점차 키우는 규칙이다. ([spalterdigital.com](https://spalterdigital.com/artworks/953))"
+        },
+        {
+          "title": "작업 적용 — 세 단계로 나눠 비교하기",
+          "body": "첫째, 35mm 도판의 촬영 조건을 고정해 유약 표면의 변이를 기록한다. 둘째, 같은 사진 묶음으로 제작 순서와 AI 유사도 순서를 각각 만들고, 마지막과 첫 도판도 서로 이웃한다는 조건을 넣어 원형 배열을 비교한다. 셋째, 같은 경로를 반복 출력한 펜플로터의 번짐을 별도 시퀀스로 만들어 같은 회전 속도에서 본다. 한 번에 한 조건만 바꾸면 연속감이 표면의 우연성, 배열 규칙, 잉크 번짐 중 어디에서 생겼는지 비교하기 쉽다."
+        },
+        {
+          "title": "한계 — 자율성이 판단을 대신하지 않는다",
+          "body": "AI 유사도는 선택한 사진, 조명, 모델이 포착한 닮음이지 유약의 물성을 그대로 재는 값이 아니다. 또 우연히 생긴 자국을 작가가 사후에 골랐다는 사실만으로 그 자국이 배열을 결정했다고 말할 수는 없다. 어떤 차이를 입력으로 삼았는지, 시스템이 무엇을 정했는지, 작가가 어디서 순서를 바꿨는지를 나눠 기록해야 한다. 갤런터의 틀은 이 권한 배분을 설명하는 데 유용하지만 작품의 미적 성취까지 보증하지는 않는다. ([philipgalanter.com](https://philipgalanter.com/downloads/ga2003_paper.pdf))"
+        }
+      ]
+    },
+    {
+      "id": "weekly-2026-11-30",
+      "type": "exhibition",
+      "date": "2026-11-30",
+      "title": "주간 주요 전시",
+      "summary": "이번 주 눈여겨볼 전시",
+      "source": "https://artndesign.ewha.ac.kr/events-news/2026%ED%95%99%EB%85%84%EB%8F%84-%EC%A1%B0%ED%98%95%EC%98%88%EC%88%A0%EB%8C%80%ED%95%99-%EC%A1%B8%EC%97%85%EC%9E%91%ED%92%88%E5%B1%95-%EA%B0%9C%EC%B5%9C/",
+      "sections": [
+        {
+          "title": "2026학년도 이화여자대학교 조형예술대학 졸업작품展",
+          "body": "심채현 등 도자예술·동양화·서양화·조소·섬유예술 전공 졸업생 · 이화여자대학교 조형예술관 A동 2층 이화아트센터 (서울)\n2026-11-24 ~ 2026-12-02\n12월 2일 종료 전에 도자예술 구역의 소형 격자 설치를 보면 35mm 도판을 벽면 배열로 확장할 때의 밀도와 간격을 가늠할 수 있다.\n학교 공식 사진에는 작은 사각 단위가 반복되는 벽면 설치와 흰 항아리가 함께 보인다. 가까이서는 단위 사이의 차이를, 멀리서는 격자 전체가 만드는 이미지를 비교해 볼 만하다. 공식 게시물은 이 설치의 작품명·작가·규격을 별도로 명시하지 않는다. ([artndesign.ewha.ac.kr](https://artndesign.ewha.ac.kr/events-news/2026%ED%95%99%EB%85%84%EB%8F%84-%EC%A1%B0%ED%98%95%EC%98%88%EC%88%A0%EB%8C%80%ED%95%99-%EC%A1%B8%EC%97%85%EC%9E%91%ED%92%88%E5%B1%95-%EA%B0%9C%EC%B5%9C/))\n공식 출처: https://artndesign.ewha.ac.kr/events-news/2026%ED%95%99%EB%85%84%EB%8F%84-%EC%A1%B0%ED%98%95%EC%98%88%EC%88%A0%EB%8C%80%ED%95%99-%EC%A1%B8%EC%97%85%EC%9E%91%ED%92%88%E5%B1%95-%EA%B0%9C%EC%B5%9C/"
+        },
+        {
+          "title": "불 이후의 감각, 기억의 온도",
+          "body": "김은식, 손미선 · 인사아트센터 2층 충북갤러리 서울관 (서울)\n2026-11-25 ~ 2026-12-07\n유약의 흐름과 가마 안의 편차를 결함이 아니라 표면을 만드는 변수로 보고 싶다면 서울에서 가장 직접적인 선택이다.\n김은식의 〈귀얄분청 물항아리〉와 〈이라보 찻사발〉에서 손이 남긴 붓 자국과 불길·재·온도 차가 남긴 표면을 비교해 보자. 손미선의 〈숲의 기억1〉과 〈썰매타기〉는 같은 재료가 생명의 형상과 개인적 기억을 담는 다른 방식을 보여준다. ([cbartgallery.com](https://www.cbartgallery.com/cbart/selectExbiWebView.do?exbiNo=199&fcltyNo=12&key=791&pageIndex=1&pageUnit=10&searchCnd=all&searchExbiSttus=PREARNGE))\n공식 출처: https://www.cbartgallery.com/cbart/selectExbiWebView.do?exbiNo=199&fcltyNo=12&key=791&pageIndex=1&pageUnit=10&searchCnd=all&searchExbiSttus=PREARNGE"
+        },
+        {
+          "title": "언폴드엑스 2026 《리얼리티 체크(Reality Check)》",
+          "body": "레이철 매클린, 바르바라 & 마르, 이진, 문소현 등 · 문화역서울284 (서울)\n2026-11-26 ~ 2026-12-09\n시각적 유사성이 진짜라는 판단으로 바뀌는 순간을 딥페이크 영상과 물리적 탐색 장치로 비교할 수 있다.\n레이철 매클린의 〈DUCK〉은 합성된 얼굴과 목소리로 이미지의 신뢰를 흔든다. 바르바라 & 마르의 〈건초더미에서 바늘 찾기〉는 로봇 팔이 실제 건초에서 바늘을 찾는 과정을 보여주며, 탐색 규칙과 물리적 우연이 어디서 만나는지 드러낸다. ([seoul284.org](https://seoul284.org/program/view/category/319/state/5/menu/328?idx=379))\n공식 출처: https://seoul284.org/program/view/category/319/state/5/menu/328?idx=379"
+        },
+        {
+          "title": "포토 디스커버리 프로젝트 《기계적 시선: 접촉하여 보기》",
+          "body": "김영경 · 서울시립 사진미술관 1층 로비 (서울)\n2026-10-28 ~ 2026-12-20\n도판 표면을 촬영해 유사도순으로 배열할 때, 측정 방식과 배열 방식이 각각 무엇을 드러내고 지우는지 생각하게 한다.\n〈유령풍경 1-12〉는 기계가 감지한 표면을 대형 이미지로 펼치고, 아카이브 캐비닛 〈다른 표 위에서〉는 열리는 서랍에 따라 보이는 이미지의 조합이 달라진다. 두 작업을 함께 보면 표면을 기록하는 규칙과 기록을 보여주는 규칙을 구분해 볼 수 있다. ([sema.seoul.go.kr](https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597041))\n공식 출처: https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597041"
+        },
+        {
+          "title": "송수련컬렉션 기증기획전 《관조―추상》",
+          "body": "송수련 · 서울시립미술관 서소문본관 2층 가나아트컬렉션 전시실 (서울)\n2026-12-17 ~ 2027-03-21\n펜플로터 없이도 한지 위 먹의 농담과 점·선의 중첩을 보며, 잉크 번짐을 작업 규칙에 어떻게 포함할지 생각해 볼 수 있다.\n한지와 먹으로 점과 선을 반복하고 겹친 기증작이 중심이다. 전시는 작업을 연대기적 발전으로 보지 않고 ‘추상의 모색’, ‘관조의 조형’, ‘시간의 축적’, ‘비움의 흔적’이라는 네 관점에서 교차해 읽는다. ([sema.seoul.go.kr](https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616))\n공식 출처: https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616"
+        },
+        {
+          "title": "Jeffrey Shaw: be that as it was\\is",
+          "body": "제프리 쇼 · 쑤저우 현대미술관 8관·1관 (쑤저우)\n2026-12-05 ~ 2027-03-07\n이미지 순서를 미리 고정하는 대신 관객의 움직임이 다음 장면을 결정하게 하는 설치를 구상할 때 유용하다.\n신작 〈Legible City Suzhou〉는 쑤저우의 지역 서사를 관객이 탐색하는 디지털 공간에 넣는다. 초기작을 재구성한 〈Points of View〉와 함께 보면, 관객에게 어떤 조작권을 주느냐에 따라 같은 공간에서도 장면의 순서와 해석이 달라지는 방식이 보인다. ([oaf.cc](https://www.oaf.cc/bethatasitwasis/))\n공식 출처: https://www.oaf.cc/bethatasitwasis/"
+        },
+        {
+          "title": "Agentic Constellations. Cartography of the Hidden",
+          "body": "다니엘 하이스, 마르크 쉬체 · EnBW 그룹 본사 로비 (카를스루에)\n2026-10-23 ~ 2027-02-07\nAI 유사도 배열을 고정된 순위표가 아니라 새 입력이 들어올 때 관계를 다시 그리는 시스템으로 생각하게 한다.\n〈Agentic Constellations〉의 네트워크·지도·도표는 새 정보가 들어올 때 연결과 가설을 다시 평가해 바뀐다. 이미지 유사도 정렬 자체를 전시하는 것은 아니지만, 모델이 제안한 연결을 누가 해석하고 검증할지 묻는다는 점에서 좋은 비교 대상이다. ([zkm.de](https://zkm.de/en/2026/10/agentic-constellations-cartography-of-the-hidden))\n공식 출처: https://zkm.de/en/2026/10/agentic-constellations-cartography-of-the-hidden"
+        },
+        {
+          "title": "Hidden Worlds: The Films of LAIKA",
+          "body": "LAIKA 스튜디오 · 아카데미 영화박물관 3층 롤렉스 갤러리 (로스앤젤레스)\n2026-12-12 ~ 2027-09-09\n조이트로프용 도판을 구상한다면 정지된 물체의 작은 자세 차이를 어떻게 연속 동작으로 읽히게 할지 참고할 만하다.\n퍼펫과 세트, 의상, 제작 기술을 함께 보여주며 손으로 만든 물체가 디지털 기술과 결합해 움직이는 이미지가 되는 과정을 짚는다. 조이트로프 실물 전시가 아니라, 프레임마다 어떤 차이를 주어야 움직임이 성립하는지 살펴볼 비교 사례다. ([academymuseum.org](https://www.academymuseum.org/exhibitions/hidden-worlds-the-films-of-laika?utm_source=openai))\n공식 출처: https://www.academymuseum.org/exhibitions/hidden-worlds-the-films-of-laika"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-11-30-01",
+      "type": "exhibition",
+      "date": "2026-11-30",
+      "title": "2026학년도 이화여자대학교 조형예술대학 졸업작품展",
+      "author": "심채현 등 도자예술·동양화·서양화·조소·섬유예술 전공 졸업생",
+      "venue": "이화여자대학교 조형예술관 A동 2층 이화아트센터",
+      "location": "서울",
+      "start_date": "2026-11-24",
+      "end_date": "2026-12-02",
+      "period": "2026-11-24 ~ 2026-12-02",
+      "source": "https://artndesign.ewha.ac.kr/events-news/2026%ED%95%99%EB%85%84%EB%8F%84-%EC%A1%B0%ED%98%95%EC%98%88%EC%88%A0%EB%8C%80%ED%95%99-%EC%A1%B8%EC%97%85%EC%9E%91%ED%92%88%E5%B1%95-%EA%B0%9C%EC%B5%9C/",
+      "category": "school",
+      "why": "12월 2일 종료 전에 도자예술 구역의 소형 격자 설치를 보면 35mm 도판을 벽면 배열로 확장할 때의 밀도와 간격을 가늠할 수 있다.",
+      "summary": "다섯 전공의 졸업작품전으로, 도자예술 구역에는 《가소성 기억》이라는 제목이 걸려 있다.",
+      "sections": [
+        {
+          "title": "핵심 설치와 관람 포인트",
+          "body": "학교 공식 사진에는 작은 사각 단위가 반복되는 벽면 설치와 흰 항아리가 함께 보인다. 가까이서는 단위 사이의 차이를, 멀리서는 격자 전체가 만드는 이미지를 비교해 볼 만하다. 공식 게시물은 이 설치의 작품명·작가·규격을 별도로 명시하지 않는다. ([artndesign.ewha.ac.kr](https://artndesign.ewha.ac.kr/events-news/2026%ED%95%99%EB%85%84%EB%8F%84-%EC%A1%B0%ED%98%95%EC%98%88%EC%88%A0%EB%8C%80%ED%95%99-%EC%A1%B8%EC%97%85%EC%9E%91%ED%92%88%E5%B1%95-%EA%B0%9C%EC%B5%9C/))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-11-30-02",
+      "type": "exhibition",
+      "date": "2026-11-30",
+      "title": "불 이후의 감각, 기억의 온도",
+      "author": "김은식, 손미선",
+      "venue": "인사아트센터 2층 충북갤러리 서울관",
+      "location": "서울",
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-07",
+      "period": "2026-11-25 ~ 2026-12-07",
+      "source": "https://www.cbartgallery.com/cbart/selectExbiWebView.do?exbiNo=199&fcltyNo=12&key=791&pageIndex=1&pageUnit=10&searchCnd=all&searchExbiSttus=PREARNGE",
+      "category": "art",
+      "why": "유약의 흐름과 가마 안의 편차를 결함이 아니라 표면을 만드는 변수로 보고 싶다면 서울에서 가장 직접적인 선택이다.",
+      "summary": "김은식의 장작가마 도자와 손미선이 어린 시절과 자연을 흙으로 빚은 작업을 나란히 보여주는 2인전이다.",
+      "sections": [
+        {
+          "title": "핵심 작품과 논점",
+          "body": "김은식의 〈귀얄분청 물항아리〉와 〈이라보 찻사발〉에서 손이 남긴 붓 자국과 불길·재·온도 차가 남긴 표면을 비교해 보자. 손미선의 〈숲의 기억1〉과 〈썰매타기〉는 같은 재료가 생명의 형상과 개인적 기억을 담는 다른 방식을 보여준다. ([cbartgallery.com](https://www.cbartgallery.com/cbart/selectExbiWebView.do?exbiNo=199&fcltyNo=12&key=791&pageIndex=1&pageUnit=10&searchCnd=all&searchExbiSttus=PREARNGE))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-11-30-03",
+      "type": "exhibition",
+      "date": "2026-11-30",
+      "title": "언폴드엑스 2026 《리얼리티 체크(Reality Check)》",
+      "author": "레이철 매클린, 바르바라 & 마르, 이진, 문소현 등",
+      "venue": "문화역서울284",
+      "location": "서울",
+      "start_date": "2026-11-26",
+      "end_date": "2026-12-09",
+      "period": "2026-11-26 ~ 2026-12-09",
+      "source": "https://seoul284.org/program/view/category/319/state/5/menu/328?idx=379",
+      "category": "art",
+      "why": "시각적 유사성이 진짜라는 판단으로 바뀌는 순간을 딥페이크 영상과 물리적 탐색 장치로 비교할 수 있다.",
+      "summary": "알랭 티보가 예술감독을 맡아 알고리즘과 시뮬레이션이 현실 판단을 어떻게 바꾸는지 묻는 융합예술 전시다.",
+      "sections": [
+        {
+          "title": "핵심 작품과 논점",
+          "body": "레이철 매클린의 〈DUCK〉은 합성된 얼굴과 목소리로 이미지의 신뢰를 흔든다. 바르바라 & 마르의 〈건초더미에서 바늘 찾기〉는 로봇 팔이 실제 건초에서 바늘을 찾는 과정을 보여주며, 탐색 규칙과 물리적 우연이 어디서 만나는지 드러낸다. ([seoul284.org](https://seoul284.org/program/view/category/319/state/5/menu/328?idx=379))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-11-30-04",
+      "type": "exhibition",
+      "date": "2026-11-30",
+      "title": "포토 디스커버리 프로젝트 《기계적 시선: 접촉하여 보기》",
+      "author": "김영경",
+      "venue": "서울시립 사진미술관 1층 로비",
+      "location": "서울",
+      "start_date": "2026-10-28",
+      "end_date": "2026-12-20",
+      "period": "2026-10-28 ~ 2026-12-20",
+      "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597041",
+      "category": "art",
+      "why": "도판 표면을 촬영해 유사도순으로 배열할 때, 측정 방식과 배열 방식이 각각 무엇을 드러내고 지우는지 생각하게 한다.",
+      "summary": "라이다로 감지한 표면을 점 데이터로 옮기고, 그 데이터를 다시 공간에서 감각하게 하는 전시다.",
+      "sections": [
+        {
+          "title": "핵심 작품과 논점",
+          "body": "〈유령풍경 1-12〉는 기계가 감지한 표면을 대형 이미지로 펼치고, 아카이브 캐비닛 〈다른 표 위에서〉는 열리는 서랍에 따라 보이는 이미지의 조합이 달라진다. 두 작업을 함께 보면 표면을 기록하는 규칙과 기록을 보여주는 규칙을 구분해 볼 수 있다. ([sema.seoul.go.kr](https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597041))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-11-30-05",
+      "type": "exhibition",
+      "date": "2026-11-30",
+      "title": "송수련컬렉션 기증기획전 《관조―추상》",
+      "author": "송수련",
+      "venue": "서울시립미술관 서소문본관 2층 가나아트컬렉션 전시실",
+      "location": "서울",
+      "start_date": "2026-12-17",
+      "end_date": "2027-03-21",
+      "period": "2026-12-17 ~ 2027-03-21",
+      "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
+      "category": "art",
+      "why": "펜플로터 없이도 한지 위 먹의 농담과 점·선의 중첩을 보며, 잉크 번짐을 작업 규칙에 어떻게 포함할지 생각해 볼 수 있다.",
+      "summary": "한지와 먹을 다룬 송수련의 기증작을 통해 반복·변주·축적·비움이 추상 화면을 만드는 과정을 살핀다.",
+      "sections": [
+        {
+          "title": "핵심 작업과 논점",
+          "body": "한지와 먹으로 점과 선을 반복하고 겹친 기증작이 중심이다. 전시는 작업을 연대기적 발전으로 보지 않고 ‘추상의 모색’, ‘관조의 조형’, ‘시간의 축적’, ‘비움의 흔적’이라는 네 관점에서 교차해 읽는다. ([sema.seoul.go.kr](https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-11-30-06",
+      "type": "exhibition",
+      "date": "2026-11-30",
+      "title": "Jeffrey Shaw: be that as it was\\is",
+      "author": "제프리 쇼",
+      "venue": "쑤저우 현대미술관 8관·1관",
+      "location": "쑤저우",
+      "start_date": "2026-12-05",
+      "end_date": "2027-03-07",
+      "period": "2026-12-05 ~ 2027-03-07",
+      "source": "https://www.oaf.cc/bethatasitwasis/",
+      "category": "art",
+      "why": "이미지 순서를 미리 고정하는 대신 관객의 움직임이 다음 장면을 결정하게 하는 설치를 구상할 때 유용하다.",
+      "summary": "초기 실험의 재구성부터 신작까지, 관객이 이미지 안에 들어가 탐색하도록 설계해 온 제프리 쇼의 60년을 돌아보는 회고전이다.",
+      "sections": [
+        {
+          "title": "핵심 작품과 논점",
+          "body": "신작 〈Legible City Suzhou〉는 쑤저우의 지역 서사를 관객이 탐색하는 디지털 공간에 넣는다. 초기작을 재구성한 〈Points of View〉와 함께 보면, 관객에게 어떤 조작권을 주느냐에 따라 같은 공간에서도 장면의 순서와 해석이 달라지는 방식이 보인다. ([oaf.cc](https://www.oaf.cc/bethatasitwasis/))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-11-30-07",
+      "type": "exhibition",
+      "date": "2026-11-30",
+      "title": "Agentic Constellations. Cartography of the Hidden",
+      "author": "다니엘 하이스, 마르크 쉬체",
+      "venue": "EnBW 그룹 본사 로비",
+      "location": "카를스루에",
+      "start_date": "2026-10-23",
+      "end_date": "2027-02-07",
+      "period": "2026-10-23 ~ 2027-02-07",
+      "source": "https://zkm.de/en/2026/10/agentic-constellations-cartography-of-the-hidden",
+      "category": "art",
+      "why": "AI 유사도 배열을 고정된 순위표가 아니라 새 입력이 들어올 때 관계를 다시 그리는 시스템으로 생각하게 한다.",
+      "summary": "ZKM이 선보이는 미디어 설치로, AI 에이전트가 공개 데이터에서 찾아낸 관계를 대형 LED 화면에 계속 갱신한다.",
+      "sections": [
+        {
+          "title": "핵심 작품과 논점",
+          "body": "〈Agentic Constellations〉의 네트워크·지도·도표는 새 정보가 들어올 때 연결과 가설을 다시 평가해 바뀐다. 이미지 유사도 정렬 자체를 전시하는 것은 아니지만, 모델이 제안한 연결을 누가 해석하고 검증할지 묻는다는 점에서 좋은 비교 대상이다. ([zkm.de](https://zkm.de/en/2026/10/agentic-constellations-cartography-of-the-hidden))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-11-30-08",
+      "type": "exhibition",
+      "date": "2026-11-30",
+      "title": "Hidden Worlds: The Films of LAIKA",
+      "author": "LAIKA 스튜디오",
+      "venue": "아카데미 영화박물관 3층 롤렉스 갤러리",
+      "location": "로스앤젤레스",
+      "start_date": "2026-12-12",
+      "end_date": "2027-09-09",
+      "period": "2026-12-12 ~ 2027-09-09",
+      "source": "https://www.academymuseum.org/exhibitions/hidden-worlds-the-films-of-laika",
+      "category": "art",
+      "why": "조이트로프용 도판을 구상한다면 정지된 물체의 작은 자세 차이를 어떻게 연속 동작으로 읽히게 할지 참고할 만하다.",
+      "summary": "〈Coraline〉과 〈Kubo and the Two Strings〉 등 LAIKA 영화 다섯 편의 퍼펫·세트·소품으로 스톱모션 제작 과정을 보여준다.",
+      "sections": [
+        {
+          "title": "핵심 전시물과 논점",
+          "body": "퍼펫과 세트, 의상, 제작 기술을 함께 보여주며 손으로 만든 물체가 디지털 기술과 결합해 움직이는 이미지가 되는 과정을 짚는다. 조이트로프 실물 전시가 아니라, 프레임마다 어떤 차이를 주어야 움직임이 성립하는지 살펴볼 비교 사례다. ([academymuseum.org](https://www.academymuseum.org/exhibitions/hidden-worlds-the-films-of-laika?utm_source=openai))"
+        }
+      ]
+    }
+  ]
+}
