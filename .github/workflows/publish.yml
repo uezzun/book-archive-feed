@@ -18,6 +18,7 @@ on:
     paths:
       - 'publisher/publish.py'
       - 'publisher/feed/archive.json'
+      - 'publisher/run-now.txt'
       - '.github/workflows/publish.yml'
 
 permissions:
@@ -40,7 +41,7 @@ jobs:
       - run: python publisher/publish.py --mode check
 
   publish:
-    if: github.event_name != 'push'
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[publish-now]')
     needs: validate
     runs-on: ubuntu-latest
     steps:
@@ -68,6 +69,8 @@ jobs:
             else
               python publisher/publish.py --mode daily
             fi
+          elif [ "$EVENT_NAME" = "push" ]; then
+            python publisher/publish.py --mode all
           else
             python publisher/publish.py --mode "$REQUESTED_MODE"
           fi
