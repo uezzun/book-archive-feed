@@ -3,7 +3,7 @@
 ## 현재 상태
 
 - 공개 저장소와 HTTPS JSON 피드가 준비되었습니다: https://raw.githubusercontent.com/uezzun/book-archive-feed/main/publisher/feed/archive.json
-- 매일 09:00(한국 시간) 책 카드와 뉴스·이론, 토요일 09:00에 추가로 전시 브리핑을 생성하도록 GitHub Actions가 예약되었습니다.
+- 매일 09:07(한국 시간) 책 카드와 뉴스·이론을 발행 시도하고, 누락 시 09:47에 재시도합니다. 토요일에는 전시 브리핑을 추가로 생성을 생성하도록 GitHub Actions가 예약되었습니다.
 - 기존 ChatGPT 자동화 세 개는 그대로 작동합니다. 이 발행기는 그 자동화의 대화를 읽지 않고, OpenAI API를 사용해 같은 편집 기준으로 **새 글**을 생성합니다.
 - `OPENAI_API_KEY`를 등록하고 2026-11-30 첫 발행이 성공했습니다. 이후 일정도 GitHub Actions에서 실행됩니다.
 

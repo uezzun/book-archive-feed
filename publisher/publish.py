@@ -22,6 +22,7 @@ BASE = "https://raw.githubusercontent.com/uezzun/book-archive-feed/main/publishe
 TODAY = datetime.now(ZoneInfo("Asia/Seoul")).date()
 MODEL = os.getenv("OPENAI_MODEL", "gpt-6.2-sol")
 INTERESTS = "유약의 우연성, 생성 시스템, 도자 표면 영상, AI 배열, 조이트로프, 영상 역사와 이론, 디지털 LED 스크린 원리, 화면 기술, 예술철학, 랜덤과 우연성"
+ARCHIVED_BOOKS = ["The Nature of Code", "The Off-Modern", "Cute Accelerationism", "식물의 알고리즘적 아름다움", "Turtles, Termites, and Traffic Jams", "Chaos: Making a New Science", "Making: Anthropology, Archaeology, Art and Architecture", "The Language of New Media"]
 
 def txt(v, name, length=5):
     if not isinstance(v, str) or len(v.strip()) < length:
@@ -137,7 +138,7 @@ def book_pdf(book, item_id):
 
 def book():
     existing = json.loads(FEED.read_text(encoding="utf-8"))["items"]
-    titles = [x.get("title", "") for x in existing if x.get("type") == "book"]
+    titles = ARCHIVED_BOOKS + [x.get("title", "") for x in existing if x.get("type") == "book"]
     raw = ask(
         f"한국 날짜 {TODAY}. {INTERESTS}에 관한 책 중 이전 책 제목 {titles[-100:]}와 중복되지 않는 이론서 한 권을 골라라. "
         "책의 실제 서지·출판사/저자 소개 및 확인 가능한 목차·장별 자료를 웹으로 확인. "
@@ -159,7 +160,7 @@ def book():
              "summary": txt(raw.get("summary"), "book.summary", 12),
              "source": url(raw.get("source"), "book.source"),
              "sections": sections(raw.get("sections"), "book", 8),
-             "presentation": "cards"}
+             "presentation": "cards", "content_revision": 1}
     if any(t.strip().casefold() == value["title"].strip().casefold() for t in titles):
         raise ValueError("이미 다룬 책을 다시 선정해 발행 중단")
     if sum(len(s["body"]) for s in value["sections"]) < 2800:
@@ -252,7 +253,7 @@ def exhibitions():
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--mode", choices=("daily", "weekly", "all", "check"), default="daily")
+    p.add_argument("--mode", choices=("daily", "weekly", "all", "check", "refresh-book"), default="daily")
     mode = p.parse_args().mode
     data = json.loads(FEED.read_text(encoding="utf-8"))
     if not isinstance(data.get("items"), list):
@@ -264,8 +265,8 @@ def main():
         raise ValueError("OPENAI_API_KEY Secret이 등록되지 않았습니다")
     ids = {x["id"] for x in data["items"]}
     work = []
-    if mode in ("daily", "all"):
-        if "book-" + str(TODAY) not in ids: work.append(book)
+    if mode in ("daily", "all", "refresh-book"):
+        if mode == "refresh-book" or "book-" + str(TODAY) not in ids: work.append(book)
         if "theory-" + str(TODAY) not in ids: work.append(news)
     if mode in ("weekly", "all") and "weekly-" + str(TODAY) not in ids:
         work.append(exhibitions)
@@ -280,7 +281,14 @@ def main():
             print(f"{task.__name__} failed: {exc}", file=sys.stderr)
             continue
         for entry in entries:
-            if entry["id"] in ids: continue
+            if entry["id"] in ids:
+                if mode == "refresh-book" and entry["type"] == "book":
+                    for index, old in enumerate(data["items"]):
+                        if old["id"] == entry["id"]:
+                            data["items"][index] = entry
+                            added.append(entry["id"])
+                            break
+                continue
             if entry["type"] == "news" and entry.get("source") in known_urls: continue
             data["items"].append(entry)
             ids.add(entry["id"])
