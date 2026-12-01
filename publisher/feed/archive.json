@@ -404,6 +404,417 @@
           "body": "퍼펫과 세트, 의상, 제작 기술을 함께 보여주며 손으로 만든 물체가 디지털 기술과 결합해 움직이는 이미지가 되는 과정을 짚는다. 조이트로프 실물 전시가 아니라, 프레임마다 어떤 차이를 주어야 움직임이 성립하는지 살펴볼 비교 사례다. ([academymuseum.org](https://www.academymuseum.org/exhibitions/hidden-worlds-the-films-of-laika?utm_source=openai))"
         }
       ]
+    },
+    {
+      "id": "book-2026-12-01",
+      "type": "book",
+      "date": "2026-12-01",
+      "title": "The Language of New Media",
+      "author": "Lev Manovich (레프 마노비치)",
+      "summary": "마노비치는 디지털 영상의 새로움을 화면의 외관보다 이미지를 저장하고, 선택하고, 합성하고, 배열하는 방식에서 찾는다. 영화의 역사로 컴퓨터 미디어를 설명한 뒤, 마지막 장에서는 방향을 뒤집어 컴퓨터가 영화의 역사에서 주변화된 손작업·루프·공간적 병치를 어떻게 다시 중심으로 가져오는지 묻는다. 특히 5장의 데이터베이스와 6장의 조이트로프·루프·공간 몽타주를 함께 읽으면, 같은 이미지 집합도 배열 규칙과 관람 조건에 따라 전혀 다른 작품이 되는 이유가 선명해진다. ([mitpress.mit.edu](https://mitpress.mit.edu/9780262632553/the-language-of-new-media/))",
+      "source": "https://mitpress.mit.edu/9780262632553/the-language-of-new-media/",
+      "sections": [
+        {
+          "title": "01 | 선정 이유·서지·확인 범위",
+          "body": "선정 이유: 『Metacreation: Art and Artificial Life』와 다른 책으로, 생성된 이미지가 무엇을 닮았는지보다 그것이 어떤 규칙으로 배열되고 어떤 화면에서 시간이 되는지 설명하는 데 적합하다. 조이트로프와 디지털 루프를 한 논증 안에서 읽을 수 있다는 점이 결정적이다. 유약 화학, 확률론, LED 발광·구동 회로를 설명하는 책은 아니다. ([mitpress.mit.edu](https://mitpress.mit.edu/9780262632553/the-language-of-new-media/))\n\n서지: Lev Manovich, The Language of New Media, Cambridge, Massachusetts: The MIT Press, Leonardo 시리즈. 초판 하드커버는 2001년 2월 28일, ISBN 9780262133746. 페이퍼백은 2002년 2월 22일, ISBN 9780262632553. MIT Press는 두 판을 모두 400쪽으로 표기한다. 저자는 뉴욕시립대 대학원센터의 컴퓨터과학 박사과정 교수로 소개되며, 저자 공식 약력에는 Cultural Analytics Lab의 창립자로도 소개된다. ([mitpress.mit.edu](https://mitpress.mit.edu/9780262632553/the-language-of-new-media/))\n\n확인 범위: 출판사 서지와 출판 목차를 대조하고, 저자가 전체 텍스트로 공개한 307페이지 PDF에서 프롤로그·서론·1~6장의 목차와 도입부, 아래에서 설명하는 절과 사례의 본문을 확인했다. 5장 데이터베이스 절은 MIT 강의 사이트에 공개된 인쇄본 발췌와도 대조했다. 다만 출판본 전 페이지나 주석을 완독·대조한 것은 아니다. 저자 PDF는 출판본과 쪽수가 다르고, 확인한 프롤로그 첫 도판 자리는 이미지가 아니라 도판 번호만 표시된다. 아래 장 시작 쪽수는 출판 목차, 본문 인용 쪽수는 저자 PDF에 인쇄된 번호를 따른다. ([mitpress.ublish.com](https://mitpress.ublish.com/book/language-new-media?utm_source=openai))",
+          "image": "https://images.penguinrandomhouse.com/cover/9780262632553",
+          "caption": "필름 스트립과 흰 점무늬가 겹쳐진 2002년 영어 페이퍼백 표지. 발행 The MIT Press, 표지 이미지 제공 Penguin Random House. 도서 본문 저작권 © 2001 Massachusetts Institute of Technology. ([images.penguinrandomhouse.com](https://images.penguinrandomhouse.com/cover/9780262632553))",
+          "image_source": "https://www.penguinrandomhouse.com/books/655373/the-language-of-new-media-by-lev-manovich/9780262632553/"
+        },
+        {
+          "title": "02 | 프롤로그와 서론: 왜 1929년 영화로 시작하는가",
+          "body": "프롤로그 「Vertov’s Dataset」은 지가 베르토프의 《카메라를 든 사나이》 스틸과 후속 장에서 가져온 대목을 짝지어 책의 시각적 색인을 만든다. 영화의 줄거리를 먼저 소개하는 것이 아니라, 영화의 한 장면에서 합성으로, 다른 장면에서 인터페이스나 루프로 건너갈 수 있게 한다. 가령 달리는 자동차 위에서 촬영자가 크랭크를 돌리는 장면은 마지막 장의 질문을 앞당겨 보여준다. 손의 동작은 제자리로 돌아오지만 카메라에 기록되는 풍경은 계속 달라진다. 반복과 진행이 한 장면에 공존하는 것이다. ([manovich.net](https://manovich.net/content/04-projects/165-language-of-new-media/language.pdf#page=3))\n\n서론에서 ‘언어’는 모든 디지털 작품이 따라야 할 단일 문법이 아니다. 서로 다른 작업에서 되풀이되는 관습과 형식을 가리킨다. 그래서 책은 완성된 영상의 해석부터 시작하지 않고, 수치로 표현된 자료 → 관객에게 열린 인터페이스 → 제작자가 쓰는 연산 → 화면에 나타난 환영 → 작품 전체를 조직하는 형식 순으로 올라간다. 마지막에는 분석 방향이 바뀐다. 앞에서 영화를 통해 컴퓨터를 읽었다면, 6장에서는 컴퓨터를 통해 영화가 당연시해 온 촬영과 재생, 편집의 관계를 다시 읽는다. 이 역전이 여섯 장을 한 권으로 묶는다. ([manovich.net](https://manovich.net/content/04-projects/165-language-of-new-media/language.pdf#page=3))"
+        },
+        {
+          "title": "03 | 1장 What Is New Media? — 가변성은 무작위성과 다르다",
+          "body": "출판본 18쪽. 장은 매체가 어떻게 새로워졌는지, 뉴미디어의 다섯 원리, 뉴미디어가 아닌 것이라는 순서로 진행된다. 첫 절은 다게레오타이프와 배비지의 해석기관을 나란히 놓는다. 한쪽에서는 현실의 이미지를 기록하고 복제하는 기술이, 다른 쪽에서는 데이터를 처리하는 기계가 발달한다. 저자는 그 사이에 자카르 직기를 배치한다. 천공 카드가 직물 무늬의 형성을 제어했다는 사례는, 지시의 배열에서 시각적 형상이 생기는 일이 컴퓨터 스크린보다 오래되었음을 보여준다. ([mitpress.ublish.com](https://mitpress.ublish.com/book/language-new-media?utm_source=openai))\n\n다섯 원리는 수치적 재현, 모듈성, 자동화, 가변성, 트랜스코딩이다. 수치적 재현은 대상을 계산으로 다룰 수 있게 한다. 모듈성은 부분을 교체해도 전체를 처음부터 다시 만들지 않아도 되는 구조다. 두 조건 덕분에 제작이나 선택의 일부를 자동화하고, 하나의 자료 집합에서 여러 버전을 만들 수 있다. 가변성의 예는 하나의 원본을 무한 복제하는 대신 접속 조건에 맞춰 웹페이지를 조립하는 것이다. 결과가 달라져도 그 차이는 명확한 규칙에서 나올 수 있다. 트랜스코딩은 단순한 파일 변환을 넘어, 검색·정렬·계층 같은 컴퓨터의 조직 방식이 문화를 분류하고 경험하는 방식에도 스며드는 문제를 가리킨다. ([manovich.net](https://manovich.net/content/04-projects/165-language-of-new-media/language.pdf#page=3))\n\n마지막 절의 반론이 중요하다. 필름도 운동을 프레임으로 나누며, 조이트로프는 움직임의 여러 순간을 원 둘레에 배치한다. 따라서 시간을 이산적인 단위로 나눈다는 사실만으로 컴퓨터 매체의 새로움이 설명되지는 않는다. 또한 관객이 해석에 참여하는 일과 시스템이 입력에 반응하는 일은 구분해야 한다. 이 장의 원리는 디지털 여부를 판정하는 체크리스트가 아니라, 어떤 요소가 변경 가능하고 누가 변경 권한을 가지는지 묻는 도구로 읽는 편이 낫다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))"
+        },
+        {
+          "title": "04 | 2장 The Interface — 화면은 창이면서 조작면이다",
+          "body": "출판본 62쪽. 「문화적 인터페이스의 언어」와 「화면과 사용자」로 나뉜다. 전자는 인쇄물의 페이지, 영화의 프레임과 이동 카메라, 인간–컴퓨터 인터페이스의 메뉴와 조작 규칙이 한 화면에서 만나는 방식을 분석한다. 인터페이스는 이미 정해진 내용을 담는 중립적인 용기가 아니다. 같은 자료라도 페이지로 넘기게 하는지, 가상공간 안을 이동하며 찾게 하는지에 따라 독자가 할 수 있는 일과 자료에서 발견하는 관계가 달라진다. 타마스 발리치키의 《The Garden》에서 아이의 이동에 따라 사물의 기하가 달라지는 사례는, 가상 카메라가 기존 원근법을 모사하는 도구에 그칠 필요가 없음을 보여준다. ([mitpress.ublish.com](https://mitpress.ublish.com/book/language-new-media?utm_source=openai))\n\n후자는 고전적 화면, 동적 화면, 실시간 화면을 구별한다. 고전적 화면은 관객이 있는 공간과 액자 속 공간을 가른다. 영화의 동적 화면은 움직이는 이미지에 주의를 모으고 프레임 밖을 잊게 한다. 실시간 화면은 저장된 움직임을 재생하는 데 그치지 않고 외부 신호나 컴퓨터 상태의 변화를 계속 반영한다. 레이더 사례에서 핵심은 단지 갱신이 빠르다는 점이 아니다. 순차 주사 때문에 하나의 화면처럼 보이는 것 안에 서로 다른 시점이 들어 있다는 점이다. 저자가 이어서 추적하는 조작 가능한 컴퓨터 화면에서는 표시된 정보가 명령의 대상이 되기도 한다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))\n\n이 구분의 강점은 화면의 역사를 해상도나 선명도의 향상으로 환원하지 않는 데 있다. 다만 정면에서 보는 직사각형을 출발점으로 삼기 때문에, 관객이 돌아다니며 봐야 하거나 영상의 경계가 물체의 표면에 따라 바뀌는 작업은 이 모델에 그대로 들어맞지 않는다. 오히려 어떤 순간에 관객이 화면 속 공간을 보고, 어떤 순간에 화면을 이루는 물체를 보는지 구별할 때 이 이론이 유용해진다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))"
+        },
+        {
+          "title": "05 | 3장 The Operations — 선택·합성·원격행위",
+          "body": "출판본 116쪽. 실제 장의 세 축은 「메뉴, 필터, 플러그인」, 「합성」, 「원격행위」다. 첫 절에서 포토샵의 필터와 구매 가능한 3D 모델은 제작의 출발점이 빈 화면만은 아님을 보여준다. 마노비치는 소프트웨어 이전의 환등기 상영자도 유통되는 슬라이드를 골라 순서를 짰다는 점을 상기시킨다. 새로워진 것은 선택 자체가 아니라, 미리 준비된 재료와 효과에서 고르는 행위가 프로그램의 기본 경로가 되었다는 점이다. DJ의 사례는 여기서 한 걸음 더 나아간다. 같은 음원을 골라도 무엇을 어떻게 이어 붙이고 겹치느냐에 따라 다른 작업이 된다. 선택이 창작이 될 수는 있지만, 선택만으로 작업의 성격이 결정되지는 않는다. ([mitpress.ublish.com](https://mitpress.ublish.com/book/language-new-media?utm_source=openai))\n\n합성 절은 《Wag the Dog》 속 가짜 뉴스 제작 장면을 읽는다. 따로 촬영하거나 저장한 요소들이 한 장소에 있었던 것처럼 보이는 장면이다. 저자는 영화 속 즉석 합성과 실제로 요소를 정렬하는 데 드는 노동도 구분한다. 이 사례의 논점은 제작 과정에서 부품이 잘 분리되어 있을수록 수정하기 쉽지만, 완성 화면에서는 그 분리가 보이지 않도록 만들 수 있다는 역설이다. 3장은 그 반대도 열어 둔다. 원근·크기·빛이 맞지 않는 경계를 일부러 남기면, 합성은 하나의 세계를 만드는 수단이 아니라 여러 세계가 충돌한다는 사실을 보여주는 수단이 된다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))\n\n원격행위 절에서는 이미지를 다른 장소를 보는 수단뿐 아니라 그곳에서 행동할 수 있게 하는 수단으로 읽는다. 원격 정원 작업 사례에서 연속 영상이 아니라 사용자가 요청할 때 갱신되는 정지 영상으로도 작업에 필요한 정보가 전달된다. 이 사례가 합성 절과 만나는 지점은 분명하다. 이미지가 얼마나 그럴듯해 보이는지와 이미지가 어떤 일을 할 수 있게 하는지는 별개의 평가 기준이다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))"
+        },
+        {
+          "title": "06 | 4장 The Illusions — 더 정교하게 만들고도 일부러 흐리게 하는 이유",
+          "body": "출판본 176쪽. 「합성 리얼리즘과 그 불만」, 「합성 이미지와 그 주체」, 「환영·서사·상호작용」의 순서다. 첫 절은 합성 이미지의 사실성을 단순히 기술이 좋아진 결과로 설명하지 않는다. 장면을 구성하는 개별 요소를 얼마나 잘 재현하는지와, 관객이 그 요소들이 한 세계에 속한다고 받아들이는지는 다른 문제다. 이어지는 절은 한층 더 까다로운 질문을 던진다. 컴퓨터가 모방하는 것은 눈앞의 세계 자체인가, 아니면 관객이 오랫동안 현실의 증거처럼 읽어 온 렌즈와 필름의 외관인가? ([mitpress.ublish.com](https://mitpress.ublish.com/book/language-new-media?utm_source=openai))\n\n《쥬라기 공원》 사례에서 저자가 주목하는 것은 디지털 공룡의 선명도를 무조건 높이지 않았다는 점이다. 실사와 함께 놓았을 때 지나치게 또렷한 경계가 오히려 출처의 차이를 드러낼 수 있기 때문이다. 렌더링 해상도와 가장자리, 미세한 노이즈를 조정하면 합성 요소가 촬영분과 같은 이미지 체계에 속하는 것처럼 보인다. 여기서 리얼리즘은 디테일의 총량이 아니라 서로 다른 재료의 일관성에 달려 있다. 다만 특정 시대의 필름 외관을 설명하는 이 사례를 모든 디지털 영상의 규칙으로 일반화할 수는 없다. 더 오래 남는 질문은 관객이 어떤 기록 관습을 믿도록 배워 왔느냐다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))\n\n마지막 절에서는 관객이 장면에 몰입하다가 버튼이나 메뉴를 조작하기 위해 인터페이스로 되돌아오는 순간을 살핀다. 저자는 이 왕복이 환영을 깨는 결함에 그치지 않고, 관객을 다시 참여시키는 장치가 될 가능성도 제시한다. 3장이 경계를 숨기는 제작술을 다뤘다면, 4장의 끝은 경계가 잠시 드러나도 경험이 지속될 수 있는 이유를 묻는다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))"
+        },
+        {
+          "title": "07 | 5장 The Forms ① — 데이터베이스는 왜 아직 서사가 아닌가",
+          "body": "출판본 212쪽. 이 장의 첫 절 「The Database」는 인쇄본 218쪽에서 시작한다. 마노비치는 검색과 인출을 위해 구조화한 자료 집합이라는 기술적 뜻과, 관객이 고정된 이야기 대신 탐색할 수 있는 항목들을 만난다는 문화적 뜻을 나눠 쓴다. 이 구분을 놓치면 저장 방식과 관람 경험을 혼동하게 된다. 내부에 데이터베이스를 둔 작품도 관객에게는 단 하나의 편집본만 보여줄 수 있다. 반대로 한 편의 고정된 영화도 목록을 펼쳐 보이는 듯한 형식을 취할 수 있다. ([mitpress.ublish.com](https://mitpress.ublish.com/book/language-new-media?utm_source=openai))\n\n핵심 논증은 세 층으로 읽을 수 있다. 첫째, 자료 구조는 어떤 항목을 모으고 어떤 속성으로 구별하는가의 문제다. 둘째, 알고리즘은 자료를 어떤 조건에서 골라내고 실제로 어떤 순서에 놓는가의 문제다. 셋째, 서사는 그렇게 놓인 사건들 사이에서 관객이 어떤 관계와 전개를 알아보는가의 문제다. 저자는 선택지의 집합과 실제로 이어 붙인 연쇄를 구별하기 위해 ‘패러다임’과 ‘신태그마’라는 개념을 끌어온다. 여러 경로가 있다는 사실만으로 여러 이야기가 생기는 것은 아니다. 항목을 골라 보는 행위를 서사라고 부르려면 그 연결이 무엇을 의미하는지 별도로 설명해야 한다. ([web.mit.edu](https://web.mit.edu/course/21/21f.416/www/PDF/Manovich_database.pdf))\n\n이 논증에 대한 비판도 가능하다. 서사를 인과관계가 분명한 이야기로 좁혀 읽으면, 반복되는 몸짓이나 이미지의 점진적 변주를 통해 관객이 변화를 느끼는 작업을 놓치기 쉽다. 반대로 모든 배열을 넓은 의미의 이야기라고 불러 버리면, 단순 나열과 의미 있는 전개를 가르는 이 장의 장점이 사라진다. 다음 절의 베르토프 사례가 중요한 이유는 전형적인 줄거리 없이도 관객이 무엇인가를 발견해 가는 순서를 만들 수 있음을 보여주기 때문이다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))"
+        },
+        {
+          "title": "08 | 5장 The Forms ② — 그리너웨이와 베르토프, 그리고 이동의 형식",
+          "body": "피터 그리너웨이에게 숫자는 항목을 정렬할 수 있게 하지만 항목들 사이의 인과관계까지 만들어주지는 않는다. 마노비치가 드는 《100 Objects to Represent the World》는 그 차이를 잘 보여준다. 설치에서는 물건이 공간에 펼쳐져 관객이 여러 경로로 만날 수 있다. 오페라에서는 같은 물건들이 안내자의 설명을 따라 문명의 역사를 통과하는 순서를 얻는다. 다만 공간이라 해서 배열에서 자유로운 것은 아니다. 입구, 동선, 조명도 무엇을 먼저 볼지 정할 수 있다. 이 사례의 핵심은 공간이 완전히 무질서하다는 것이 아니라, 한 줄의 재생 순서가 작품을 조직하는 유일한 방법이 아니라는 데 있다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))\n\n베르토프의 영화에서 마노비치가 구별하는 층은 도시에서 하루가 흘러가는 영상, 그 영상을 찍는 촬영자, 완성된 영화를 보는 관객이다. 도시의 활동만 따로 떼면 노동·교통·여가의 목록처럼 보인다. 그러나 정지 화면, 중첩, 가속, 화면 분할이 이어지면서 목록의 성격이 바뀐다. 관객은 도시의 모습을 더 많이 보는 데 그치지 않고, 카메라와 편집이 육안으로는 볼 수 없는 관계를 만들어내는 과정을 배운다. 그래서 저자에게 이 영화의 전개는 효과의 개수가 아니라 보는 방법을 발견하는 순서에서 생긴다. 다만 이 독법은 영화의 형식적 발명에 초점을 맞춘 것으로, 영화의 정치적 기획까지 대신 설명하지는 않는다. ([manovich.net](https://manovich.net/content/04-projects/165-language-of-new-media/language.pdf#page=3))\n\n이어지는 「Navigable Space」는 배열에서 이동으로 질문을 옮긴다. 《Doom》은 복도와 급한 방향 전환이 빠른 이동을 조직하고, 《Myst》는 멈추고 돌아보고 같은 장소를 다시 방문하는 탐색을 유도한다. 두 작품의 분위기나 속도는 다르지만, 공간의 구조를 이동하면서 알아내는 것이 경험의 중심이라는 점은 같다. 따라서 5장의 두 절은 별개의 주제를 묶어 놓은 것이 아니다. 하나는 다음에 만날 항목이 어떻게 정해지는지, 다른 하나는 다음에 볼 장소가 어떻게 열리는지를 묻는다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))"
+        },
+        {
+          "title": "09 | 6장 What Is Cinema? ① — 조이트로프에서 ‘촬영한 재료의 애니메이션’으로",
+          "body": "출판본 286쪽. 전반부 「Digital Cinema and the History of a Moving Image」는 영화를 독특하게 만든 것이 이야기의 유무가 아니라 카메라 앞에 있었던 것의 자취를 남기는 능력이라고 보는 관점에서 출발한다. 그런 다음 시계를 되돌린다. 조이트로프에서는 손으로 그린 연속 이미지가 원통 둘레에 놓이고, 관객이 원통을 돌리면 짧은 동작이 되풀이된다. 마노비치가 여기서 보는 것은 미완성 영화가 아니다. 손으로 만든 프레임, 관객이 가하는 움직임, 끝과 처음이 맞물리는 시간이 결합한 별도의 형식이다. 이후 영화가 사진 기록과 기계적 재생의 균일성을 중심으로 정착하면서, 이미지의 손작업과 짧은 반복은 주로 애니메이션 쪽에 남았다는 것이 그의 역사적 도식이다. ([mitpress.ublish.com](https://mitpress.ublish.com/book/language-new-media?utm_source=openai))\n\n디지털 제작에서는 이 관계가 뒤집힌다. 촬영한 영상도, 그린 이미지도, 렌더링한 사물도 합성하고 수정할 재료가 된다. 저자 PDF 255쪽의 짧은 표현은 “a particular case of animation”이다. 핵심은 모든 디지털 영화가 만화처럼 보인다는 뜻이 아니라, 실사가 최종 화면의 특권적 원본에서 여러 입력 중 하나로 이동한다는 것이다. 《아폴로 13》의 발사 장면은 이 논점을 구체화한다. 현장에서 촬영한 영상도 가상 세트와 카메라 움직임을 구성하는 재료로 다시 쓰인다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))\n\n이 명제는 제작 공정을 설명할 때 강하지만, 이미지가 무엇의 증거인가라는 질문에 그대로 적용하면 지나치다. 소프트웨어가 촬영분과 합성분에 같은 연산을 적용할 수 있다는 사실이 두 영상의 출처나 기록 가치를 같게 만들지는 않는다. 수정 가능성, 실제로 수정했는지 여부, 관객이 수정 여부를 확인할 수 있는지는 서로 다른 문제다. 이 구분을 지키면 마노비치의 도발적인 정의를 살리면서도, 기록과 합성을 무조건 대립시킬 필요가 없다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))"
+        },
+        {
+          "title": "10 | 6장 What Is Cinema? ② — 루프는 시간을 만들고, 공간 몽타주는 시간을 남긴다",
+          "body": "후반부 「New Language of Cinema」의 순서는 영화적인 것과 그래픽적인 것의 결합, 서사 엔진으로서의 루프, 공간 몽타주, 정보 공간으로서의 영화, 코드로서의 영화다. 저자는 초기 QuickTime에서 짧은 영상의 반복이 저장 제약에 대응하는 방법이었다고 보면서도, 반복을 기술적 궁여지책으로만 보지 않는다. 즈비그니에프 립친스키의 《Tango》에서 인물마다 움직임은 되풀이되지만, 빈 방에 각자의 반복이 차례로 더해지면서 화면 전체의 밀도와 관계는 계속 바뀐다. 진행이 있는 층위와 반복되는 층위가 다르다. ([manovich.net](https://manovich.net/content/04-projects/165-language-of-new-media/language.pdf#page=3))\n\n《Akvaario》에서는 짧은 대기 루프가 관객의 입력을 받으면 데이터베이스에서 고른 숏의 연쇄로 바뀌고, 새 입력이 없으면 다시 루프로 돌아간다. 장뤼이 부아시에의 《Flora petrinsularis》에서는 같은 영상이 좌우 창에 약간의 시간차를 두고 반복된다. 전자가 반복을 서사가 출발하고 돌아오는 상태로 쓴다면, 후자는 반복 주기의 차이 자체를 관객이 비교하게 한다. 두 작품을 나란히 읽으면 루프에 관해 물을 것이 단지 길이나 이음매가 아님을 알 수 있다. 무엇이 반복되고, 그 동안 무엇이 변하며, 관객의 입력은 어느 층위를 바꾸는가가 더 중요하다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))\n\n공간 몽타주에서 가장 설득력 있는 사례는 올가 리알리나의 웹 작품 《My Boyfriend Came Back from the War》다. 링크를 따라가면 화면이 더 작은 프레임들로 나뉘고, 왼쪽에 남아 있는 이미지가 오른쪽의 새 글과 이미지에 계속 다른 맥락을 준다. 보통의 컷에서는 새 숏이 앞 숏을 대체하지만, 여기서는 앞서 본 일부가 화면에 남아 새 요소와 비교된다. 그러므로 공간 몽타주는 단순히 화면을 여러 칸으로 나누는 스타일이 아니다. 무엇이 사라지고 무엇이 남느냐를 편집하는 방법이다. 저자도 분할 화면이나 확장영화를 선례로 든다. 컴퓨터가 병치를 발명한 것이 아니라, 이미지의 동시 배치와 갱신을 일상적인 조작으로 만들었다는 것이 더 설득력 있는 주장이다. 책의 결말에서 영화는 이런 관습을 다른 데이터에도 적용할 수 있는 문화적 코드가 되며, 동시에 그 코드 자체도 다시 편집할 수 있게 된다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))"
+        },
+        {
+          "title": "11 | 작업에 적용하기·원문과 출판사 링크",
+          "body": "작업 적용: 같은 유약 표면 영상으로 두 버전만 비교해 보라. 하나는 고정 순서로 도는 조이트로프형 루프, 다른 하나는 AI가 고른 다음 영상 옆에 직전 영상을 남겨 두는 배열이다. 유약이 남긴 물질적 편차와 시스템이 만든 순서의 편차를 분리해 기록하면, 관객이 무엇을 우연으로 읽는지 두 버전에서 비교할 수 있다. 이는 책의 사례가 아니라 5·6장의 구분을 작업에 옮긴 제안이다. ([manovich.net](https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf))\n\n저자 공식 도서 페이지: https://manovich.net/index.php/projects/language-of-new-media\n저자 공개 원문 PDF: https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf\nMIT 공개 인쇄본 발췌 — 5장 「The Database」, 인쇄본 218쪽부터: https://web.mit.edu/course/21/21f.416/www/PDF/Manovich_database.pdf\nMIT Press 공식 도서 페이지 — 판본·ISBN·출판사 소개: https://mitpress.mit.edu/9780262632553/the-language-of-new-media/\n출판사 제공 목차: https://mitpress.ublish.com/book/language-new-media ([manovich.net](https://manovich.net/index.php/projects/language-of-new-media))"
+        }
+      ],
+      "presentation": "cards",
+      "original_url": "https://mitpress.mit.edu/9780262632553/the-language-of-new-media/",
+      "original_label": "책 원문·소개"
+    },
+    {
+      "id": "news-2026-12-01-01",
+      "type": "news",
+      "date": "2026-12-01",
+      "title": "마이애미 해변의 거울 조각 《A Lore Supreme》: 바람이 바꾸는 표면, 이주가 바꾼 음악",
+      "summary": "크리스토퍼 조슈아 벤턴이 바람에 움직이는 거울 조각과 지역 음악인들의 목소리를 결합한 해변 설치를 공개한다.",
+      "source": "https://www.axios.com/local/miami/2026/11/30/disco-ball-miami-lore-supreme-faena-beach-basel-art-week",
+      "published_date": "2026-11-30",
+      "sections": [
+        {
+          "title": "보도와 공개 일정",
+          "body": "Axios Miami는 2026년 11월 30일 현지 시사회에서 크리스토퍼 조슈아 벤턴을 인터뷰했다. 기사 발행 시각은 한국 기준 12월 1일 오전 8시 43분이다. 주최 기관 파에나 아트가 공지한 일반 공개 일정은 마이애미 현지 기준 12월 1일부터 6일까지다. 해변에 놓인 조각은 무료로 관람할 수 있으며, 일주일 동안 음악과 공연을 위한 장소로도 쓰인다. ([axios.com](https://www.axios.com/local/miami/2026/11/30/disco-ball-miami-lore-supreme-faena-beach-basel-art-week?utm_source=openai))"
+        },
+        {
+          "title": "표면이 움직여 보이는 원리",
+          "body": "파에나 아트에 따르면 모래에 일부 묻힌 구체는 높이 약 8.2m, 폭 약 13.4m이며, 약 7,000개의 거울 면이 바람에 움직인다. 작은 거울이 저마다 다른 방향으로 빛을 반사하면서 구체 전체가 회전하는 듯한 인상을 준다. 기관이 설명하는 시각 효과는 입력 신호에 따라 빛을 내는 LED 화면이 아니라, 주변 빛과 움직이는 반사면의 관계에서 나온다. 따라서 같은 장소에서도 빛의 방향과 관람 위치가 달라지면 보이는 표면이 달라진다. ([faenaart.org](https://www.faenaart.org/exhibitions/lore-supreme-0))",
+          "image": "https://www.faena.com/sites/default/files/styles/hero/public/2026-11/A%20lore%20supreme.png?h=0680a603&itok=fETtMPOY",
+          "caption": "파에나가 공개한 《A Lore Supreme》 이미지. 해변에 놓인 구체의 거울 표면 위로 지도처럼 보이는 형태가 드러난다.",
+          "image_source": "https://www.faena.com/journal/the-sounds-we-carry-with-us"
+        },
+        {
+          "title": "우연한 반사와 의도적으로 편집된 아카이브",
+          "body": "작가는 마이애미의 음악가, 프로듀서, DJ 등을 만나 조사했고, 작품의 내장 스피커에서는 지역의 목소리와 음악이 흘러나온다. 파에나는 구체의 추상화된 지도를 아프리카·카리브해·라틴아메리카와 마이애미를 잇는 음악적 이동의 역사와 연결한다. 해석하면, 반사광의 변화는 날씨와 관람 조건에 열려 있지만 어떤 목소리와 역사를 들려줄지는 작가의 조사와 편집이 정한다. 두 층을 구분해야 작품을 단순한 반짝임이나 무작위 효과로 축소하지 않게 된다. ([faenaart.org](https://www.faenaart.org/exhibitions/lore-supreme-0))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-01-02",
+      "type": "news",
+      "date": "2026-12-01",
+      "title": "스테파노 루소의 《DAIMON》: 라쿠 도자의 표면에서 알고리즘을 묻다",
+      "summary": "이탈리아 피에트라산타에서 열릴 개인전이 라쿠 조각 약 20점과 소리·향을 통해 물질의 변형과 알고리즘의 영향력을 대비한다.",
+      "source": "https://www.finestresullarte.info/mostre/stefano-russo-porta-pietrasanta-ceramica-raku-per-interrogare-coscienza-nell-era-degli-algoritmi",
+      "published_date": "2026-11-29",
+      "sections": [
+        {
+          "title": "원 기사와 전시 구성",
+          "body": "이탈리아 미술 매체 Finestre sull’Arte가 11월 29일 보도한 개인전 《DAIMON》은 피에트라산타의 더 프로젝트 스페이스에서 2026년 12월 5일부터 2027년 1월 6일까지 열릴 예정이다. 보도에 따르면 갤러리 공간을 위해 기획된 전시는 크기가 다른 조각 약 20점에 별도로 제작한 사운드와 목재 계열의 향을 더한다. 알레산드로 로마니니의 비평문도 함께 소개된다. 이는 개막 후 관람평이 아니라 개막 전 전시 보도다. ([finestresullarte.info](https://www.finestresullarte.info/mostre/stefano-russo-porta-pietrasanta-ceramica-raku-per-interrogare-coscienza-nell-era-degli-algoritmi))"
+        },
+        {
+          "title": "소성에서 열어 두는 것과 조형에서 결정하는 것",
+          "body": "기사는 루소가 일본에서 라쿠 기법에 대한 이해를 넓혔고, 불이 재료를 바꾸는 과정에서 예측하기 어려운 결과를 탐구한다고 설명한다. 매끈하고 광택이 나는 바깥과 거칠고 주름진 내부의 대비도 기사에 명시돼 있다. 다만 기사와 사진만으로는 개별 작품의 유약 배합이나 균열이 형성된 조건을 확인할 수 없다. 관찰할 수 있는 표면의 특징과 그 특징을 만든 공정을 구분해야, 눈에 띄는 흔적을 모두 우연의 결과로 돌리는 오류를 피할 수 있다. ([finestresullarte.info](https://www.finestresullarte.info/mostre/stefano-russo-porta-pietrasanta-ceramica-raku-per-interrogare-coscienza-nell-era-degli-algoritmi))",
+          "image": "https://cdn.finestresullarte.info/rivista/immagini/2026/fn/opera-stefano-russo.jpg",
+          "caption": "Finestre sull’Arte가 공개한 스테파노 루소의 조각. 밝은 외피의 균열과 그 사이로 드러나는 어두운 내부가 보인다. 기사에는 개별 작품명이 표시되지 않았다.",
+          "image_source": "https://www.finestresullarte.info/mostre/stefano-russo-porta-pietrasanta-ceramica-raku-per-interrogare-coscienza-nell-era-degli-algoritmi"
+        },
+        {
+          "title": "알고리즘은 제작 도구가 아니라 전시의 질문",
+          "body": "기사에서 조각에 등장하는 숫자는 알고리즘의 언어를 상징한다. AI는 일상의 인식과 선택에 영향을 주는 기술로 언급되지만, 조각의 형태나 배열에 AI를 사용했다는 근거는 기사에 제시되지 않는다. 해석하면 이 전시의 쟁점은 ‘기술은 통제하고 불은 자유롭게 한다’는 단순한 대립보다, 작가가 어떤 조건을 정하고 어떤 결과까지 자신의 선택으로 받아들이는가에 있다. 도자 표면 영상에서도 균열을 기록하는 단계와 그 기록을 배열하는 단계를 따로 제시하면 두 종류의 선택이 드러난다. ([finestresullarte.info](https://www.finestresullarte.info/mostre/stefano-russo-porta-pietrasanta-ceramica-raku-per-interrogare-coscienza-nell-era-degli-algoritmi))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-01-03",
+      "type": "news",
+      "date": "2026-12-01",
+      "title": "랭킨의 《Cont’act》: 최종 사진 밖으로 밀려난 프레임을 다시 보다",
+      "summary": "사진가 랭킨이 필름 콘택트시트를 모은 신간에서 촬영과 편집의 흔적을 공개하고, 생성 AI 시대에 피사체와의 협업을 다시 묻는다.",
+      "source": "https://www.digitalcameraworld.com/photography/books/my-new-book-is-the-antidote-for-whats-going-on-with-ai-slop-and-this-horrible-generative-stuff-at-the-moment-says-rankin",
+      "published_date": "2026-11-29",
+      "sections": [
+        {
+          "title": "원 인터뷰와 공개 자료",
+          "body": "Digital Camera World가 11월 29일 공개한 나이얼 햄프턴의 인터뷰에 따르면, 《Cont’act》는 랭킨이 1987년부터 2006년까지 촬영한 인물 사진의 콘택트시트를 모은 450쪽 분량의 책이다. 콘택트시트는 필름의 여러 프레임을 한 장에 작게 인화해 비교하는 자료다. 신간에는 잡지나 음반 표지에 채택된 사진만이 아니라 최종 선택에서 빠진 컷도 실려 있어, 한 장으로 알려졌던 촬영을 여러 시도의 연속으로 볼 수 있다. ([digitalcameraworld.com](https://www.digitalcameraworld.com/photography/books/my-new-book-is-the-antidote-for-whats-going-on-with-ai-slop-and-this-horrible-generative-stuff-at-the-moment-says-rankin))"
+        },
+        {
+          "title": "누가 프레임을 선택했는가",
+          "body": "랭킨은 인물 촬영 때 자신과 피사체를 위해 콘택트시트를 각각 마련했으며, 시트 위의 표시는 사진가뿐 아니라 피사체나 잡지 편집진이 남긴 것도 있다고 설명한다. 그는 PJ 하비의 시트를 예로 들면서 자신의 하트 표시는 알아보지만, 다른 스티커와 체크 표시의 작성자는 추정으로만 말한다. 해석하면 이 자료의 가치는 모든 선택의 주인을 밝혀주는 데 있지 않다. 최종 이미지에서 지워진 여러 사람의 판단을 보이게 하면서도, 기록이 남았다고 모든 판단의 경위를 복원할 수 있는 것은 아님을 보여준다. ([digitalcameraworld.com](https://www.digitalcameraworld.com/photography/books/my-new-book-is-the-antidote-for-whats-going-on-with-ai-slop-and-this-horrible-generative-stuff-at-the-moment-says-rankin))",
+          "image": "https://cdn.mos.cms.futurecdn.net/93mChkMvMbxrVQ4C8aYgfY.jpg",
+          "caption": "랭킨이 촬영한 제인 버킨(왼쪽, 2001)과 제임스 폭스(오른쪽, 1995)의 콘택트시트. 왼쪽에 자를 범위를 지시하는 메모가 보인다. © Rankin / Hunger Publishing.",
+          "image_source": "https://www.digitalcameraworld.com/photography/books/my-new-book-is-the-antidote-for-whats-going-on-with-ai-slop-and-this-horrible-generative-stuff-at-the-moment-says-rankin"
+        },
+        {
+          "title": "생성에 대한 비판과 도구 사용은 별개다",
+          "body": "랭킨은 자신의 사진을 바탕으로 별도의 생성 AI 프로젝트를 진행한 경험이 오히려 피사체와 한 공간에서 협업하는 일의 가치를 돌아보게 했다고 말한다. 동시에 이번 책에 등장하는 인물들에게 연락할 때는 AI가 진행 상황을 추적하는 데 도움이 됐다고 밝혔다. 따라서 인터뷰의 쟁점은 필름과 AI 중 어느 쪽이 우월한가가 아니다. 이미지를 생성하는 일, 원본과 후보를 비교하는 일, 사용 허락을 요청하고 관리하는 일이 각각 다른 판단과 책임을 요구한다는 점이다. ([digitalcameraworld.com](https://www.digitalcameraworld.com/photography/books/my-new-book-is-the-antidote-for-whats-going-on-with-ai-slop-and-this-horrible-generative-stuff-at-the-moment-says-rankin))"
+        }
+      ]
+    },
+    {
+      "id": "theory-2026-12-01",
+      "type": "news",
+      "date": "2026-12-01",
+      "title": "존 케이지의 비결정성: 우연은 작품의 어느 단계에서 작동하는가",
+      "summary": "만들 때 우연으로 선택한 결과를 고정하는 것과, 실행할 때마다 결과가 달라지도록 열어 두는 것은 다르다.",
+      "source": "https://www.weslpress.org/9780819573650/silence/",
+      "sections": [
+        {
+          "title": "쉬운 정의: 무작위로 고르기와 미리 정하지 않기",
+          "body": "우연 절차는 작가가 직접 고르는 대신 정해 둔 방법으로 후보 중 하나를 뽑는 것이다. 예를 들어 주사위로 사진의 순서를 정한 뒤 그 순서를 파일에 고정하면, 제작에 우연을 썼어도 상영 순서는 매번 같다. 반면 상영 때 들어오는 입력에 따라 다음 사진이 달라지도록 하면, 결과의 일부가 실행할 때까지 정해지지 않는다. 케이지의 구분을 이해하는 핵심은 결과가 얼마나 무질서해 보이는가가 아니라, 어떤 결정이 언제 내려지고 누가 또는 무엇이 그 결정을 내리는가다. ([cnvill.net](https://www.cnvill.net/mfcage.html?utm_source=openai))"
+        },
+        {
+          "title": "주요 저작과 연구자: 선언보다 악보를 읽기",
+          "body": "케이지의 강연과 글을 모은 《Silence: Lectures and Writings》(1961)에는 〈Composition as Process〉의 ‘Indeterminacy’와 〈Music of Changes〉의 작곡 절차를 설명하는 글이 실려 있다. 음악학자 제임스 프리쳇은 《The Music of John Cage》(1993)에서 우연을 사용했다는 이유로 음악 자체의 분석을 포기하고 배후의 사상만 논하는 접근에 문제를 제기한다. 이 관점에서 중요한 자료는 작가의 선언뿐 아니라, 가능한 결과를 제한하는 표와 지시, 그리고 그 절차로 실제 만들어진 악보다. ([weslpress.org](https://www.weslpress.org/9780819573650/silence/?utm_source=openai))"
+        },
+        {
+          "title": "작품 사례 1: 《Music of Changes》에서 우연은 작곡 단계에 있다",
+          "body": "케이지는 피아노 독주곡 《Music of Changes》(1951)에서 《주역》을 활용한 우연 절차를 소리, 리듬, 빠르기, 셈여림 등의 선택에 적용했다. 그러나 선택된 결과는 악보에 기록됐다. 피아니스트가 연주할 때마다 다시 추첨해 그 항목들을 정하는 작품은 아니다. 케이지가 이 곡을 연주에 관한 비결정성의 사례로 들지 않은 이유가 여기에 있다. 또한 무엇을 후보로 넣고 추첨 결과를 악보의 어느 항목에 대응시킬지는 여전히 작곡가의 결정이었다. ([musc102.blogs.wesleyan.edu](https://musc102.blogs.wesleyan.edu/files/2021/04/James-Pritchett-Laura-Kuhn-and-Charles-Hiroshi-Garrett_John-Cage.pdf?utm_source=openai#page=5))"
+        },
+        {
+          "title": "작품 사례 2: 《4′33″》에서 정해진 것은 듣는 틀이다",
+          "body": "1952년 초연에서 피아니스트 데이비드 튜더는 건반을 연주하지 않고 피아노의 건반 덮개를 여닫는 동작으로 세 악장의 경계를 나타냈다. 이때 정해진 것은 연주자의 행동과 시간을 구획하는 방식이지, 그 시간 동안 객석과 주변에서 어떤 소리가 들릴지가 아니었다. 뉴욕 현대미술관이 소장한 비례 기보 악보는 시간의 구획도 작품의 설계임을 보여준다. 아무 규칙도 없어서 결과가 달라지는 것이 아니라, 규칙이 주의를 모으는 동안 그 틀 안에서 감지할 사건은 미리 지정하지 않은 것이다. ([eprints.whiterose.ac.uk](https://eprints.whiterose.ac.uk/id/eprint/168949/6/VoR%20What%204%2033%20Is.pdf#page=2))"
+        },
+        {
+          "title": "비판과 한계: 작품이 주목하게 한 것이 곧 작품의 일부인가",
+          "body": "철학자 줄리언 도드는 〈What 4′33″ Is〉에서 주변 소리가 작품이 주목하게 하는 대상이라는 점과, 그 소리가 공연 자체를 구성한다는 주장을 구분한다. 그는 후자를 받아들이지 않으며 이 작품을 음악이 아닌 개념적 퍼포먼스 아트로 본다. 반면 도드가 검토하는 스티븐 데이비스의 견해에서는 공연이 틀 지은 소리도 그 공연에 속한다. 이 논쟁의 핵심은 ‘관객이 무엇을 경험했는가’와 ‘무엇을 작품의 구성 요소로 셀 것인가’가 별개의 질문이라는 점이다. ([eprints.whiterose.ac.uk](https://eprints.whiterose.ac.uk/id/eprint/168949/6/VoR%20What%204%2033%20Is.pdf#page=2))"
+        },
+        {
+          "title": "짧은 적용: 유약의 흔적, AI의 배열, 화면의 제시를 분리하기",
+          "body": "해석: 소성 뒤 표면에 남은 흔적은 기록의 재료이고, AI가 고른 순서는 그 기록을 편집한 결과이며, 조이트로프나 LED 화면은 그 순서를 관객에게 제시하는 장치다. 세 층을 모두 ‘우연’이라고 부르면 어느 단계에서 무엇이 달라졌는지 설명하기 어렵다. 제안: 같은 유약 사진 묶음으로 순서를 고정한 루프와 상영 중 순서가 바뀌는 루프를 만들어, 무엇을 고정했고 무엇이 매번 달라지는지만 짧게 밝혀 보자. ([cnvill.net](https://www.cnvill.net/mfcage.html?utm_source=openai))"
+        }
+      ]
+    },
+    {
+      "id": "weekly-2026-12-01",
+      "type": "exhibition",
+      "date": "2026-12-01",
+      "title": "주간 주요 전시",
+      "summary": "이번 주 눈여겨볼 전시",
+      "source": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&mod=view&no=2518889",
+      "sections": [
+        {
+          "title": "불 이후의 감각, 기억의 온도",
+          "body": "김은식, 손미선 · 인사아트센터 2층 충북갤러리 서울관 (서울)\n2026-11-25 ~ 2026-12-07\n장작가마의 불과 재가 만든 흔적을 보며 작가가 정한 소성 조건과 예측하기 어려운 표면 효과를 구분해 볼 수 있다.\n김은식의 그릇에서는 유약의 색이 달라지는 경계와 재가 남긴 흔적을 살펴보자. 도자 표면을 촬영할 때 어느 부분에서 빛과 질감의 변화가 가장 잘 읽힐지 구상하기 좋다. ([cbfc.or.kr](https://www.cbfc.or.kr/home/sub.php?menukey=6444))\n공식 출처: https://www.cbfc.or.kr/home/sub.php?menukey=6444&mod=view&no=2518889"
+        },
+        {
+          "title": "2026 내일을 여는 디자인전",
+          "body": "국민대학교 도자공예학과, 숙명여자대학교 공예과, 한양대학교 ERICA 영상디자인학과, 동덕여자대학교 미디어디자인전공 등 50개 대학 64개 학과 졸업작품 출품자 · 동대문디자인플라자(DDP) 아트홀 1·2관 및 이간수문 전시장 (서울)\n2026-12-01 ~ 2026-12-05\n도자 졸업작품의 표면 처리와 영상 졸업작품의 이미지 연출을 한 번에 비교할 수 있다.\n아트홀 1관 국민대 도자공예학과(C-4)와 숙명여대 공예과(D-1)를 먼저 보고, 이간수문 전시장 지하 1층의 동덕여대 미디어디자인전공(B-5)과 한양대 ERICA 영상디자인학과(B-11)로 이동하면 좋다. 개별 작품명 대신 공식 배치도에서 확인된 출품 구역을 기준으로 추천한다. ([festival.seoul.go.kr](https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=715&utm_source=openai))\n공식 출처: https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=715"
+        },
+        {
+          "title": "언폴드엑스 2026 《리얼리티 체크(Reality Check)》",
+          "body": "정성진, 문소현, 김보슬, 이진, 오명석, 레이철 매클린 등 · 문화역서울284; 연계 스크린: 코엑스 아티움·서울역·광화문 룩스 (서울)\n2026-11-26 ~ 2026-12-09\n데이터로 만든 영상이 실내 전시와 도심 대형 전광판에서 각각 어떻게 읽히는지 비교할 수 있다.\n정성진은 서울의 건물과 도로 데이터로 실제에는 없는 도시를 만든다. 문소현의 〈2026년 꼭 봐야 할 전시〉는 입장할 수 없는 가상 전시를 광고한다. 익숙한 도시 데이터와 광고 형식이 허구를 얼마나 그럴듯하게 만드는지 비교해 보자. ([sfac.or.kr](https://www.sfac.or.kr/down/daisy/munhwa_202611.pdf?utm_source=openai#page=19))\n공식 출처: https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=386"
+        },
+        {
+          "title": "AS ______ AS POSSIBLE",
+          "body": "남민오, 염인화, 우박 스튜디오, 정가희, 추미림 · 퐁피두센터 한화 G층·1층 (서울)\n2026-10-23 ~ 2026-12-06\nAI가 의도에 맞는 결과를 내는 것과 그 결과가 나온 이유를 이해하는 것이 왜 다른지 작업의 관점에서 생각해 볼 수 있다.\n추미림의 작업에서는 디지털 이미지의 움직임을 정하는 소프트웨어 규칙에 주목하자. 남민오의 〈Rocket Sequence #11 Orbit〉와 함께 보면 예측 불가능성을 제거해야 할 오류가 아니라 감각하고 탐구할 대상으로 보는 전시의 관점이 드러난다. ([centrepompidou-hanwha.kr](https://www.centrepompidou-hanwha.kr/exhibition/detail?seq=170&status=ACTIVE))\n공식 출처: https://www.centrepompidou-hanwha.kr/exhibition/detail?seq=170&status=ACTIVE"
+        },
+        {
+          "title": "린 허쉬만 리슨: 나의 [나]들",
+          "body": "린 허쉬만 리슨 · 서울시립미술관 서소문본관 2·3층 전시실 및 크리스탈 갤러리 (서울)\n2026-10-21 ~ 2027-02-21\n화면을 이미지를 보여주는 표면이 아니라 관객의 입력으로 서사를 바꾸는 인터페이스로 볼 수 있다.\n〈딥 컨택트〉에서는 화면 속 신체의 어느 부위를 터치하느냐에 따라 57개 에피소드가 서로 다른 경로로 열린다. 〈전자일기〉가 편집을 통해 복수의 자아를 구성한다면, 〈딥 컨택트〉는 관객의 입력을 그 구성 과정에 끌어들인다. ([sema.seoul.go.kr](https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068))\n공식 출처: https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068"
+        },
+        {
+          "title": "레픽 아나돌, 기계 기억: 우주",
+          "body": "레픽 아나돌 · 퐁피두센터 한화 제2전시실 (서울)\n2026-12-12 ~ 2027-03-28\n유약처럼 흐르는 영상 표면을 보면서 데이터 배열, 생성 모델, 유체 알고리즘이 각각 맡은 역할을 구분해 볼 수 있다.\n〈데이터 터널〉은 우주 이미지가 분석·분류되는 과정을 보여준다. 약 18분의 〈AI 시네마〉는 UMAP으로 이미지의 유사성을 3차원 배열에 반영하고 유체역학 알고리즘으로 흐름을 만든다. 무작위처럼 보이는 움직임 뒤에 어떤 규칙이 있는지 살펴보기 좋다. ([centrepompidou-hanwha.kr](https://www.centrepompidou-hanwha.kr/exhibition/detail?pageActive=1&pageEnded=1&pageInactive=1&seq=186&status=ACTIVE))\n공식 출처: https://www.centrepompidou-hanwha.kr/exhibition/detail?pageActive=1&pageEnded=1&pageInactive=1&seq=186&status=ACTIVE"
+        },
+        {
+          "title": "Marcel Duchamp",
+          "body": "마르셀 뒤샹 · 필라델피아 미술관 도런스 갤러리 (필라델피아)\n2026-10-10 ~ 2027-01-31\n시각적 환영을 만드는 기계와 레디메이드를 함께 보며 작품이 물건인지, 지각의 조건인지, 선택의 결과인지 질문할 수 있다.\n〈여행 가방 속 상자〉는 작가 자신의 작품을 축소·복제해 원본과 복제의 위계를 흔든다. 로즈 셀라비의 이름으로 탐구한 광학 장치와 나란히 보면, 물질로 된 장치와 관객이 지각하는 이미지 사이의 차이가 뚜렷해진다. ([press.philamuseum.org](https://press.philamuseum.org/marcel-duchamp/?utm_source=openai))\n공식 출처: https://press.philamuseum.org/marcel-duchamp/"
+        },
+        {
+          "title": "Seeing the Cinema: Photographic Visions of Movie Theaters",
+          "body": "토머스 R. 시프, 스기모토 히로시, 존 마골리스, 조지프 홈스 · 뮤지엄 오브 더 무빙 이미지, 앰피시어터 갤러리 (뉴욕)\n2026-10-10 ~ 2027-03-21\n영사된 빛과 시간을 한 장의 사진으로 압축하는 작업을 보고, 같은 기관에서 조이트로프의 움직임 원리도 비교할 수 있다.\n영화의 시간이 밝은 스크린 하나에 포개지는 장노출 사진을 시프의 극장 외관 파노라마 및 홈스의 영사기사 초상과 비교해 보자. 스크린뿐 아니라 건축과 영사 노동도 영화 경험을 구성한다는 점이 드러난다. ([movingimage.org](https://movingimage.org/event/seeing-the-cinema/?utm_source=openai))\n공식 출처: https://movingimage.org/event/seeing-the-cinema/"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-01-01",
+      "type": "exhibition",
+      "date": "2026-12-01",
+      "title": "불 이후의 감각, 기억의 온도",
+      "author": "김은식, 손미선",
+      "venue": "인사아트센터 2층 충북갤러리 서울관",
+      "location": "서울",
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-07",
+      "period": "2026-11-25 ~ 2026-12-07",
+      "source": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&mod=view&no=2518889",
+      "category": "art",
+      "why": "장작가마의 불과 재가 만든 흔적을 보며 작가가 정한 소성 조건과 예측하기 어려운 표면 효과를 구분해 볼 수 있다.",
+      "summary": "김은식의 장작가마 도자와 손미선의 흙 인형·조각을 나란히 보여주는 2인전이다.",
+      "sections": [
+        {
+          "title": "유약의 우연성과 표면",
+          "body": "김은식의 그릇에서는 유약의 색이 달라지는 경계와 재가 남긴 흔적을 살펴보자. 도자 표면을 촬영할 때 어느 부분에서 빛과 질감의 변화가 가장 잘 읽힐지 구상하기 좋다. ([cbfc.or.kr](https://www.cbfc.or.kr/home/sub.php?menukey=6444))"
+        },
+        {
+          "title": "기억을 빚는 두 방식",
+          "body": "손미선은 어린 시절의 인물과 놀이를 흙 인형으로 빚고, 〈초록 숨결〉에서는 뿌리와 덩굴을 인간의 얼굴과 몸에 결합한다. 가마가 남긴 흔적과 손으로 빚어낸 기억을 비교해 볼 만하다. 2026년 12월 1일은 화요일 정기휴관이다. ([mcst.go.kr](https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pRo=172&pSeq=78890))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-01-02",
+      "type": "exhibition",
+      "date": "2026-12-01",
+      "title": "2026 내일을 여는 디자인전",
+      "author": "국민대학교 도자공예학과, 숙명여자대학교 공예과, 한양대학교 ERICA 영상디자인학과, 동덕여자대학교 미디어디자인전공 등 50개 대학 64개 학과 졸업작품 출품자",
+      "venue": "동대문디자인플라자(DDP) 아트홀 1·2관 및 이간수문 전시장",
+      "location": "서울",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-05",
+      "period": "2026-12-01 ~ 2026-12-05",
+      "source": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=715",
+      "category": "school",
+      "why": "도자 졸업작품의 표면 처리와 영상 졸업작품의 이미지 연출을 한 번에 비교할 수 있다.",
+      "summary": "공예·영상미디어를 포함한 여덟 분야의 졸업작품을 모은 연합전이다.",
+      "sections": [
+        {
+          "title": "도자에서 영상으로 이어지는 관람 동선",
+          "body": "아트홀 1관 국민대 도자공예학과(C-4)와 숙명여대 공예과(D-1)를 먼저 보고, 이간수문 전시장 지하 1층의 동덕여대 미디어디자인전공(B-5)과 한양대 ERICA 영상디자인학과(B-11)로 이동하면 좋다. 개별 작품명 대신 공식 배치도에서 확인된 출품 구역을 기준으로 추천한다. ([festival.seoul.go.kr](https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=715&utm_source=openai))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-01-03",
+      "type": "exhibition",
+      "date": "2026-12-01",
+      "title": "언폴드엑스 2026 《리얼리티 체크(Reality Check)》",
+      "author": "정성진, 문소현, 김보슬, 이진, 오명석, 레이철 매클린 등",
+      "venue": "문화역서울284; 연계 스크린: 코엑스 아티움·서울역·광화문 룩스",
+      "location": "서울",
+      "start_date": "2026-11-26",
+      "end_date": "2026-12-09",
+      "period": "2026-11-26 ~ 2026-12-09",
+      "source": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=386",
+      "category": "art",
+      "why": "데이터로 만든 영상이 실내 전시와 도심 대형 전광판에서 각각 어떻게 읽히는지 비교할 수 있다.",
+      "summary": "알랭 티보가 예술감독을 맡은 융합예술전으로, 기술이 현실로 받아들이는 이미지와 경험을 어떻게 바꾸는지 묻는다.",
+      "sections": [
+        {
+          "title": "핵심 작품: 〈경로를 재생성합니다〉",
+          "body": "정성진은 서울의 건물과 도로 데이터로 실제에는 없는 도시를 만든다. 문소현의 〈2026년 꼭 봐야 할 전시〉는 입장할 수 없는 가상 전시를 광고한다. 익숙한 도시 데이터와 광고 형식이 허구를 얼마나 그럴듯하게 만드는지 비교해 보자. ([sfac.or.kr](https://www.sfac.or.kr/down/daisy/munhwa_202611.pdf?utm_source=openai#page=19))"
+        },
+        {
+          "title": "대형 스크린 현장 관찰",
+          "body": "‘언폴드엑스 스크린’은 전광판 구동 원리를 설명하는 전시가 아니다. 대신 가까이와 멀리에서 픽셀 구조가 얼마나 드러나는지, 주변광과 보행 속도에 따라 영상의 가독성이 어떻게 달라지는지 관찰하기 좋다. ([seoul.go.kr](https://www.seoul.go.kr/news/news_report.do?nttNo=470564&utm_source=openai))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-01-04",
+      "type": "exhibition",
+      "date": "2026-12-01",
+      "title": "AS ______ AS POSSIBLE",
+      "author": "남민오, 염인화, 우박 스튜디오, 정가희, 추미림",
+      "venue": "퐁피두센터 한화 G층·1층",
+      "location": "서울",
+      "start_date": "2026-10-23",
+      "end_date": "2026-12-06",
+      "period": "2026-10-23 ~ 2026-12-06",
+      "source": "https://www.centrepompidou-hanwha.kr/exhibition/detail?seq=170&status=ACTIVE",
+      "category": "art",
+      "why": "AI가 의도에 맞는 결과를 내는 것과 그 결과가 나온 이유를 이해하는 것이 왜 다른지 작업의 관점에서 생각해 볼 수 있다.",
+      "summary": "AI의 정렬과 해석가능성을 출발점으로, 사람이 설정한 규칙과 시스템이 실제로 만들어내는 결과 사이의 간극을 살핀다.",
+      "sections": [
+        {
+          "title": "핵심 작품: 〈새로운 경로를 탐색합니다〉",
+          "body": "추미림의 작업에서는 디지털 이미지의 움직임을 정하는 소프트웨어 규칙에 주목하자. 남민오의 〈Rocket Sequence #11 Orbit〉와 함께 보면 예측 불가능성을 제거해야 할 오류가 아니라 감각하고 탐구할 대상으로 보는 전시의 관점이 드러난다. ([centrepompidou-hanwha.kr](https://www.centrepompidou-hanwha.kr/exhibition/detail?seq=170&status=ACTIVE))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-01-05",
+      "type": "exhibition",
+      "date": "2026-12-01",
+      "title": "린 허쉬만 리슨: 나의 [나]들",
+      "author": "린 허쉬만 리슨",
+      "venue": "서울시립미술관 서소문본관 2·3층 전시실 및 크리스탈 갤러리",
+      "location": "서울",
+      "start_date": "2026-10-21",
+      "end_date": "2027-02-21",
+      "period": "2026-10-21 ~ 2027-02-21",
+      "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068",
+      "category": "art",
+      "why": "화면을 이미지를 보여주는 표면이 아니라 관객의 입력으로 서사를 바꾸는 인터페이스로 볼 수 있다.",
+      "summary": "비디오·인터랙티브 설치·영화를 아울러 기술이 자아를 복제하고 재구성하는 과정을 추적하는 회고전이다.",
+      "sections": [
+        {
+          "title": "핵심 작품: 〈딥 컨택트〉와 〈전자일기〉",
+          "body": "〈딥 컨택트〉에서는 화면 속 신체의 어느 부위를 터치하느냐에 따라 57개 에피소드가 서로 다른 경로로 열린다. 〈전자일기〉가 편집을 통해 복수의 자아를 구성한다면, 〈딥 컨택트〉는 관객의 입력을 그 구성 과정에 끌어들인다. ([sema.seoul.go.kr](https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-01-06",
+      "type": "exhibition",
+      "date": "2026-12-01",
+      "title": "레픽 아나돌, 기계 기억: 우주",
+      "author": "레픽 아나돌",
+      "venue": "퐁피두센터 한화 제2전시실",
+      "location": "서울",
+      "start_date": "2026-12-12",
+      "end_date": "2027-03-28",
+      "period": "2026-12-12 ~ 2027-03-28",
+      "source": "https://www.centrepompidou-hanwha.kr/exhibition/detail?pageActive=1&pageEnded=1&pageInactive=1&seq=186&status=ACTIVE",
+      "category": "art",
+      "why": "유약처럼 흐르는 영상 표면을 보면서 데이터 배열, 생성 모델, 유체 알고리즘이 각각 맡은 역할을 구분해 볼 수 있다.",
+      "summary": "NASA 우주 탐사 이미지 아카이브를 데이터 터널, 몰입형 영상, 디지털 회화로 변환한 전시다.",
+      "sections": [
+        {
+          "title": "핵심 작품: 〈데이터 터널〉과 〈AI 시네마〉",
+          "body": "〈데이터 터널〉은 우주 이미지가 분석·분류되는 과정을 보여준다. 약 18분의 〈AI 시네마〉는 UMAP으로 이미지의 유사성을 3차원 배열에 반영하고 유체역학 알고리즘으로 흐름을 만든다. 무작위처럼 보이는 움직임 뒤에 어떤 규칙이 있는지 살펴보기 좋다. ([centrepompidou-hanwha.kr](https://www.centrepompidou-hanwha.kr/exhibition/detail?pageActive=1&pageEnded=1&pageInactive=1&seq=186&status=ACTIVE))"
+        },
+        {
+          "title": "큐레토리얼 논점: 기계는 저자인가",
+          "body": "〈데이터 페인팅〉까지 이어서 보면 같은 아카이브가 서로 다른 형식으로 번역되는 과정을 비교할 수 있다. 전시는 AI를 저자가 아닌 협업자로 두고, 무엇을 선택하고 해석할지는 인간의 몫으로 본다. ([centrepompidou-hanwha.kr](https://www.centrepompidou-hanwha.kr/exhibition/detail?pageActive=1&pageEnded=1&pageInactive=1&seq=186&status=ACTIVE))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-01-07",
+      "type": "exhibition",
+      "date": "2026-12-01",
+      "title": "Marcel Duchamp",
+      "author": "마르셀 뒤샹",
+      "venue": "필라델피아 미술관 도런스 갤러리",
+      "location": "필라델피아",
+      "start_date": "2026-10-10",
+      "end_date": "2027-01-31",
+      "period": "2026-10-10 ~ 2027-01-31",
+      "source": "https://press.philamuseum.org/marcel-duchamp/",
+      "category": "art",
+      "why": "시각적 환영을 만드는 기계와 레디메이드를 함께 보며 작품이 물건인지, 지각의 조건인지, 선택의 결과인지 질문할 수 있다.",
+      "summary": "광학 실험, 영화, 레디메이드, 복제 작업을 포함한 약 300점 규모의 회고전이다.",
+      "sections": [
+        {
+          "title": "핵심 작품: 〈여행 가방 속 상자〉와 광학 장치",
+          "body": "〈여행 가방 속 상자〉는 작가 자신의 작품을 축소·복제해 원본과 복제의 위계를 흔든다. 로즈 셀라비의 이름으로 탐구한 광학 장치와 나란히 보면, 물질로 된 장치와 관객이 지각하는 이미지 사이의 차이가 뚜렷해진다. ([press.philamuseum.org](https://press.philamuseum.org/marcel-duchamp/?utm_source=openai))"
+        },
+        {
+          "title": "같은 미술관에서: 표면과 시점",
+          "body": "별도 상설실의 〈큰 유리〉에서는 유리 위의 먼지가 작품 재료가 되고, 〈주어진 것〉에서는 문에 난 두 구멍이 관객의 시점을 제한한다. 하나는 표면에 무엇이 남는지, 다른 하나는 장치가 무엇을 보게 하는지에 주목해 보자. ([press.philamuseum.org](https://press.philamuseum.org/marcel-duchamp/))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-01-08",
+      "type": "exhibition",
+      "date": "2026-12-01",
+      "title": "Seeing the Cinema: Photographic Visions of Movie Theaters",
+      "author": "토머스 R. 시프, 스기모토 히로시, 존 마골리스, 조지프 홈스",
+      "venue": "뮤지엄 오브 더 무빙 이미지, 앰피시어터 갤러리",
+      "location": "뉴욕",
+      "start_date": "2026-10-10",
+      "end_date": "2027-03-21",
+      "period": "2026-10-10 ~ 2027-03-21",
+      "source": "https://movingimage.org/event/seeing-the-cinema/",
+      "category": "art",
+      "why": "영사된 빛과 시간을 한 장의 사진으로 압축하는 작업을 보고, 같은 기관에서 조이트로프의 움직임 원리도 비교할 수 있다.",
+      "summary": "극장 외관, 영사실, 드라이브인, 객석 사진을 통해 영화를 보는 장소와 장치 자체를 전시의 주인공으로 삼는다.",
+      "sections": [
+        {
+          "title": "핵심 작품: 스기모토 히로시의 극장 장노출 사진",
+          "body": "영화의 시간이 밝은 스크린 하나에 포개지는 장노출 사진을 시프의 극장 외관 파노라마 및 홈스의 영사기사 초상과 비교해 보자. 스크린뿐 아니라 건축과 영사 노동도 영화 경험을 구성한다는 점이 드러난다. ([movingimage.org](https://movingimage.org/event/seeing-the-cinema/?utm_source=openai))"
+        },
+        {
+          "title": "같은 미술관에서: 조이트로프 〈Feral Fount〉",
+          "body": "별도 상설전 《Behind the Screen》의 그레고리 바사미안 작품은 회전하는 조각 97개를 스트로브로 비춰 연속 동작을 만든다. 장노출 사진이 시간을 한 이미지에 합친다면, 이 장치는 분리된 자세를 차례로 드러내 움직임을 만든다. ([movingimage.org](https://movingimage.org/event/seeing-the-cinema/?utm_source=openai))"
+        }
+      ]
     }
   ]
 }
