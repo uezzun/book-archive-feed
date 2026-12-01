@@ -1,1 +1,1 @@
-First publication requested on 2026-11-30 Asia/Seoul.
+Manual recovery run requested on 2026-12-01 Asia/Seoul after missing 09:00 scheduled publication.
