@@ -33,13 +33,13 @@ def url(v, name):
         raise ValueError(f"{name}: 검증 가능한 HTTPS 원문 주소 필요")
     return v
 
-def sections(raw, name, count):
+def sections(raw, name, count, min_body=80):
     if not isinstance(raw, list) or len(raw) < count:
         raise ValueError(f"{name}: 섹션 부족")
     result = []
     for s in raw:
         item = {"title": txt(s.get("title"), name + ".title", 2),
-                "body": txt(s.get("body"), name + ".body", 80)}
+                "body": txt(s.get("body"), name + ".body", min_body)}
         if s.get("image"):
             item["image"] = url(s["image"], name + ".image")
             item["caption"] = txt(s.get("caption"), name + ".caption", 8)
@@ -172,7 +172,8 @@ def news():
     raw = ask(
         f"한국 날짜 {TODAY}. {INTERESTS}. 지난 24~72시간 현대미술 뉴스와 이론 한국어 브리핑. "
         "뉴스 3~5건을 검색해 원 기사·날짜·출처를 확인. 확인 안 된 내용은 제외하고 건수를 억지로 "
-        "채우지 말 것. 각 기사별로 사실, 근거, 맥락, 쟁점을 충분히 설명하고 사용자 작업 연결은 최대 한두 문장. "
+        "채우지 말 것. 각 기사별로 최소 3개 섹션을 쓰고 각 섹션 본문을 120자 이상으로 작성한다. "
+        "사실, 근거, 맥락, 쟁점을 충분히 설명하고 사용자 작업 연결은 최대 한두 문장. "
         "이론은 개념 하나 또는 연구자 한 명을 골라 쉬운 정의, 주요 저작·연구자, 작품 사례, 비판과 한계를 깊게 설명. "
         "적용 제안은 짧게 하고 사실과 해석을 분명히 구분. "
         "이미지는 실제 기관·작가·원 기사에서 공개한 것만 출처와 캡션을 붙여 제공하며 직접 생성하지 말 것. "
@@ -183,7 +184,7 @@ def news():
         '"theory":{"title":"","summary":"한 줄","source":"학술 HTTPS URL",'
         '"sections":[{"title":"","body":"한국어 설명","image":"있으면 HTTPS URL",'
         '"caption":"있으면 저작권 표시","image_source":"있으면 공식 HTTPS URL"}]}}. '
-        "이미지 없으면 해당 세 필드 생략. 이론 섹션 4개 이상.")
+        "이미지 없으면 해당 세 필드 생략. 이론 섹션 4개 이상, 각 섹션 본문 120자 이상.")
     d = str(TODAY)
     out = []
     for i, n in enumerate(raw.get("news", [])[:5], 1):
@@ -195,13 +196,19 @@ def news():
                     "summary": txt(n.get("summary"), "news.summary", 12),
                     "source": url(n.get("source"), "news.source"),
                     "published_date": str(published),
-                    "sections": sections(n.get("sections"), "news", 3)})
+                    "sections": sections(n.get("sections"), "news", 3, 55)})
+        if sum(len(s["body"]) for s in out[-1]["sections"]) < 300:
+            raise ValueError("뉴스 전체 해설 분량 부족")
+    if len(out) < 3:
+        raise ValueError("검증 가능한 뉴스가 3건 미만")
     t = raw.get("theory", {})
     out.append({"id": "theory-" + d, "type": "news", "date": d,
                 "title": txt(t.get("title"), "theory.title"),
                 "summary": txt(t.get("summary"), "theory.summary", 12),
                 "source": url(t.get("source"), "theory.source"),
-                "sections": sections(t.get("sections"), "theory", 4)})
+                "sections": sections(t.get("sections"), "theory", 4, 55)})
+    if sum(len(s["body"]) for s in out[-1]["sections"]) < 400:
+        raise ValueError("이론 전체 해설 분량 부족")
     return out
 
 def exhibitions():
@@ -264,8 +271,15 @@ def main():
         work.append(exhibitions)
     known_urls = {x.get("source") for x in data["items"] if x.get("type") == "news"}
     added = []
+    failures = []
     for task in work:
-        for entry in task():
+        try:
+            entries = task()
+        except Exception as exc:
+            failures.append(f"{task.__name__}: {exc}")
+            print(f"{task.__name__} failed: {exc}", file=sys.stderr)
+            continue
+        for entry in entries:
             if entry["id"] in ids: continue
             if entry["type"] == "news" and entry.get("source") in known_urls: continue
             data["items"].append(entry)
@@ -273,6 +287,10 @@ def main():
             added.append(entry["id"])
     FEED.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Added {len(added)} items: {added}")
+    if failures and not added:
+        raise ValueError("; ".join(failures))
+    if failures:
+        print("Partial publication; missing sections will retry on next scheduled run", file=sys.stderr)
 
 if __name__ == "__main__":
     try:
