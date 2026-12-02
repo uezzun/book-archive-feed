@@ -910,6 +910,196 @@
           "body": "《Turtles, Termites, and Traffic Jams》, Mitchel Resnick, MIT Press. 원서 공식 도서 정보와 MIT 미디어랩 연구 기록을 확인했어. 함께 읽을 만한 자료는 필립 갤런터의 《What Is Generative Art?》(2003), 《Generative Art Theory》(2016), 《Artificial Intelligence and Problems in Generative Art Theory》(2019)야. 마지막 장의 링크에서 공유 해설 원문과 참고 자료를 열 수 있어. 오늘의 핵심 문장: 형태를 설계하는 것과 형태가 발생하는 조건을 설계하는 것은 서로 다른 종류의 창작이다. 이는 학습 내용을 종합한 문장이며 저자의 직접 인용은 아니야. 검증되지 않은 원서 이미지나 인용문은 사용하지 않았어."
         }
       ]
+    },
+    {
+      "id": "book-2026-12-03",
+      "type": "book",
+      "date": "2026-12-03",
+      "title": "What is Media Archaeology?",
+      "author": "Jussi Parikka",
+      "summary": "유약의 얼룩을 실패로 버릴지, 다음 이미지의 출발점으로 삼을지는 물질만이 결정하지 않는다. 무엇을 기록하고, 무엇을 걸러 내고, 어떤 장치에서 다시 보여 주는지도 그 판단을 바꾼다. 파리카는 초기 영화의 감각 장치에서 출발해 전신의 잡음, 소프트웨어 아카이브, 폐기된 영상 규격을 다루는 예술로 이 문제를 확장한다. 특히 5장 「잡음과 사고의 지도 그리기」는 우연을 무조건 찬양하지 않으면서도, 정상 작동만 봐서는 드러나지 않는 매체의 규칙을 읽는 법을 보여 준다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))",
+      "source": "https://www.politybooks.com/bookdetail?book_slug=what-is-media-archaeology--9780745650258",
+      "sections": [
+        {
+          "title": "01 | 판본, 확인 범위, 선정 이유",
+          "body": "유시 파리카의 영어 단독 저서. 2012년 케임브리지의 Polity Press에서 초판이 나왔다. 종이책 ISBN은 양장 978-0-7456-5025-8, 반양장 978-0-7456-5026-5다. 오르후스대 연구 서지는 205쪽, Wiley 상품 페이지는 200쪽으로 표기하므로, 아래에서는 총쪽수 대신 확인한 인쇄본의 쪽 번호를 쓴다. 오르후스대 공식 소개에 따르면 파리카는 디지털 미학과 문화를 연구하고 가르치며, 미디어 이론과 예술 기획을 함께 해 왔다. ([politybooks.com](https://www.politybooks.com/bookdetail?book_slug=what-is-media-archaeology--9780745650258&utm_source=openai))\n\n확인 범위: Polity·Wiley의 도서 정보와 저자의 출간 글을 대조했다. 별도로 접근한 2012년판 PDF에는 판권면, 목차, 도판 목록, 1장부터 결론까지의 본문(인쇄본 1–167쪽), 주석·참고문헌·색인이 들어 있다. 이 답변을 위해 각 장의 논지와 아래에 다룬 사례 대목을 원문에서 확인했고, 3.1번 도판은 판면과 작가가 공개한 사진을 직접 대조했다. 전 페이지를 정독하거나 책이 인용한 사료를 모두 독립 검증한 것은 아니다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n선정 이유: 이전 목록과 중복되지 않으며, 조이트로프 같은 광학 장치와 디지털 영상 사이를 단순한 발전사로 잇지 않고, 유약의 편차와 영상의 잡음을 비교하되 둘을 같은 현상으로 뭉뚱그리지 않을 이론적 기준을 준다. LED 회로 입문서나 난수 생성 교재는 아니다."
+        },
+        {
+          "title": "02 | 1장 Introduction: Cartographies of the Old and the New — 1–18쪽",
+          "body": "이 책은 디지털 문화의 기원을 하나로 정리하는 역사가 아니다. 지금 새롭다고 불리는 매체를, 한때 새로웠지만 잊히거나 다른 용도로 살아남은 매체를 통해 다시 보는 방법론이다. 서두의 스팀펑크와 빈티지 문화는 그 방법의 입구다. 파리카가 주목하는 것은 낡은 장치의 외관보다, 이미 닫힌 것처럼 보이는 기술의 용도를 다시 열어 볼 수 있다는 점이다. 동시에 복고가 과거를 예쁘게 소비하는 향수에 머무를 위험도 짚는다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n1장은 두 가지 다른 역사 읽기를 나란히 놓는다. 에르키 후타모는 몰입의 약속처럼 서로 다른 시대의 매체에서 되풀이되는 문화적 모티프를 추적한다. 지크프리트 칠린스키는 오히려 표준이 되지 못한 기술과 감각의 변이에서 역사의 다른 가능성을 찾는다. 전자가 ‘왜 또 이 약속인가?’라고 묻는다면, 후자는 ‘이 방식 말고 무엇이 가능했는가?’라고 묻는다. 반복되는 관습을 찾는 일과 사라진 차이를 찾는 일 모두 현재의 기술이 필연적 결과였다는 설명을 흔든다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n책의 순서는 이 문제를 점점 구체화한다. 2–4장은 관객의 감각, 실현되지 않은 매체, 기계의 물질적 작동을 각각 출발점으로 삼는다. 5장은 잡음 하나를 따라가며 이 방법이 실제로 무엇을 밝혀내는지 보여 준다. 6–7장은 그 결과를 보존과 예술 제작의 문제로 옮기고, 결론은 매체가 폐기된 뒤에도 이어지는 물질의 시간까지 다룬다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))"
+        },
+        {
+          "title": "03 | 2장 Media Archaeology of the Senses: Audiovisual, Affective, Algorithmic — 19–40쪽",
+          "body": "신영화사가 제공한 출발점은 초기 영화를 미숙한 이야기 영화로 보지 않는 것이다. 톰 거닝의 ‘어트랙션’이라는 관점에서는 이야기 전달에 앞서 관객 앞에 무엇을 내보이고 어떤 반응을 일으키는지가 중요하다. 파리카는 여기서 한 걸음 더 나아가 눈만이 아니라 손, 몸의 움직임, 자극을 받아들이는 역치까지 분석에 넣는다. 페나키스티스코프의 짧은 동작은 줄거리를 따라 전진하기보다 고리처럼 되풀이된다. 손잡이로 돌리는 뮤토스코프에서는 관객이 속도를 바꾸거나 특정 프레임에서 멈출 수 있다. 조이트로프는 28쪽에서 조이 벨로프가 퀵타임 영상과 비교한 장치 중 하나로 등장한다. 조이트로프와 디지털 인터페이스가 동일하다는 말이 아니라, 관객이 이미지의 시간에 개입한다는 발상이 디지털에서 처음 생기지는 않았다는 말이다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n후반부가 더 중요하다. 손과 눈의 참여를 복원하는 것만으로는 디지털 영상에 충분히 접근할 수 없기 때문이다. 파리카는 조너선 크래리가 역사화한 관찰자의 몸에서 출발해, 프리드리히 키틀러를 경유하며 그 몸이 직접 감지하지 못하는 계산으로 옮겨 간다. 가령 화면의 격자는 이미지를 보여 주는 동시에 그 이미지의 특정 지점을 좌표로 지정할 수 있게 한다. 화면에서 보이는 것과, 화면이 보이기까지 압축·전송·연산되는 것은 서로 다른 분석 대상이다. 이 장의 성과는 둘 중 하나를 버리는 대신, 손잡이를 돌리는 관객의 시간과 장치가 신호를 처리하는 시간을 함께 묻게 한다는 데 있다. 다만 그 연결은 직접적인 기술 계보를 입증하는 것이 아니라, 어떤 작동을 비교할지 정하는 방법이다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))"
+        },
+        {
+          "title": "04 | 3장 Imaginary Media: Mapping Weird Objects — 41–62쪽",
+          "body": "게브하르트 젱뮐러의 《A Parallel Image》가 던지는 질문은 간단하다. 움직이는 영상을 줄 단위로 나누어 순서대로 보내는 방식이 발명되지 않았다면? 프란츠 뷔힝거와 협업한 이 설치는 약 2,500개의 광감지 소자를 같은 수의 작은 전구에 구리선으로 각각 연결한다. 일반적인 직렬 전송의 시간 순서를 따르는 대신, 송신판의 한 지점과 수신판의 한 지점이 전선 하나로 대응한다. 전구 배열이지 LED 패널은 아니다. 작품에서 탁월한 부분은 영상 자체만큼이나 두 판 사이의 배선이 눈에 들어온다는 점이다. 무엇을 전송했는지뿐 아니라 어떤 연결을 통해 전송했는지가 관람 대상이 된다. 파리카에게 이 작품은 잊힌 발명품을 발굴한 증거가 아니라, 역사가 달랐을 경우를 실제 장치로 만들어 현재의 표준을 낯설게 하는 비평이다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n조이 벨로프는 기술적 대안에 다른 질문을 더한다. 《Beyond》의 파노라마와 퀵타임 영상은 초기 영상 장치와 초기 디지털 영상 양쪽의 불안정하고 매끄럽지 않은 면을 살린다. 《Charming Augustine》에서는 살페트리에르 병원의 환자 오귀스틴을 통해 초기 영상의 역사와 여성의 몸을 관찰·전시하는 제도를 함께 묻는다. 파리카가 보기에 이것은 칠린스키의 ‘다르게 존재할 수 있었던 매체들’이라는 발상을 보완한다. 대안 장치를 발명하는 것과, 그 장치에서 누가 기록의 대상이 되고 누가 기록을 통제하는지 묻는 것은 별개의 일이다. 상상된 매체를 연구한다는 것은 환상을 사실로 믿는 것이 아니라, 환상이 어떤 장치와 제도 안에서 설득력을 얻었는지 살피는 일이다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))",
+          "image": "https://www.gebseng.com/08_a_parallel_image/schmiede_hallein_2009-10/preview/a_parallel_image_10.jpg",
+          "caption": "게브하르트 젱뮐러, 프란츠 뷔힝거 협업, 《A Parallel Image》. 2009년 슈미데 할라인 설치 사진. 원서 42쪽 도판 3.1에 흑백으로 실린 사진의 작가 공개 컬러 미리보기. © Gebhard Sengmüller. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))",
+          "image_source": "https://www.gebseng.com/08_a_parallel_image/schmiede_hallein_2009-10/index.shtml"
+        },
+        {
+          "title": "05 | 4장 Media Theory and New Materialism — 63–89쪽",
+          "body": "이 장에서 물질성은 단순히 장치가 무엇으로 만들어졌는가를 뜻하지 않는다. 키틀러의 ‘담론 네트워크’는 한 문화가 어떤 것을 골라 기록하고, 저장하고, 처리할 수 있게 해 주는 기술과 제도의 연결을 가리킨다. 축음기는 발화의 뜻을 골라 받아쓰지 않는다. 말과 함께 호흡과 마찰음도 새긴다. 타자기는 손글씨의 형태를 그대로 옮기는 대신 입력을 구분된 문자 단위로 처리한다. 이렇게 보면 기록 장치는 이미 생긴 의미를 나르는 통로가 아니라, 무엇이 기록 가능한 흔적이 될지를 바꾸는 조건이다. 파리카는 키틀러를 단순한 기술결정론자로 처리하지 않는다. 예술·과학·기술이 서로를 구성한다는 강점을 읽으면서도, 결국 과학과 기술 쪽에 더 큰 설명력이 주어진다는 편향도 지적한다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n볼프강 에른스트의 논의에서는 물질성에 시간이 더해진다. 영상에 재생 시간이 있다는 것과, 장치가 특정한 간격과 순서를 맞춰야 그 영상이 성립한다는 것은 다르다. 파리카가 소개하는 시간 임계성은 후자에 해당한다. 이미지가 관객에게 보이기 전부터 기계 내부에서는 계산과 신호 처리가 이미 시간을 조직한다. 다만 파리카는 에른스트가 이런 작동을 정교하게 설명하는 데 비해, 그것이 권력이나 정치경제와 어떻게 연결되는지는 충분히 풀지 않는다고 본다. 회로를 분석하는 것이 사회적 설명을 대체하는 게 아니라, 사회적 설명에서 놓친 층을 보태야 한다는 긴장이 다음 두 장을 이끈다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))"
+        },
+        {
+          "title": "06 | 5장 Mapping Noise and Accidents — 90–112쪽: 잡음은 어디서 생기는가",
+          "body": "5장은 철도 사고를 예로 들어, 새 기술이 새 능력뿐 아니라 이전에는 없던 종류의 사고 가능성도 만든다는 데서 출발한다. 이어 축음기의 홈으로 들어간다. 파리카가 인용하는 폴 드마리니스의 구분에 따르면, 초기 녹음에는 의도한 음성이나 음악 외에도 주변 소리, 기어와 스프링이 내는 기계음, 시연 때 같은 실린더에 거듭 녹음하고도 지워지지 않은 이전 자국이 섞인다. 완성된 녹음에 잡음이 붙었다는 말만으로는 이 차이를 설명할 수 없다. 방의 소리, 기계의 소리, 이전 사용의 흔적은 서로 다른 경로로 생긴다. 마지막 것은 특히 우연한 소리라기보다, 기록 표면이 앞선 사용을 불완전하게 지운 결과다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf?utm_source=openai#page=101))\n\n1950년대 IBM 메인프레임 수리공 이야기는 이 구분을 뒤집는다. 익숙하지 않은 귀에는 소음인 기계의 리듬이, 수리공에게는 명령이 어떻게 처리되는지 또는 이상이 있는지 가리키는 단서였다. 파리카가 여기서 보여 주는 것은 잡음의 물리적 실재를 부정하지 않고도 그 분류가 달라질 수 있다는 점이다. 동일한 소리를 듣더라도 음악 녹음을 평가하는 사람과 기계를 진단하는 사람이 보존할 것은 다르다. 케이지의 《4′33″》이 주변과 몸의 소리에 주의를 돌리는 방식과도 닮았지만, 작품의 감상 규칙을 바꾸는 일과 기술자가 고장을 식별하는 일의 목적은 다르다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n섀넌의 통신 모형에 이르면 이 문제는 기술적으로 다시 정의된다. 96쪽 도판에서 잡음원은 전송에 개입하는 별도 항목이지만, 바로 그 때문에 통신을 설명하는 도식 안에 들어 있다. 수신된 신호가 송신한 신호와 얼마나 달라졌는지는 메시지의 뜻을 이해했는지와 별개로 다룰 수 있다. 파리카가 이 도식에서 읽어 내는 역설은, 통신이 잡음을 제거하려 할수록 오히려 무엇을 잡음으로 구별하고 어떻게 다룰지 명시해야 한다는 것이다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))"
+        },
+        {
+          "title": "07 | 5장 심화 — 전신의 방해와 무작위는 왜 다른가",
+          "body": "장의 후반은 잡음의 역사를 1948년의 정보이론에서 시작하지 않는다. 파리카는 19세기 광학 전신의 사례로 돌아가, 오류를 줄이려던 운영 절차가 의도적 교란의 여지도 만들었음을 보여 준다. 책이 소개하는 1836년 사례에서는 금융업자들이 전신 운용자를 매수해 거래에 유리한 정보를 얻었다. 여기서 중요한 것은 교란의 기법이 아니라, 같은 망과 같은 규칙이 통신의 질서를 보장하는 동시에 그 질서 바깥의 이익에 이용될 수 있었다는 점이다. 교란을 정의하는 기준에는 수신 정확도뿐 아니라 누가 망을 사용할 권한이 있는지, 어떤 정보가 경제적 가치를 갖는지도 들어온다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n이 장의 가장 생산적인 비교는 실린더의 잔류 흔적, 통신 채널의 잡음, 고의적인 전신 교란을 한 자리에 놓으면서도 발생 원인을 같다고 하지 않는다는 데 있다. 수신 결과만 보면 모두 ‘기대와 다른 것’이지만, 앞선 기록이 남은 것인지, 신호에 물리적 변동이 섞인 것인지, 사람이 규칙을 다른 목적으로 사용한 것인지는 따로 밝혀야 한다. 장 끝에서 글리치 예술과 기록의 문제로 돌아오는 이유도 여기에 있다. 원래 제거할 대상으로 취급된 것이 작품에서는 전면으로 나올 수 있고, 기록에서는 이전 작동의 증거가 될 수 있다. 이 전환은 잡음이 사라졌다는 뜻이 아니라 무엇을 보존할 것인가가 바뀌었다는 뜻이다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n비판적으로 읽으면, 이 장의 넓은 ‘잡음’ 개념은 서로 다른 사례를 연결하는 데 강하지만 하나의 원인 설명으로 쓰기에는 너무 넓다. 물리적 요동, 반복되는 공정 편차, 의도적인 방해, 프로그램으로 만든 무작위 변화를 모두 우연이라 부르면 무엇이 작동했는지 놓친다. 이 장에서 가져갈 가장 날카로운 질문은 ‘이 결과가 랜덤인가?’ 하나가 아니다. ‘어느 단계에서 생겼고, 누구에게 방해였으며, 무엇의 증거로 남길 수 있는가?’를 나누어 묻는 것이다."
+        },
+        {
+          "title": "08 | 6장 Archive Dynamics: Software Culture and Digital Heritage — 113–135쪽",
+          "body": "마크 핸슨과 벤 루빈의 《Listening Post》는 공개 채팅방과 게시판 등에서 가져온 텍스트 조각을 진공 형광 표시 장치와 합성 음성으로 제시한다. 파리카가 이 작품을 고른 이유는 온라인 문장을 많이 모아서가 아니다. 입력이 들어오고, 소프트웨어가 그것을 처리하고, 문자와 소리가 시간에 맞춰 나타나는 일이 작품의 일부이기 때문이다. 화면을 녹화하면 한 번의 실행을 남길 수 있다. 그러나 그 녹화만으로는 다른 입력에서 작품이 어떻게 달라지는지, 화면과 음성이 어떤 타이밍으로 만나야 하는지 재실행할 수 없다. 파일을 보유하는 것과 작동을 보존하는 것은 같은 일이 아니다. ([earstudio.com](https://www.earstudio.com/projects/project-page/listening-post?utm_source=openai))\n\n매슈 커셴바움의 저장 매체 연구는 반대쪽에서 같은 문제를 보여 준다. 화면에 나타난 이미지가 전부라면, 화면에 바로 드러나지 않는 메타데이터나 그것을 읽는 소프트웨어, 저장 매체에 데이터를 새기는 방식은 모두 분석에서 사라진다. 베를린 훔볼트대의 매체고고학 컬렉션 ‘푼두스’는 이 문제를 전시장 차원에서 다룬다. 프락시노스코프와 음극선관 등을 외관만 보존한 유물로 보는 데서 그치지 않고, 실제 작동시켜 관찰할 수 있는 연구 대상으로 삼는다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n이 장의 난점은 원형을 실행한다고 해서 옛 환경 전체가 되돌아오는 것은 아니라는 데 있다. 장치와 부품이 남아 있어도 입력을 공급하던 네트워크와 참여 관습은 다를 수 있다. 파리카도 기술적 작동을 정교하게 설명하는 아카이브가 노동, 주체, 플랫폼의 경제를 놓치면 불충분하다고 지적한다. 따라서 보존의 첫 결정은 ‘무엇을 남길까’에 앞서 ‘이 작품에서 무엇이 같아야 같은 작품으로 볼 수 있는가’다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))"
+        },
+        {
+          "title": "09 | 7장 Practising Media Archaeology: Creative Methodologies for Remediation — 136–158쪽",
+          "body": "파리카는 매체고고학적 예술을 하나의 장르로 규정하지 않고, 실제 작품이 과거와 관계 맺는 방식을 나눈다. 역사적 인물을 소재로 삼는 작품, 다른 기술사를 가정하는 작품, 폐기된 장치를 다시 쓰는 작업, 존재하지 않았던 매체를 제작하는 작업, 실재하는 아카이브를 재편집하는 작업, 현재의 기계 내부에 가려진 작동을 드러내는 작업이다. 범주는 겹친다. 중요한 차이는 낡은 기계를 화면에 등장시키는 것과, 그 기계의 작동이 작품의 형식과 관객 경험을 실제로 바꾸게 하는 것 사이에 있다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n로사 멘크먼의 《The Collapse of PAL》은 그 차이를 선명하게 드러낸다. 두 화면으로 제시된 퍼포먼스는 아날로그 컬러 텔레비전 규격 PAL의 퇴장을 다루면서 게임기, 오작동하는 디지털 카메라, 압축 흔적, 피드백을 함께 사용한다. 따라서 화면에서 보이는 모든 일그러짐을 PAL 고유의 특징이라고 부르면 오독이다. 작품은 구식 규격을 순수하게 복원하는 대신, 서로 다른 세대의 신호와 장치를 한 공연에 놓아 매끄러운 디지털 전환이라는 서사를 흔든다. 파리카에게 발명품 전체보다 규격·신호·부품을 따라가는 역사가 유용한 이유다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n이 장은 재사용을 정치적 문제로도 다룬다. 나사 대신 접착제로 닫힌 외함은 사소한 설계 차이처럼 보이지만, 사용자가 열고 고쳐 다시 쓸 수 있는 범위를 바꾼다. 파리카와 가넷 허츠가 말하는 ‘좀비 미디어’의 요점은 옛 기계가 멋있다는 데 있지 않다. 버려진 장치를 다르게 작동시켜 누가 수리와 재사용을 결정하는지 묻게 하는 데 있다. 그 기준에서 보면, 글리치처럼 보이는 필터를 덧씌우는 것과 어떤 규격이나 부품이 왜 그런 흔적을 남기는지 보여 주는 것은 서로 다른 작업이다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))"
+        },
+        {
+          "title": "10 | Conclusions: Media Archaeology in Digital Culture — 159–167쪽",
+          "body": "결론은 앞선 장들의 물질성을 세 층으로 나누어 되짚는다. 첫째, 몸과 노동을 포함하는 문화적 실천. 둘째, 유리·화학물질·광물처럼 장치를 만드는 재료. 셋째, 회로와 프로토콜 등 그 장치를 작동시키는 기술적 구성이다. 사람과 제도를 중시하는 매체사와 채널·신호를 중시하는 독일 매체 이론을 양자택일하지 않는다. 예컨대 회로 분석은 장치의 시간과 동작을 설명할 수 있지만 그 장치를 누가 관리하고 누구의 노동으로 유지하는지까지 자동으로 설명하지는 않는다. 반대로 제도사만으로는 보존해야 할 작동 조건을 알아내기 어렵다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n책의 마지막에서 먼지와 전자폐기물이 등장하는 것은 그래서 중요하다. 제품이 시장에서 퇴장하는 시간과, 장치를 이룬 물질이 폐기된 뒤 환경에 남는 시간은 다르다. 파리카는 제니퍼 개브리스의 논의를 끌어와 ‘실패’를 채택되지 못한 발명이나 되살릴 만한 골동품에 한정하지 않는다. 어떤 매체의 사용이 끝났다는 말에는 그 물질적 여파가 끝났다는 보장이 없다. 이 대목은 1장의 빈티지 취향으로 되돌아가되 질문을 바꾼다. ‘무엇을 다시 살릴 수 있는가?’만이 아니라 ‘무엇이 이미 남아 있으며, 그 잔류의 비용을 누가 감당하는가?’다. 동시에 결론은 희귀한 장치와 기묘한 사례를 모으는 것만으로는 엄밀한 역사가 되지 않는다는 비판도 받아들인다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))"
+        },
+        {
+          "title": "11 | 작업에 한 가지 적용 · 원문과 출판사 링크",
+          "body": "같은 도자 표면 이미지 묶음을 두 벌로 배열해 보라. 하나는 소성·채록 순서, 다른 하나는 AI가 제안한 순서로 두고, 두 배열을 각각 조이트로프와 LED 화면에서 보여 준다. 아름다운 편차를 골라내는 데서 그치지 말고, 유약에서 생긴 흔적, 촬영에서 달라진 모습, 배열과 표시가 만든 리듬을 구분해 기록하면 5장의 질문이 작품의 형식에 들어온다.\n\n짧은 원문 인용: “Time is then not only the external framework of history” — 파리카, 6장 133쪽. 바로 뒤에서 저자는 시간이 역사를 서술하는 바깥의 틀일 뿐 아니라 기계의 작동을 규정하는 기술적 특성이라고 설명한다. ([memoof.me](https://memoof.me/download/1131/pdf/1131.pdf))\n\n영어 원문 미리보기(Google Books): https://books.google.com/books?id=yhNBHxSddkgC ([books.google.com](https://books.google.com/books?id=yhNBHxSddkgC&utm_source=openai))\n저자 공식 출간 글과 목차(Machinology): https://jussiparikka.net/2012/05/08/what-is-media-archaeology-out-now/ ([jussiparikka.net](https://jussiparikka.net/2012/05/08/what-is-media-archaeology-out-now/))\nWiley 판본별 서지와 장 시작 쪽: https://www.wiley.com/en-us/what-is-media-archaeology-p-9780745650265 ([wiley.com](https://www.wiley.com/en-us/what-is-media-archaeology-p-9780745650265?utm_source=openai))\nPolity Press 공식 도서 페이지: https://www.politybooks.com/bookdetail?book_slug=what-is-media-archaeology--9780745650258 ([politybooks.com](https://www.politybooks.com/bookdetail?book_slug=what-is-media-archaeology--9780745650258&utm_source=openai))"
+        }
+      ],
+      "presentation": "cards",
+      "content_revision": 1,
+      "original_url": "https://www.politybooks.com/bookdetail?book_slug=what-is-media-archaeology--9780745650258",
+      "original_label": "책 원문·소개"
+    },
+    {
+      "id": "news-2026-12-03-01",
+      "type": "news",
+      "date": "2026-12-03",
+      "title": "DATALAND 첫 AI 레지던시전: 실시간 반주와 무성영화 복원을 한자리에",
+      "summary": "로스앤젤레스의 《Plus Ultra》는 AI를 실시간 작곡, 기후 예측 비평, 영화 아카이브 재해석에 서로 다르게 사용한다.",
+      "source": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+      "published_date": "2026-12-01",
+      "sections": [
+        {
+          "title": "공동 주최 측이 공개한 내용",
+          "body": "구글 아츠 앤 컬처와 DATALAND는 첫 AI 예술가 레지던시의 결과전 《Plus Ultra》를 로스앤젤레스 더 그랜드 LA의 임시 전시 공간에서 2026년 12월 2일부터 2027년 3월 15일까지 무료로 연다고 밝혔다. 500명이 넘는 지원자 중 선정된 마야 맨, 루시아 레볼리노, 페니 슬링어, 제스 스턴스가 6개월간 작업했다. 12월 1일자 원문은 공동 주최 측이 작품별 제작 방식을 소개한 글로, 독립적인 전시 평론은 아니다. ([blog.google](https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/))"
+        },
+        {
+          "title": "실시간 생성과 예측 모델 비평의 차이",
+          "body": "마야 맨의 노래방 형식 설치에서는 네 단어를 중심으로 구성한 가사와 AI 모델이 실시간으로 계속 생성하는 반주가 만난다. 실시간 생성이라고 확인되는 요소는 반주이며, 화면의 모든 요소를 AI가 즉석에서 만든다는 뜻은 아니다. 레볼리노의 《Mean Prognosticator》는 공간 음향을 갖춘 12채널 웹 기반 영상 설치다. 과거 데이터로 학습하는 예측 모델이 극단적 기상 사례를 평균 쪽으로 약화할 수 있다는 문제를 다룬다. 이는 작품이 제기하는 질문이지 모든 예측 모델에 대한 실증 결론은 아니다. ([blog.google](https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/))"
+        },
+        {
+          "title": "무성영화의 손상은 무엇으로 남는가",
+          "body": "제스 스턴스의 《Picture Palace》는 영국 브라이턴과 호브를 출발점으로, 현장 해설과 음악이 함께했던 초기 무성영화의 공동 관람 문화를 돌아본다. 작품은 아카이브 영상과 AI 보조 복원 영상을 단일 채널 투사 안에 병치한다. 해석상 이 병치의 핵심은 어느 영상이 더 깨끗한가보다, 복원본에서 확인된 기록과 새로 추정해 채운 부분을 관객이 어떻게 구별하느냐에 있다. 도자 표면 영상에도 원본 촬영과 AI 보정본을 나란히 제시하면 유약의 흔적과 디지털 개입을 구분해 보여줄 수 있다. ([blog.google](https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-03-02",
+      "type": "news",
+      "date": "2026-12-03",
+      "title": "ICA 보스턴, 회전 거울로 조이트로프를 변주하는 전시 발표",
+      "summary": "오쿠이 오크포크와실리와 피터 본은 회전 거울, 천 위의 영상, 무용수의 즉흥 움직임으로 관객이 동작을 보는 방식을 바꾼다.",
+      "source": "https://www.icaboston.org/articles/ica-boston-opens-sweat-variant-luminous-and-indiscreet-on-feb-11-2027/",
+      "published_date": "2026-12-01",
+      "sections": [
+        {
+          "title": "발표와 실제 개막은 다른 날짜",
+          "body": "ICA 보스턴은 2026년 12월 1일 오쿠이 오크포크와실리와 피터 본의 《sweat variant: luminous and indiscreet》를 발표했다. 개막 예정일은 2027년 2월 11일이다. 두 사람은 1996년부터 함께 춤, 연극, 조각, 영상, 소리, 글을 결합해 왔다. 이번에는 공연을 무대에서 한 차례 보여주는 대신, 갤러리 설치를 전시 기간에 유지하면서 일부 날짜에 현지 무용수들이 참여하는 세 시간짜리 움직임 실천을 진행할 예정이다. ([icaboston.org](https://www.icaboston.org/articles/ica-boston-opens-sweat-variant-luminous-and-indiscreet-on-feb-11-2027/))"
+        },
+        {
+          "title": "회전 거울: 움직임을 잇기보다 끊어 보여주기",
+          "body": "아일랜드 현대미술관이 커미션한 《my tongue is a blade》는 돌아가는 거울 배열로 움직임을 가리거나 여러 조각으로 나누면서 관객의 모습도 반사한다. ICA는 이 장치가 조이트로프의 논리를 환기한다고 설명한다. 다만 조이트로프를 그대로 복원한 작품은 아니다. 해석상 흥미로운 반전은 하나의 매끈한 동작을 보여주는 데 있지 않고, 회전 구조가 가시성을 끊어 관객에게 누가 움직였고 무엇이 보이지 않았는지 의식하게 한다는 데 있다. ([icaboston.org](https://www.icaboston.org/articles/ica-boston-opens-sweat-variant-luminous-and-indiscreet-on-feb-11-2027/))"
+        },
+        {
+          "title": "투사면이 돌아갈 때: 영상과 실연의 두 시간",
+          "body": "《where you go full, volume 5》는 천 조각이 달린 다섯 개의 매달린 조각을 천천히 회전시킨다. 관객은 그 천 위에서 무용수들이 별도의 공연을 준비하며 즉흥적으로 움직이는 기록을 본다. 피터 본이 구성한 소리가 함께 흐르고, 다른 설치 주변에서는 정해진 날짜에 독무와 이인무가 현장에서 전개된다. 따라서 녹화된 동작의 시간, 투사면이 도는 시간, 현장 무용수와 관객이 공유하는 시간을 구별해서 볼 수 있다. ([icaboston.org](https://www.icaboston.org/articles/ica-boston-opens-sweat-variant-luminous-and-indiscreet-on-feb-11-2027/))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-03-03",
+      "type": "news",
+      "date": "2026-12-03",
+      "title": "NADA 마이애미 현장: 실제로 도는 회전목마와 유약을 입힌 석기",
+      "summary": "개막 현장 보도에서 기계적으로 회전하는 조각과 유약·채색을 사용한 도자 조각이 서로 다른 방식으로 표면을 드러냈다.",
+      "source": "https://www.axios.com/local/miami/2026/12/01/axios-miami-nada-art-fair-art-basel-2026",
+      "published_date": "2026-12-01",
+      "sections": [
+        {
+          "title": "아트바젤 본행사와 구별되는 현장",
+          "body": "Axios Miami는 2026년 12월 1일 NADA 마이애미의 첫날을 현장에서 취재했다. 제24회 NADA는 마이애미비치 컨벤션센터의 아트바젤과 별개로 아이스 팰리스 스튜디오에서 열렸다. 주최 측 일정에 따르면 12월 1일 초청 프리뷰 뒤 같은 날 오후 일반 관람이 시작됐으며, 12월 5일까지 열린다. Axios가 보도한 130곳 이상의 참가 규모와 개막일의 혼잡한 통로는 각각 행사 규모와 현장 인상을 가리키며, 거래 실적을 보여주는 수치는 아니다. ([axios.com](https://www.axios.com/local/miami/2026/12/01/axios-miami-nada-art-fair-art-basel-2026))"
+        },
+        {
+          "title": "회전목마의 실제 운동과 반사 표면",
+          "body": "벤저민 카브랄의 《A Soliloquy of Distant Memories (Hope for the Future)》는 동전을 넣어 작동시키는 회전목마에 라인스톤, 진주 장식, 거울을 더한 조각이다. 별도로 현장을 취재한 Observer는 작가가 아버지와 함께 1960년대 회전목마를 복원했다고 전했다. 이 작품이 움직여 보이는 것은 프레임을 교대로 보여주기 때문이 아니라 물체 자체가 돌기 때문이다. 해석상 기계의 반복 운동과 관람 각도에 따라 달라지는 표면 반사를 구별하면, 무엇이 반복되고 무엇이 매번 다르게 보이는지 선명해진다. ([axios.com](https://www.axios.com/local/miami/2026/12/01/axios-miami-nada-art-fair-art-basel-2026))",
+          "image": "https://observer.com/wp-content/uploads/sites/2/2026/12/FEIANADAMiami2026001.jpg?quality=80&w=970",
+          "caption": "NADA 마이애미 2026의 Feia 부스. 중앙에 벤저민 카브랄의 회전목마가 놓여 있다. 사진: 크리스 행키(@false_artifacts), Observer 공개.",
+          "image_source": "https://observer.com/2026/12/fair-news-nada-untitled-art-miami-2026-sales-highlights/"
+        },
+        {
+          "title": "도자 표면은 확인됐지만 소성의 우연성은 확인되지 않았다",
+          "body": "Observer의 추가 현장 보도에 따르면 찰스 모펫 갤러리는 바리 지퍼스타인의 유약을 입힌 석기 조각과 케니 리베로, 앤디 딘킨의 채색 도자 작업을 선보였다. 이 자료로 확인할 수 있는 것은 전시된 매체와 표면 처리의 종류까지다. 유약의 배합, 소성 중 변화, 작가가 편차를 의도적으로 받아들였는지는 확인되지 않는다. 따라서 회전목마의 반사와 도자 표면을 시각적으로 비교할 수는 있어도, 도자에 나타난 효과를 우연의 결과로 단정할 근거는 없다. ([observer.com](https://observer.com/2026/12/fair-news-nada-untitled-art-miami-2026-sales-highlights/))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-03-04",
+      "type": "news",
+      "date": "2026-12-03",
+      "title": "아트바젤 마이애미비치의 Zero 10 확대: 디지털 작품의 전시와 거래는 같은 문제가 아니다",
+      "summary": "디지털 부문 참가자는 12곳에서 21곳으로 늘었지만, 기사에서 집계한 19개 프로젝트 중 거래의 중심이 온체인인 경우는 두 건이었다.",
+      "source": "https://www.theartjournal.com/articles/as-art-basel-opens-in-miami-digital-art-faces-a-test",
+      "published_date": "2026-11-30",
+      "sections": [
+        {
+          "title": "부문 확대와 구매 비중 하락이 동시에 나타났다",
+          "body": "제니 풀턴은 11월 30일자 The Art Journal 기사에서 Zero 10 참가업체가 전년 12곳에서 21곳으로 늘고, 본부문 Galleries는 226곳에서 204곳으로 줄었다고 보도했다. 기사가 인용한 아트바젤·UBS 조사에서는 응답 수집가의 미술 지출 중 디지털 아트 비중이 14%에서 9%로 낮아졌다. 이 수치는 설문 응답자의 지출 구성이고, 부문 참가업체 수는 행사 편성 규모다. 어느 쪽도 12월 2일 현지 프리뷰 이후의 판매 총액을 뜻하지 않는다. ([theartjournal.com](https://www.theartjournal.com/articles/as-art-basel-opens-in-miami-digital-art-faces-a-test))"
+        },
+        {
+          "title": "디지털 제작, 물리적 설치, 온체인 거래를 분리해서 보기",
+          "body": "카렌 아키와 일라이 셰인먼이 기획한 이번 《Generation》에는 설치, 조각, 회화, 영상이 포함된다. 풀턴은 19개 프로젝트 중 거래의 중심이 블록체인에 기록되는 작품인 경우가 두 건이라고 집계했다. 아키는 이 변화를 단순한 시장의 ‘교정’이라고 부르지 않았다. 행사 공식 자료에는 라틴아메리카 초기 컴퓨터 예술을 소개하는 ISLAA의 역사적 전시도 있다. 따라서 블록체인 거래의 비중만으로 이 부문에 포함된 디지털 제작 방식이나 영상사의 범위를 설명할 수는 없다. ([theartjournal.com](https://www.theartjournal.com/articles/as-art-basel-opens-in-miami-digital-art-faces-a-test))",
+          "image": "https://www.theartjournal.com/_next/image?q=85&url=https%3A%2F%2F2ffgbymciqf94oxb.public.blob.vercel-storage.com%2Fzero-10-booth-study.webp%3F2026-11-30T16%3A56%3A08.992Z&w=2560",
+          "caption": "루크 섀넌의 《For You》와 《You Only Look Once: Unified, Real-Time Object Detection》(2026)을 위한 Zero 10 부스 구상 이미지. 실제 설치 사진이 아니다. 제공: Louise Alexander, The Art Journal 공개.",
+          "image_source": "https://www.theartjournal.com/articles/as-art-basel-opens-in-miami-digital-art-faces-a-test"
+        },
+        {
+          "title": "화면 기술: 작품에 스크린이 있다는 것만으로 LED 방식은 알 수 없다",
+          "body": "아트바젤은 DRIFT의 《Coded Nature》에서 5m 길이 화면의 디지털 형상이 관객의 움직임에 반응한다고 소개했지만, 이 설명만으로 패널 방식을 특정할 수는 없다. 기술적으로 직시형 LED는 픽셀의 빨강·초록·파랑 발광 소자를 직접 구동해 색을 만들며, 픽셀 피치는 인접 픽셀 중심 사이의 간격이다. 같은 도자 표면 영상이라도 관람 거리가 짧다면, 화면 격자가 유약의 미세한 흔적과 시각적으로 섞이는지 실제 크기로 확인하는 편이 좋다. ([artbasel.com](https://www.artbasel.com/stories/digital-artists-zero-10-shaping-art-basel-miami-beach-2026?lang=en&utm_source=openai))"
+        }
+      ]
+    },
+    {
+      "id": "theory-2026-12-03",
+      "type": "news",
+      "date": "2026-12-03",
+      "title": "필립 갤런터의 생성예술론: 작가는 어떤 결정을 시스템에 맡기는가",
+      "summary": "생성예술의 기준은 결과가 무작위처럼 보이는지가 아니라, 작품 형성의 일부가 일정한 자율성을 지닌 과정에 맡겨졌는지다.",
+      "source": "https://doi.org/10.1002/9781118475249.ch5",
+      "sections": [
+        {
+          "title": "쉬운 정의: 규칙을 만드는 일과 결과를 만드는 일",
+          "body": "갤런터에게 생성예술은 작가가 자연어 지시, 프로그램, 기계 또는 다른 절차를 작동시켜 작품을 만드는 결정의 일부를 맡기는 방식이다. 예컨대 작가가 모든 배열을 직접 고르는 것과, 배열 규칙을 정한 뒤 그 규칙이 개별 위치를 정하게 하는 것은 다르다. 자율성은 시스템에 의식이나 의도가 있다는 말이 아니다. 작가가 매 순간 다시 판단하지 않아도 정해진 과정이 작품의 일부를 형성한다는 뜻이다. 따라서 결과가 고정된 이미지나 물체로 남아도 제작 과정은 생성적일 수 있다. ([onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118475249.ch5))"
+        },
+        {
+          "title": "주요 저작: 질서와 무질서는 작품의 순위표가 아니다",
+          "body": "갤런터는 2003년 학술대회 논문 《What Is Generative Art? Complexity Theory as a Context for Art Theory》에서 강한 질서부터 강한 무질서까지 생성 시스템을 비교했다. 단순 반복은 압축해 설명하기 쉽고, 무작위적인 결과에는 설명할 만한 규칙성이 거의 없지만, 두 경우 모두 구조와 변이가 함께 나타나는 복잡성과는 다르다. 2016년 《A Companion to Digital Art》의 〈Generative Art Theory〉에서는 이 논의를 창작과 저자성의 문제로 확장했다. 복잡한 시스템이 단순한 시스템보다 더 좋은 작품을 만든다는 주장은 아니다. ([generativeart.com](https://www.generativeart.com/on/cic/papersGA2003/a22.htm))"
+        },
+        {
+          "title": "작품 사례 1: 솔 르윗의 점은 자유롭지만 근거가 있다",
+          "body": "솔 르윗의 《Wall Drawing 305》(1977)에서 실행자는 벽에 점 100개의 위치를 정한다. MASS MoCA에 따르면 벽의 모서리, 중점, 중심 등에서 출발한 선과 호의 교차가 점을 특정하고, 실행자는 각 점이 어떻게 정해졌는지 옆에 적는다. 여기서 무작위란 난수로 모든 좌표를 똑같은 확률로 추첨한다는 뜻이 아니다. 해석상 점을 특정하는 규칙은 공개하되 전체가 미리 계획한 무늬가 되지 않도록 위치 선택을 열어 둔 것이다. 관객은 결과와 함께 그 결과를 낳은 판단의 흔적도 읽을 수 있다. ([massmoca.org](https://massmoca.org/event/walldrawing305/))"
+        },
+        {
+          "title": "작품 사례 2: 한스 하케의 물방울에는 원인이 있지만 도안은 없다",
+          "body": "한스 하케의 《Condensation Cube》는 투명한 아크릴 상자 속 물이 증발하고 응결하면서 벽에 물방울과 흐름을 만드는 작업이다. 로스앤젤레스 현대미술관과 바르셀로나 현대미술관은 주변 환경과 작품 내부의 변화가 서로 연결된다고 설명한다. 여기서 정확한 자국을 미리 그릴 수 없다는 사실은 자국이 아무 원인 없이 생긴다는 뜻이 아니다. 이 사례를 갤런터의 틀로 읽으면, 작가가 용기와 재료를 정한 뒤 물리 과정에 표면의 변화를 맡긴 것으로 볼 수 있다. 통계적 무작위 추첨과 물질의 예측하기 어려운 변화는 구별해야 한다. ([moca.org](https://www.moca.org/artworks/condensation-cube?utm_source=openai))"
+        },
+        {
+          "title": "비판과 한계: 자율성이 저자성과 책임을 대신 설명하지는 않는다",
+          "body": "갤런터 자신도 모든 제작에 물리 법칙이 작용한다는 이유만으로 모든 작품을 생성예술이라 부를 수는 없다고 본다. 이 틀의 한계는 어느 정도의 통제 위임이면 충분한지 경계가 흐리고, 위임 사실만으로 누가 데이터와 재료를 골랐는지, 누구의 노동이 빠졌는지, 누가 최종 결과를 다시 선별했는지 설명할 수 없다는 점이다. 특히 AI가 배열을 제안하더라도 사람이 결과를 전부 재편집하면 제작 단계의 자율성과 최종 편집권은 별도로 따져야 한다. 적용 제안: 도자 표면 영상에서 소성이 만든 편차, AI가 맡은 컷 순서, 작가가 정한 제외 기준을 따로 기록해 보자. ([generativeart.com](https://www.generativeart.com/on/cic/papersGA2003/a22.htm))"
+        }
+      ]
     }
   ]
 }
