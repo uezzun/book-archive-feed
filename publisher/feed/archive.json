@@ -1100,6 +1100,208 @@
           "body": "갤런터 자신도 모든 제작에 물리 법칙이 작용한다는 이유만으로 모든 작품을 생성예술이라 부를 수는 없다고 본다. 이 틀의 한계는 어느 정도의 통제 위임이면 충분한지 경계가 흐리고, 위임 사실만으로 누가 데이터와 재료를 골랐는지, 누구의 노동이 빠졌는지, 누가 최종 결과를 다시 선별했는지 설명할 수 없다는 점이다. 특히 AI가 배열을 제안하더라도 사람이 결과를 전부 재편집하면 제작 단계의 자율성과 최종 편집권은 별도로 따져야 한다. 적용 제안: 도자 표면 영상에서 소성이 만든 편차, AI가 맡은 컷 순서, 작가가 정한 제외 기준을 따로 기록해 보자. ([generativeart.com](https://www.generativeart.com/on/cic/papersGA2003/a22.htm))"
         }
       ]
+    },
+    {
+      "id": "book-2026-12-04",
+      "type": "book",
+      "date": "2026-12-04",
+      "title": "Into the Universe of Technical Images",
+      "author": "Vilém Flusser (빌렘 플루서)",
+      "summary": "플루서는 사진·영화·텔레비전·컴퓨터 화면을 세계를 그대로 보여주는 창이 아니라, 장치가 추상적인 요소를 조합해 만들어 낸 감각적 표면으로 읽는다. 여기서 출발한 책은 곧 정치적인 질문으로 넘어간다. 장치가 수많은 변형을 만들어 낼 수 있다면, 무엇을 남길지, 언제 멈출지, 누가 다음 조합의 규칙을 바꿀지를 누가 결정하는가? 선정 이유: 이전 목록과 중복되지 않으면서, 도자 표면의 촬영과 AI 배열을 하나의 제작 과정으로 보되 물질의 우연과 프로그램의 선택을 구별하게 해 주는 이론서다. LED 회로 교본이나 조이트로프 통사는 아니다. ([upress.umn.edu](https://www.upress.umn.edu/9780816670215/into-the-universe-of-technical-images/))",
+      "source": "https://www.upress.umn.edu/9780816670215/into-the-universe-of-technical-images/",
+      "sections": [
+        {
+          "title": "01 | 판본과 확인 범위: 어느 책을 읽었나",
+          "body": "독일어 원제는 Ins Universum der technischen Bilder다. 플루서 아카이브 서지는 독일어 초판을 괴팅겐의 European Photography, 1985년으로 기록하고, 영어판 판권면도 독일어 저작권을 1985년으로 표시한다. 독일어 출판사의 현행 상품 소개에는 1984년이라고 적혀 있어, 여기서는 초판 서지 기록에 따라 1985년으로 표기한다. 해설의 기준은 University of Minnesota Press 영어판이다. Nancy Ann Roth 번역, Mark Poster 서문, Electronic Mediations 32권, 페이퍼백 224쪽, ISBN 9780816670215, 출판사 표기 발행일 2011년 2월 24일. 출판사 저자 소개에 따르면 플루서(1920–1991)는 프라하에서 태어나 브라질로 이주해 철학을 가르치고 신문 칼럼을 썼으며, 이후 프랑스로 옮겼다. ([s3.amazonaws.com](https://s3.amazonaws.com/arena-attachments/185807/0ec6620fa3395a78d99042e5284bbadc.pdf?utm_source=openai#page=1))\n\n확인 범위: 영어판 전체가 들어 있는 제3자 호스팅 PDF에서 판권면과 인쇄 목차, 「Warning」, 아래에서 다루는 장의 본문 대목, 저자의 마지막 「Summary」, 번역자 후기 일부를 확인했다. 전권을 처음부터 끝까지 정독했거나 독일어 원문을 대조한 것은 아니다. 장별 예시는 영어판 본문에서 확인한 것만 저자 사례로 소개하고, 후반부의 큰 흐름은 본문과 저자의 장별 자가 요약을 함께 사용했다. 쪽수는 PDF 뷰어 번호가 아니라 영어판 인쇄면 기준이다. 아래 이미지는 독일어 초판이 아닌, 해설에 사용한 영어 페이퍼백의 실제 표지다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))",
+          "image": "https://minnesota-us.imgix.net/covers/9780816670215.jpg",
+          "caption": "University of Minnesota Press가 공개한 2011년 영어 페이퍼백 표지. 이미지 제공: University of Minnesota Press. 영어판 판권 표기: © 2011 by the Regents of the University of Minnesota.",
+          "image_source": "https://www.upress.umn.edu/9780816670215/into-the-universe-of-technical-images/"
+        },
+        {
+          "title": "02 | 실제 목차와 책의 방향: 표면에서 사회 구조로",
+          "body": "영어판 인쇄 목차의 순서와 시작 쪽수는 다음과 같다. 출판사 상품 페이지에는 p. 11 장이 ‘To Depict’로 표시되지만, 인쇄 목차와 본문 장 제목, Oxford Academic의 공식 전자판 목차가 일치하는 ‘To Imagine’을 따른다. 아래의 묶음은 읽기 편하게 나눈 것이며, 책 자체의 부 구분은 아니다. ([upress.umn.edu](https://www.upress.umn.edu/9780816670215/into-the-universe-of-technical-images/))\n\n• 앞부분: Mark Poster의 서문(ix), Warning(3).\n• 이미지가 생기는 방식: To Abstract(5), To Imagine(11), To Make Concrete(15), To Touch(23), To Envision(33), To Signify(41).\n• 이미지가 사람을 배열하는 방식: To Interact(51), To Scatter(61), To Instruct(69), To Discuss(79).\n• 다른 제작·판단 체계의 가능성: To Play(87), To Create(95), To Prepare(105), To Decide(115), To Govern(123).\n• 그 체계에서 살아간다는 것: To Shrink(131), To Suffer(141), To Celebrate(149), Chamber Music(159), Summary(169).\n• 뒷부분: Translator’s Afterword and Acknowledgments(175), Translator’s Notes(179), Index(183). ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n「Warning」을 먼저 읽으면 후반부의 과감한 문장을 예언으로 오독하지 않게 된다. 플루서가 놓는 두 극단은 중앙에서 프로그램된 이미지를 각자가 받아보는 사회, 그리고 참여자들이 이미지를 주고받으며 새 이미지와 규칙을 만드는 사회다. 그는 둘 다 당대의 관점에서는 비현실적인 모형임을 인정한다. 책의 실제 진행은 ‘화면은 어떻게 보이는가’에서 ‘화면을 중심으로 사람들의 관계가 어떻게 짜이는가’로, 다시 ‘그 관계를 다르게 짤 수 있는가’로 이동한다. 마지막에 나오는 실내악은 그 세 번째 질문에 대한 모형이다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))"
+        },
+        {
+          "title": "03 | To Abstract · To Imagine: 같은 표면처럼 보여도 반대 방향으로 만든다",
+          "body": "「To Abstract」에서 플루서는 문화사를 다섯 칸의 사다리로 그린다. 몸이 잠겨 있는 4차원 시공간, 손으로 붙잡고 빚는 3차원 사물, 눈으로 훑는 2차원 그림, 개념을 줄지어 놓는 1차원 문자, 마지막으로 계산하고 재조합할 수 있는 0차원적 요소다. 여기서 ‘0차원’은 화면에 가로세로가 없다는 뜻이 아니다. 화면을 이루는 요소를 눈앞의 연속적인 표면이 아니라 계산 가능한 점들의 집합으로 본다는 뜻이다. 문자에서 화면으로 관심이 옮겨간다고 해서, 벽화의 시대로 돌아가는 것은 아니라는 게 이 모형의 요점이다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n「To Imagine」의 황소 사례는 그 차이를 선명하게 만든다. 손은 실제 황소를 붙잡는 대신 벽면에 손을 대어 황소를 나타낸다. 입체적인 상황에서 한 차원을 덜어 내고, 부재하는 대상을 표면에 불러오는 몸짓이다. 반대로 기술이미지는 이미 잘게 분석된 요소들에서 출발해, 장치를 통해 볼 수 있는 표면을 조직한다. 벽화와 사진이 나란히 걸려 비슷하게 보일 수 있어도, 저자가 구별하는 것은 외형이 아니라 **표면이 만들어지는 방향**이다. 이 때문에 그의 ‘기술이미지’는 ‘손기술이 들어간 이미지’라는 일상적 의미보다 좁다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n이 구별을 실제 매체사의 연표로 읽으면 문제가 생긴다. Poster가 서문에 소개하는 프리드리히 키틀러의 반론처럼, 전화번호부나 성서는 반드시 처음부터 끝까지 선형적으로 읽히지 않는다. 역으로 움직이는 영상도 순서와 시간에 의존할 수 있다. 따라서 사다리의 가장 설득력 있는 용도는 한 매체가 다음 매체를 완전히 대체한다고 주장하는 데 있지 않다. 겉보기에는 유사한 두 표면이 어떤 조작을 거쳐 생겼는지 비교하는 데 있다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))"
+        },
+        {
+          "title": "04 | To Make Concrete · To Instruct: 우연을 늘리는 것과 우연을 고르는 것은 다르다",
+          "body": "「To Make Concrete」의 질문은 추상적인 점들이 어떻게 눈에 잡히는 형태가 되는가이다. 플루서는 우주에서 극히 드문 배열을 모두 계산하는 가상의 컴퓨터를 상상한다. 그 컴퓨터에는 우주의 규칙만이 아니라 그 규칙에서 벗어나는 모든 ‘오류’까지 들어 있어야 한다. 우주보다 더 큰 계산기가 필요하다는 결말은 실제 물리학의 증명이 아니라, 모든 우연을 사전에 프로그램에 넣겠다는 발상의 한계를 드러내는 사고실험이다. 이어 그는 장치가 아무 도움 없이 생기기 어려운 배열을 의도적으로 거듭 만들어 낸다는 역설을 짚는다. 저절로 생길 가능성이 희박한 사진도 카메라로는 매일 만들 수 있다. 반대로 수신자에게는 다음 주의 텔레비전 편성이 훤히 예상될 수 있다. ‘드물다’는 말의 기준이 우주에서 장치로, 다시 관객의 기대 쪽으로 이동한다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n「To Instruct」 pp. 72–74에서 이 역설은 제작의 구조로 바뀐다. 장치는 우연한 조합이 나타나는 속도를 높이고, 원하는 일치가 생겼을 때 멈추도록 지시받는다. 중요한 것은 두 동작이 별개라는 점이다. 조합을 빠르게 만드는 것만으로는 원하는 상태가 정해지지 않는다. 그런데 생산 속도와 규모가 사람이 결과를 추적할 수 있는 범위를 넘으면, 무엇을 고를지 결정하는 쪽과 장치를 돌보는 쪽의 관계가 뒤집힌다. pp. 75–76에서 방송의 담당자가 이미지를 지시하고, 이미지는 수신자를 지시하며, 다른 장치가 다시 담당자를 지시하는 연쇄가 그 역전을 보여 준다. 저자가 문제 삼는 것은 단일 기계의 폭주라기보다 여러 프로그램이 서로를 강화하며 비슷한 출력을 되풀이하는 구조다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n비판적으로는, 통계적으로 드문 것과 미학적으로 중요한 것을 여기서 분리해야 한다. 예상하기 어려운 결과가 나왔다는 사실만으로 그것을 보존할 이유가 생기지는 않는다. 반대로 자주 나타나는 형식도 맥락이 달라지면 중요한 차이를 만들 수 있다. 그래서 이 장에서 가장 유용한 질문은 무작위성이 얼마나 큰가가 아니라, **무엇을 성공으로 간주하고 누가 중단 조건을 고치는가**이다. 책은 이 질문을 「To Decide」에서 다시 꺼낸다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))"
+        },
+        {
+          "title": "05 | To Touch · To Envision · To Signify: 책상과 텔레비전 속 모차르트",
+          "body": "「To Touch」에서 플루서는 자신의 타자기부터 살핀다. 손끝은 이미 배열된 키에 의존하지만, 그는 그 키를 눌러 자신의 생각을 공적인 공간에 내놓는 행위를 자유로 경험한다. 같은 장에서 방송 제작자의 키와 시청자의 수상기 버튼을 대비한다. 한쪽이 누르면 무엇을 보낼지가 달라지고, 다른 쪽이 누르면 이미 송출된 것 가운데 무엇을 받을지가 달라진다. 같은 누르기 동작도 회로에서 맡은 역할이 다르면 다른 권한을 행사한다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n「To Envision」 pp. 33–35의 가장 좋은 예는 글을 쓰는 나무 책상과 전날 텔레비전에서 본 모차르트의 《Così fan tutte》다. 책상도 미시적으로 분석하면 입자들의 배열이지만, 타자기를 올려놓을 때 그 분석을 몰라도 된다. 책상이 단단하다는 경험을 설명하는 이론은 그 책상의 일상적 사용에 뒤따를 수 있다. 반면 수상기에 나타난 오페라 영상은 음극선관에서 전자가 만들어 내는 흔적을 조직하는 기술 없이는 아예 나타나지 않는다. 이론이 앞선다는 것은 모차르트의 오페라 자체가 물리학에서 나왔다는 뜻이 아니라, **그날 화면에서 경험한 오페라**가 그 기술 없이는 성립하지 않았다는 뜻이다. 플루서는 p. 38에서 이를 “the power of drawing the concrete out of the abstract”라고 부른다. 추상적인 것에서 구체적인 경험을 이끌어 내는 능력이라는 뜻이다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n「To Signify」에서는 이 논증이 의미로 옮아간다. 벽에 그린 황소나 황제 프란츠 요제프가 바깥에 이미 있는 의미를 드러낸다면, 기술이미지는 화면의 장에 의미를 투사한다고 플루서는 말한다. 이 대비는 화면을 투명한 창으로 대하지 않도록 해 준다. 다만 ‘구체적으로 경험했다’와 ‘사실을 정확하게 보여 주었다’는 별개의 판단이다. 사진이 장치에 의해 구성된다는 이유로 사진 속 사건과의 인과적 관계까지 사라지는 것은 아니다. 이 책의 음극선관 예시 역시 LED의 발광·구동 원리를 설명하지 않는다. 여기서 얻는 것은 부품 지식이 아니라, 장치가 관객의 경험을 성립시키는 조건이라는 관점이다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))"
+        },
+        {
+          "title": "06 | To Interact · To Scatter · To Discuss: 반응할 수 있다고 대화하는 것은 아니다",
+          "body": "「To Interact」 p. 56에서는 이미지가 사건을 담는 데 그치지 않고 사건을 미리 조직한다. 결혼식은 사진에 담기고, 결혼식의 일부는 사진에 담길 것을 전제로 진행된다. 시위가 뉴스 사진을 예상하는 경우도 같은 구조다. 사건이 이미지를 만들고, 예상되는 이미지가 사건의 연출에 되먹임된다. 달 착륙까지 텔레비전 프로그램을 위해 이루어진 것처럼 표현하는 대목은 훨씬 강한 주장이다. 결혼식의 촬영 관습을 설명하는 데는 이 모형이 잘 작동하지만, 그것만으로 달 착륙의 여러 역사적 동기를 방송으로 환원할 수는 없다. 전자는 되먹임의 좋은 사례이고, 후자는 그 논리를 극단까지 밀어 본 문장으로 읽는 편이 낫다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n「To Scatter」의 역설은 하나의 송신원이 많은 사람에게 같은 것을 보여 주면서도 그 사람들을 서로에게서 분리할 수 있다는 것이다. 플루서가 가족이나 계급의 해체만을 논하는 비평가보다 신문 구독자와 방송 수신자의 새 관계를 보자고 권하는 이유가 여기에 있다. 또 분산은 송신자의 강제만으로 유지되지 않는다. 수신자 역시 익숙하고 편한 상태를 원할 수 있다. 그래서 케이블이나 영상 통화 장비를 깐다고 저절로 대화가 생기지 않는다. 그는 대화용 장치가 있어도 그것을 사회 관계를 바꾸는 데 쓰려는 의지가 없다면 그저 기기에 그친다고 지적한다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n「To Discuss」 pp. 85–86에서 이미지는 다르게 쓰인다. 완성품을 일방적으로 배달하는 화면이 아니라, 상대가 받아 고치고 돌려보낼 수 있는 편지에 가까워진다. 이때 플루서의 ‘대화’는 댓글이나 응답의 수가 아니다. 각자가 받은 정보를 조합해 전에는 없던 정보를 만들고, 그 결과로 다음 송수신의 조건까지 바꿀 수 있어야 한다. 그가 말하는 텔레마틱 사회는 원격으로 연결된다는 사실보다 그 연결이 어떤 제작 권한을 분배하는가에 달려 있다. 다만 이미지가 글보다 무한히 많은 정보를 담을 수 있다는 그의 기하학적 비유는 전달 능력의 증명이 아니다. 더 복잡한 표면이 더 많은 발언권을 주는 것도 아니다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))"
+        },
+        {
+          "title": "07 | To Play · To Create · To Prepare: 천재 대신 놀이, 저장 대신 기억",
+          "body": "「To Play」에서 놀이는 목적 없는 난수 발생과 다르다. 목적은 새 정보를 만들어 내는 것이지만, 무엇이 새로 나올지는 미리 확정할 수 없다. 참여자들은 상대의 수에 응답하고, 수정된 이미지가 다시 다음 수의 조건이 된다. 플루서는 여기에 ‘초두뇌’라는 모델을 붙인다. 개인을 독립된 창조 원천이 아니라, 서로 다른 정보가 들어와 저장되고 예측하기 어렵게 조합되는 결절점으로 보는 것이다. 사회가 뇌와 같다는 주장이 입증되어야만 이 장이 유효한 것은 아니다. 같은 규칙을 쓰더라도 서로 다른 기억을 가진 사람들이 응답할 때, 미리 짜인 순서와 다른 결과가 생긴다는 것이 논증의 더 단단한 부분이다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n「To Create」의 구체적인 소재는 복사점이다. 복제할 때마다 원저자나 권위자의 승인을 다시 받을 필요가 없어진다는 점에서 출발해, 플루서는 ‘아무것도 없는 데서 작품을 만드는 고립된 개인’이라는 저자상을 비판한다. 사진은 이미 사진가와 카메라, 그리고 눈에 덜 띄는 여러 상대가 함께 만든 결과라는 것이다. 다만 복제가 쉽다는 사실로부터 모든 권위가 사라진다는 결론은 나오지 않는다. 원본 인증의 권위가 약해져도 무엇을 유통시키고 어떤 버전을 표준으로 삼을지 정하는 권한은 남는다. 이 반론은 장의 핵심을 무너뜨리기보다, 창작이 분산되었다는 설명과 공로·책임까지 분산시켜야 한다는 주장을 구별해 준다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n「To Prepare」에서는 창작의 조건이 기억의 조건이 된다. 정보를 만드는 것은 망각에 맞서는 일이지만, 기계가 무엇이든 보존하면 이번에는 정보 과잉에 빠진다. 그래서 pp. 107–111에서 플루서는 인공 기억을 확대하자는 주장과 함께 **무엇을 잊을지 결정하는 능력**을 강조한다. 다른 곳에 이미 있는 중복을 가려내고, 남긴 자료가 다음 조합에 쓰이게 해야 한다. ‘전자적 기억이 우리를 불멸하게 한다’는 강한 문장보다, 기억이란 쌓아 두는 양이 아니라 다음 사람이 무엇을 찾고 변형할 수 있는가의 문제라는 통찰이 더 오래 남는다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))"
+        },
+        {
+          "title": "08 | To Decide: 이 책의 핵심 장 — 자동으로 만들고, 누가 골라내는가",
+          "body": "이 장은 ‘장치가 만들고 인간이 고르면 된다’는 익숙한 분업을 끝까지 밀어붙인다. pp. 117–119에서 플루서는 독일어에서 드문 X와 흔한 E를 대조한다. 글자 수준에서는 드문 문자가 더 큰 놀라움을 줄 수 있지만, 단어·문장 수준으로 넘어가면 판단 기준은 다시 달라진다. 그렇다면 기계가 여러 수준에서 드문 배열을 찾아낼 수 있을 때, 비평까지 자동화할 수 있지 않을까? 그는 당위 명제를 조건문으로 옮기는 사고실험도 한다. 명령을 ‘어떤 행동을 하면 어떤 결과가 온다’로 바꾸면 계산 가능한 항목이 생긴다. 그러나 바뀐 문장이 원래의 윤리 판단을 보존하는지는 별개다. 제재를 예측할 수 있다는 것과 무엇이 옳은지 판단한다는 것은 같지 않다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\np. 120에서 저자는 한 단계 위로 올라간다. 프로그램에 따라 내리는 결정뿐 아니라, **그 결정을 프로그램에 맡길 것인지에 관한 결정**도 있다는 것이다. 작업 중인 화가가 뒤로 물러나 그림을 보는 몸짓은 제작과 평가가 한 사람 안에서 번갈아 일어나는 사례다. 반대편에는 안드레아스 뮐러폴레의 사진 작업집 《Transformance》가 나온다. 플루서는 이를 카메라에 이미지 생산을 맡기고 사진가가 수용·거부의 필터를 구성하는 사례로 든다. 쟁점은 제작자를 없애는 일이 아니라 제작자의 판단이 어디에서 일어나는지 드러내는 것이다. 저자는 그 자리마저 한곳으로 정하지 않는다. 입력부, 수신자의 단말, 둘 사이의 전달 경로 가운데 어디에서 평가할지를 다시 묻는다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n이 장을 「To Instruct」와 함께 읽으면 책의 가장 생산적인 긴장이 보인다. 앞 장에서는 조합을 빨리 만드는 장치가 인간의 중단 능력을 앞질렀다. 여기서는 중단과 선별의 기준까지 장치에 넘길 수 있다고 한다. 자동화가 노동을 덜어 준다는 이야기가 자동화가 판단을 없애는 이야기로 바뀌는 경계다. 다만 평가를 맡기는 결정을 사람이 내렸다고 해서 자유가 자동으로 보장되지는 않는다. 그 사람이 필터가 버린 것을 볼 수 있는지, 기준을 수정할 수 있는지, 타인의 이의를 받을 수 있는지가 남는다. 이 마지막 조건들은 책의 사례에서 끌어낸 비판적 해석이지, 플루서가 제시한 체크리스트는 아니다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))"
+        },
+        {
+          "title": "09 | To Govern에서 To Celebrate까지: 화면 바깥의 몸은 정말 사라지는가",
+          "body": "「To Govern」은 미래의 단말 앞에 앉은 1인칭 화자를 내세운다. 과거 장면을 호출하고, 콜럼버스 자리에 플라톤을 넣고, 서로 다른 설명 모델을 조합해 볼 수도 있다. 그는 기록 매체를 보고 있지 사건 자체를 보고 있는 것은 아니라는 점을 안다. 그럼에도 과거와 미래를 화면에서 조작할 수 있게 되면, 둘 모두 현재의 작업 재료처럼 취급된다. 이것은 역사에 대한 접근이 넓어지는 상상이면서, 실제 일어난 일과 시험 삼아 바꾼 장면 사이의 경계를 화면이 평평하게 만들 수 있다는 상상이기도 하다. 장의 정치적 질문은 그런 단말들이 모인 사회에서 개인보다 관계가 기본 단위가 될 때, 합의와 통치가 어떤 모습일지다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n「To Shrink」에서 작아지는 것은 기기만이 아니다. 무엇에 관심을 기울이는지가 바뀐다. 플루서는 아우구스티누스와 콜럼버스를 끌어들여, 새 관심사가 중심이 되면 이전의 관심사가 사라지지 않고 주변화되거나 다시 해석된다고 설명한다. 그의 가설에서 사물과 몸은 그런 방식으로 관심의 중심에서 밀려난다. 그러나 「To Suffer」는 그 가설이 넘기 어려운 선을 긋는다. 생산과 분배가 화면 뒤에서 자동으로 이루어진다고 상상할 수 있어도, 로봇이 내 고통을 대신 겪지는 못한다. 이어 「To Celebrate」는 노동이 줄어든 시간을 단순한 소비나 휴식이 아니라, 외부 목적에 종속되지 않는 공동 활동의 시간으로 쓸 수 있는지 묻는다. 그리스의 철학적 여가와 유대교의 안식일이 그 예다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n이 후반부는 앞의 오페라 사례와 함께 읽을 때 오히려 더 날카롭게 비판할 수 있다. 오페라 영상은 물리적 장치 없이는 성립하지 않는다고 말한 책이, 뒤에서는 지지체를 잊고 ‘순수 정보’에 집중하는 삶을 상상한다. 그런데 물질적 조건이 관객의 관심에서 사라지는 것과 실제로 사라지는 것은 다르다. 생산·정비·돌봄의 조건을 화면 뒤로 감추면서 모두가 자유로워졌다고 말할 수 있는가? 「To Suffer」는 그 질문을 완전히 해결하지 않지만, 유토피아가 지워 버리기 쉬운 몸을 책 안에 다시 등장시킨다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))"
+        },
+        {
+          "title": "10 | Chamber Music · Summary: 잘 만든 규칙은 다음 연주에서 바뀔 수 있다",
+          "body": "pp. 162–163에서 플루서가 그리는 실내악은 청중에게 완성품을 전달하는 공연이 아니다. 연주자들이 기존 악보를 바탕으로 즉흥 연주를 하고, 그 기록이 다음 연주자들의 재료가 되는 모임이다. 박자를 처음 잡는 사람이 있을 수 있지만 그 지휘는 일시적이다. 각 연주자는 자기 소리를 내기 위해 남의 소리를 들어야 하고, 상대에게는 반주자가 된다. 중요한 것은 규칙을 없애는 일이 아니다. 서로의 변주를 알아들을 만큼 정확하게 규칙을 따르되, 함께 연주하는 과정에서 그 규칙을 바꿀 수 있어야 한다. 녹음은 연주를 대신하는 완성품이 아니라 다음 연주가 참조할 기억이다. 이 모형이 「To Prepare」의 기억과 「To Decide」의 판단을 한 장면에 묶는다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n플루서는 비유의 한계도 명시한다. 실내악에서는 주제와 변주가 시간 속에서 차례로 나타난다. 그가 상상한 텔레마틱 네트워크에서는 멀리 떨어진 참여자들이 동시에 관여하며, 인공 기억은 녹음기처럼 저장만 하지 않고 대화에 참여한다. 여기까지 와서야 저자는 앞에서 미뤄 둔 소리와 시청각 경험을 논의에 다시 넣는다. 시각 이미지로 시작한 책이 음악으로 끝나는 이유는, 미래 화면의 외형보다 **공동 제작의 관계**를 보여 주는 데 실내악이 더 적합하기 때문이다. 다만 그 비유는 모두가 서로를 들을 수 있다는 전제에 기대고 있다. 어떤 연주자는 아예 들리지 않거나 누군가가 녹음과 배포를 독점한다면, 지휘자가 보이지 않는다는 사실만으로 평등한 합주가 성립하지 않는다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n「Summary」는 이 미래상을 우화로 되돌려 놓는다. 마지막까지 남는 것은 예측의 적중 여부보다, 앞선 장들이 현재의 문제로 따로 떼어 낸 질문들이다. 사진과 화면은 무엇을 구체화하는가, 누가 무엇을 드물다고 판정하는가, 그리고 그 판정에 참여할 수 있는 사람은 누구인가. 가장 밀도 높은 독서 순서는 「To Envision」 → 「To Instruct」 → 「To Decide」 → 「Chamber Music」이다. 표면의 성립에서 시작해 조합, 선별, 규칙 변경까지 추적할 수 있다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))"
+        },
+        {
+          "title": "11 | 작업에 적용하기 · 본문과 출판사 링크",
+          "body": "작업 적용: 같은 유약 표면 영상으로 두 루프를 만들어 보자. 하나는 AI가 정한 배열을 LED 화면이나 조이트로프에서 그대로 반복하고, 다른 하나는 관객의 선택이 다음 배열의 규칙까지 바꾸게 한다. 기록에는 소성에서 생긴 무늬, 촬영이 선택한 차이, 배열이 강조하거나 버린 차이를 따로 남긴다. 두 루프의 비교점은 어느 쪽이 더 무작위처럼 보이는가가 아니라, 어느 단계의 우연을 누가 남기고 다음 사람은 그 판단을 얼마나 바꿀 수 있는가다. 이는 책의 논증을 작업으로 옮긴 제안이며, 플루서가 도자 작업을 예로 들었다는 뜻은 아니다. ([readings.teaching-documents.org](https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf))\n\n• 영어판 출판사 — 판본, 저자·역자 소개, 공식 표지: https://www.upress.umn.edu/9780816670215/into-the-universe-of-technical-images/\n• 공식 전자판 — 실제 장 제목과 장별 페이지, 일부 본문은 접근 제한: https://academic.oup.com/minnesota-scholarship-online/book/15044\n• 해설에 사용한 영어판 본문 PDF — 제3자 호스팅, 출판사의 공식 공개본으로 확인한 것은 아님: https://www.readings.teaching-documents.org/wp-content/uploads/2021/09/vilem-flusser-into-the-universe-of-technical-images-1.pdf\n• 독일어 원서 출판사 — 2018년 제7판 서지와 소개, 독일어 전문 링크는 아님: https://equivalence.com/product/vilem-flusser-ins-universum-der-technischen-bilder ([upress.umn.edu](https://www.upress.umn.edu/9780816670215/into-the-universe-of-technical-images/))"
+        }
+      ],
+      "presentation": "cards",
+      "content_revision": 1,
+      "original_url": "https://www.upress.umn.edu/9780816670215/into-the-universe-of-technical-images/",
+      "original_label": "책 원문·소개"
+    },
+    {
+      "id": "news-2026-12-04-01",
+      "type": "news",
+      "date": "2026-12-04",
+      "title": "아니나 메이저, 바하마의 엮기 기술을 흙과 유약으로 옮기다",
+      "summary": "《Observer》 인터뷰는 손으로 정한 엮기 구조와 소성 중 완전히 예측할 수 없는 표면 변화가 한 작품에 공존하는 과정을 짚었다.",
+      "source": "https://observer.com/2026/12/artist-interview-anina-major-bahamian-straw-plaiting-ceramic-art/",
+      "published_date": "2026-12-01",
+      "sections": [
+        {
+          "title": "사실 | 야자 잎을 엮던 손동작을 흙으로",
+          "body": "엘리사 카롤로가 《Observer》에서 인터뷰한 바하마 출신 작가 아니나 메이저는 흙을 가는 띠로 만들어 손으로 엮는다. 출발점은 할머니 사포라 뉴볼드가 가계의 생계를 위해 모자와 바구니 등을 만들던 바하마의 야자 잎 엮기다. 메이저는 익숙한 동작을 그대로 물려받은 것이 아니라, 자신의 불완전한 기억과 다른 사람들의 지식을 바탕으로 다시 배웠다. 인터뷰에 따르면 이 기술을 흙에 옮기는 데만 2년 넘게 걸렸다. ([observer.com](https://observer.com/2026/12/artist-interview-anina-major-bahamian-straw-plaiting-ceramic-art/))",
+          "image": "https://observer.com/wp-content/uploads/sites/2/2026/11/Anina-Major-studio-photo-by-Melissa-Alcena-courtesy-the-artist-and-TERN-Gallery-Nassau-10.jpg?quality=80&w=970",
+          "caption": "아니나 메이저가 작업실에서 흙 띠를 손으로 엮는 모습. 사진: Melissa Alcena. 작가 및 TERN Gallery 제공.",
+          "image_source": "https://observer.com/2026/12/artist-interview-anina-major-bahamian-straw-plaiting-ceramic-art/"
+        },
+        {
+          "title": "근거 | 손이 정한 구조와 가마에서 달라지는 표면",
+          "body": "인터뷰는 메이저가 소성 과정에 조개껍데기, 모래, 바다 유리 등을 사용하며, 질감과 유약이 어떻게 달라질지 일부만 예측할 수 있다고 설명한다. 페레스 마이애미 미술관(PAMM)이 공개한 소장품 《Water Tower》(2024)의 재료는 유약을 입힌 석기질 도자, 녹은 바다 유리, 모래다. 엮인 형태와 소성 후 남은 표면은 한 몸에 있지만, 사진과 재료 목록만으로 특정 얼룩이나 색 변화가 어떤 원인으로 생겼는지까지 판별할 수는 없다. ([observer.com](https://observer.com/2026/12/artist-interview-anina-major-bahamian-straw-plaiting-ceramic-art/))",
+          "image": "https://www.pamm.org/wp-content/uploads/2025/12/WaterTower_AMajor-659x1024.jpg",
+          "caption": "아니나 메이저, 《Water Tower》(2024). PAMM 소장. © Anina Major. 작가 및 TERN Gallery 제공. 사진: Andrew White.",
+          "image_source": "https://www.pamm.org/en/exhibition/anina-major-the-sacred-mangrove/"
+        },
+        {
+          "title": "맥락과 해석 | 공예의 외형보다 그 외형을 만든 노동",
+          "body": "PAMM의 《The Sacred Mangrove》는 2026년 10월 1일 개막했다. 이번 주에 새로 공개된 것은 전시가 아니라 작가 인터뷰다. 전시는 엮은 흙 조각, 병을 매단 나무 형태의 구조물, 부순 소라 껍데기로 만든 길을 함께 놓는다. 미술관은 바하마가 관광지로 소비되는 과정에서 공예에 담긴 노동과 지식이 가려졌다는 점을 강조한다. 이 맥락에서 표면을 단순히 아름다운 우연으로만 읽으면, 메이저가 왜 특정한 손동작을 반복하고 그 흔적을 남기는지 놓치게 된다. ([observer.com](https://observer.com/2026/12/artist-interview-anina-major-bahamian-straw-plaiting-ceramic-art/))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-04-02",
+      "type": "news",
+      "date": "2026-12-04",
+      "title": "야와나와 작가들과 레픽 아나돌, 생성 영상 옆에 회화를 놓다",
+      "summary": "아트바젤 마이애미비치의 Zero 10에서 아마존 기상 데이터와 야와나와 작가들의 시각 언어를 결합한 영상이 회화·판화와 함께 소개된다.",
+      "source": "https://observer.com/2026/12/digital-art-refik-anadol-yawanawa-art-basel-miami-winds-of-yawanawa/",
+      "published_date": "2026-12-01",
+      "sections": [
+        {
+          "title": "사실 | 2023년 작업을 다시 보여주는 방식",
+          "body": "《Observer》가 취재한 《Winds of Yawanawá》는 브라질 아마존의 야와나와 작가 나와샤후와 무카샤후 자매의 그림, 현지에서 기록한 환경 데이터, 레픽 아나돌 스튜디오의 AI 작업을 결합한 프로젝트다. 2023년에 처음 공개됐으며, 이번 마이애미 전시는 생성 영상만 보여주지 않고 초기 그림을 재현한 판화와 자매에게 새로 의뢰한 회화도 함께 선보인다. 아트바젤의 일반 공개 일정은 마이애미 현지 기준 2026년 12월 4~6일이다. ([observer.com](https://observer.com/2026/12/digital-art-refik-anadol-yawanawa-art-basel-miami-winds-of-yawanawa/))",
+          "image": "https://observer.com/wp-content/uploads/sites/2/2026/11/Mukashahu-Yawanawa-and-Nawashahu-Yawanawa-Txana-Rewe-2026.-Acrylic-on-canvas-93.5-x-93.5-cm-Courtesy-of-the-Artists-and-HOFA-Gallery.jpg?quality=80&w=970",
+          "caption": "무카샤후 야와나와·나와샤후 야와나와, 《Txana Rewê》(2026), 캔버스에 아크릴. 작가들과 HOFA Gallery 제공.",
+          "image_source": "https://observer.com/2026/12/digital-art-refik-anadol-yawanawa-art-basel-miami-winds-of-yawanawa/"
+        },
+        {
+          "title": "화면 기술 | 영상을 만드는 규칙과 영상을 발광시키는 장치",
+          "body": "《The Art Newspaper》는 마이애미 부스에서 대형 LED 화면이 생성 영상을 보여준다고 보도했다. 일반적인 직시형 컬러 LED 벽은 빨강·초록·파랑 발광소자의 밝기를 조절해 픽셀의 색을 표현한다. 픽셀 피치는 이웃한 픽셀 중심 사이 거리로, 관객이 가까이 섰을 때 발광점이 얼마나 도드라지는지에 영향을 준다. 기상 입력을 영상 변화로 바꾸는 규칙과 그 영상을 실제 빛으로 내보내는 화면은 별개의 층이다. 이 전시 화면의 구체적인 픽셀 피치와 모델은 확인하지 못했다. ([theartnewspaper.com](https://www.theartnewspaper.com/2026/12/02/art-basels-zero-10-sector-takes-digital-art-back-to-the-future))"
+        },
+        {
+          "title": "쟁점 | 데이터에 이름을 붙이는 것과 결정권을 나누는 것",
+          "body": "나와샤후는 인터뷰에서 회화와 AI 영상을 나란히 보면 두 매체의 차이를 알 수 있다고 설명했다. 아나돌은 공동체가 자신의 지식이 계산 과정에 들어갈지, 들어간다면 언제 어떻게 쓰일지 결정할 권리가 있다고 말했다. 두 발언은 협업 당사자의 입장이다. 이 전시를 비평적으로 읽을 때는 참여 작가의 이름이 명시됐는지에 더해, 전시 이후에도 데이터의 재사용 범위와 출력물 유통을 누가 결정하는지 물어야 한다. 공개 기사만으로 계약 조건 전체를 확인할 수는 없다. ([observer.com](https://observer.com/2026/12/digital-art-refik-anadol-yawanawa-art-basel-miami-winds-of-yawanawa/?utm_source=openai))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-04-04",
+      "type": "news",
+      "date": "2026-12-04",
+      "title": "세라 제, 미술관 아트리움을 움직이는 이미지의 표면으로 바꾸다",
+      "summary": "컬럼비아대 예술대학은 회화, 천장 투사, 관객의 이동에 반응하는 영상과 소리가 결합한 SFMOMA 설치를 조명했다.",
+      "source": "https://arts.columbia.edu/news/professor-sarah-szes-most-ambitious-commission-date-opens-sfmoma",
+      "published_date": "2026-12-02",
+      "sections": [
+        {
+          "title": "사실 | 기사 발행일과 설치 개막일",
+          "body": "컬럼비아대 예술대학의 케이티 오코너가 12월 2일 소개한 《Forever is Composed of Nows》는 샌프란시스코 현대미술관(SFMOMA)에서 2026년 11월 21일 공개된 장소 특정적 커미션이다. 에밀리 디킨슨의 시에서 제목을 가져왔으며, 자연 사진을 찢고 재배열한 대형 회화 세 점에 영상 투사와 소리를 결합한다. 작품은 미술관 1층의 무료 공개 아트리움에서 시작하지만, 관람 경험은 여러 층에 걸쳐 이어진다. ([arts.columbia.edu](https://arts.columbia.edu/news/professor-sarah-szes-most-ambitious-commission-date-opens-sfmoma))",
+          "image": "https://d1hhug17qm51in.cloudfront.net/www-media/2026/11/23153254/SFMOMA-Sarah_Sze-0855-768x1024.jpg",
+          "caption": "세라 제, 《Forever is Composed of Nows》(2026) 설치 전경. 계단 양쪽의 회화와 아트리움 상부의 투사 영상. 사진: Matthew Millman, SFMOMA 공개.",
+          "image_source": "https://www.sfmoma.org/exhibition/sarah-sze/"
+        },
+        {
+          "title": "작동 근거 | 관객의 수와 위치가 바꾸는 장면",
+          "body": "컬럼비아대 기사는 아트리움 상부의 원형 창을 덮어 일출부터 일몰까지의 타임랩스, 회전하는 행성, 새 떼를 투사했다고 설명한다. 새의 수는 다리 위 관객 수에 대응한다. 방향성 스피커를 활용한 소리도 관객이 아트리움을 이동하면서 다르게 만난다. 여기서 중요한 구분은 반응형 시스템이 곧 무작위 시스템은 아니라는 점이다. 새의 수가 달라지는 이유는 관객의 유입을 미리 알 수 없어서이지, 기사에 설명된 대응 규칙 자체가 무작위여서가 아니다. ([arts.columbia.edu](https://arts.columbia.edu/news/professor-sarah-szes-most-ambitious-commission-date-opens-sfmoma))"
+        },
+        {
+          "title": "쟁점 | 몰입을 시각적 압도로만 정의하지 않기",
+          "body": "제와 미술관은 기획 초기부터 포용적 디자인 자문 기관인 Prime Access Consulting과 협력했다. 디킨슨의 시를 계단 손잡이와 엘리베이터에 점자로 제시한 것도 그 결과다. 이를 작품의 형식으로 읽으면 관객은 같은 이미지를 정면에서 동시에 보는 집단이 아니다. 각자가 택한 동선에 따라 회화, 투사, 소리, 촉각 텍스트를 다른 순서로 만난다. 다만 이런 장치의 존재만으로 모든 관객이 동등한 경험을 한다고 결론 내릴 수는 없다. ([arts.columbia.edu](https://arts.columbia.edu/news/professor-sarah-szes-most-ambitious-commission-date-opens-sfmoma))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-04-05",
+      "type": "news",
+      "date": "2026-12-04",
+      "title": "《BLUR》, 배우가 있는 공간과 헤드셋 속 영상을 교차시키다",
+      "summary": "《Axios》의 현장 기사는 플로리다 MAD Arts에서 공연 중인 확장현실 작품이 실제 무대와 가상 장면을 오가는 방식을 전했다.",
+      "source": "https://www.axios.com/local/hollywood/2026/12/02/mad-arts-blur-immersive-vr-exhibit-extended-reality",
+      "published_date": "2026-12-02",
+      "sections": [
+        {
+          "title": "사실 | 미국 첫선에 대한 현장 기사",
+          "body": "《Axios Hollywood》의 나오미 파인스타인은 12월 2일 크레이그 퀸테로와 피비 그린버그가 공동 연출한 《BLUR》의 미국 첫선을 보도했다. 플로리다 대니아비치의 MAD Arts는 공연 기간을 2026년 11월 9일부터 2027년 1월 4일까지, 회차 길이를 45분으로 안내한다. 이 작품은 2025년 베네치아 영화제 Venice Immersive 공식 선정작이기도 하다. 12월 2일은 현지 체험 기사의 발행일이지, 미국 공연이 시작된 날은 아니다. ([axios.com](https://www.axios.com/local/hollywood/2026/12/02/mad-arts-blur-immersive-vr-exhibit-extended-reality))",
+          "image": "https://images.axios.com/QPlx9SSJuLmWqe5LAE9hnTu5L2g%3D/0x360%3A5844x3647/1920x1080/2026/12/02/1796232019354.jpeg?w=3840",
+          "caption": "《BLUR》 공연 이미지. 붉은 옷을 입은 인물 뒤로 헤드셋을 착용한 사람들이 서 있다. 사진: You-Wei Chen, Axios 원 기사 공개.",
+          "image_source": "https://www.axios.com/local/hollywood/2026/12/02/mad-arts-blur-immersive-vr-exhibit-extended-reality"
+        },
+        {
+          "title": "장치 | 같은 장소를 보고 있어도 같은 장면은 아니다",
+          "body": "관객은 배우의 안내를 따라 물리적인 세트 안에서 움직인다. 제작진이 베네치아 공식 자료에 명시한 도구에는 모션 캡처, VR, AR, 그리고 헤드셋 카메라로 외부 공간을 화면에 보여주는 패스스루가 포함된다. 기자는 자신이 참여한 회차에서 열 명이 한 명씩 헤드셋을 착용했다고 기록했다. 이는 착용 순서가 체험의 일부가 된 사례이지만, 모든 회차가 같은 방식으로 운영된다거나 영상 서사가 무작위로 편집된다는 증거는 아니다. ([labiennale.org](https://www.labiennale.org/en/cinema/2025/venice-immersive/blur))"
+        },
+        {
+          "title": "해석 | 화면 전환이 서사의 질문을 몸으로 옮길 때",
+          "body": "제작진은 이 작품이 죽음을 넘어가려는 욕망과 상실을 다룬다고 설명한다. 이를 형식으로 읽으면, 눈앞의 배우와 카메라를 거쳐 보이는 실제 공간, 가상 이미지 사이의 전환은 무엇이 지금 이 자리에 있는지를 관객이 계속 판단하게 한다. 한편 헤드셋은 모두에게 투명한 창이 아니다. MAD Arts가 첫 사용자를 위한 사전 착용 안내와 장비 이용 관련 주의사항을 별도로 제공한다는 점은, 몰입의 방식이 관객의 신체적 조건에도 달려 있음을 보여준다. ([labiennale.org](https://www.labiennale.org/en/cinema/2025/venice-immersive/blur))"
+        }
+      ]
+    },
+    {
+      "id": "theory-2026-12-04",
+      "type": "news",
+      "date": "2026-12-04",
+      "title": "프리더 나케의 알고리즘 미학: 우연을 허용하는 규칙",
+      "summary": "생성 작업을 이해하려면 결과가 얼마나 놀라운지보다, 무엇이 변할 수 있고 무엇은 변하지 않도록 설계됐는지부터 봐야 한다.",
+      "source": "https://doi.org/10.3390/arts8020069",
+      "sections": [
+        {
+          "title": "쉬운 정의 | 그림 한 장이 아니라 가능한 그림들의 범위를 정한다",
+          "body": "나케의 작업을 이해하는 쉬운 방법은 여러 번 실행할 수 있는 악보를 떠올리는 것이다. 작가는 선이 놓일 수 있는 범위, 요소가 서로 만나는 방식, 실행마다 바꿀 값을 정한다. 개별 이미지는 그 규칙이 만들어낼 수 있는 결과 중 하나다. 난수를 쓴다고 모든 결정이 무작위가 되는 것은 아니다. 의사난수는 알고리즘이 만드는 수열이므로 같은 생성기와 초기값을 쓰면 같은 수열을 다시 얻을 수 있다. 결과를 처음 보는 사람이 놀란다는 것과 그 결과를 만드는 절차가 재현 불가능하다는 것은 다른 말이다. ([mdpi.com](https://www.mdpi.com/2076-0752/8/2/69))"
+        },
+        {
+          "title": "주요 저작과 연구자 | 1974년 저술과 2019년 인터뷰",
+          "body": "수학자이자 컴퓨터미술가인 프리더 나케의 주요 저작은 1974년의 『Ästhetik als Informationsverarbeitung』이다. 제목을 옮기면 ‘정보처리로서의 미학’이다. G. W. 스미스가 학술지 《Arts》에 실은 2019년 인터뷰는 나케가 초기 컴퓨터 드로잉을 만들며 품었던 질문을 작가의 말로 확인할 수 있는 자료다. 나케는 비교적 단순한 알고리즘도 예상 밖의 결과를 보일 수 있다고 말한다. 이는 기계가 독립적으로 의도를 갖는다는 뜻이 아니라, 규칙을 아는 일과 그 규칙이 낳을 개별 결과를 모두 미리 내다보는 일이 다르다는 설명이다. ([zkm.de](https://zkm.de/de/personen/frieder-nake?utm_source=openai))"
+        },
+        {
+          "title": "작품 사례 | 《파울 클레에게 바치는 오마주》의 선과 여백",
+          "body": "1965년 드로잉 《13/9/65 Nr. 2》에서 출발한 이 작품에는 가로로 이어지는 띠, 세로선과 사선이 밀집한 곳, 원, 비어 있는 구역이 함께 보인다. 나케는 클레의 손이 긋는 선 자체를 모사하는 대신, 작은 요소들의 배치가 풍부한 구성을 이루는 방식에 주목했다고 회고했다. 2004년에는 마티아스 크라우스, 수전 그라보프스키와 함께 두 사람이 화면의 그림을 동시에 조작하고 그 변화를 벽에 투사하는 버전도 만들었다. 같은 발상이 종이 위 결과물과 관객이 개입하는 시간적 경험으로 각각 구현된 사례다. ([mdpi.com](https://www.mdpi.com/2076-0752/8/2/69))",
+          "image": "https://mdpi-res.com/arts/arts-08-00069/article_deploy/html/images/arts-08-00069-g001-550.jpg",
+          "caption": "프리더 나케, 《파울 클레에게 바치는 오마주》. 빅토리아 앤 앨버트 박물관 소장 실크스크린. © Frieder Nake. 학술지 《Arts》가 허락을 받아 게재한 도판.",
+          "image_source": "https://www.mdpi.com/2076-0752/8/2/69"
+        },
+        {
+          "title": "비판과 한계 | 의사난수, 물질의 변이, AI의 선택은 다르다",
+          "body": "비평적으로 보면 모든 예측 불가능성을 ‘랜덤’이라 부를 때 차이가 사라진다. 나케가 쓴 의사난수는 미리 짠 절차가 값을 바꾸는 경우다. 메이저의 도자 표면은 소성 과정에서 일어난 물질 변화의 흔적이며, 사전에 정한 확률표에서 값을 뽑은 결과가 아니다. 학습된 AI로 프레임을 배열할 때는 무엇이 서로 비슷하거나 이어질 만한지에 대한 모델의 기준도 결과를 좌우한다. 규칙을 밝히는 일은 중요하지만 그것만으로 충분하지 않다. 어떤 결과를 작가가 골라 공개하고, 어떤 데이터와 노동이 화면 뒤로 사라졌는지도 별도로 물어야 한다. ([dam.org](https://dam.org/museum/essays_ui/essays/frieder-nake-interview-lines-fiction/?utm_source=openai))"
+        },
+        {
+          "title": "짧은 적용 | 유약 표면의 우연과 프레임 배열의 우연을 분리하기",
+          "body": "조이트로프에서는 회전하는 드럼의 좁은 틈을 통해 조금씩 다른 정지 이미지가 차례로 보인다. 이때 배열은 이미 정해져 있어도 움직임은 새로 지각된다. 따라서 움직여 보인다는 사실 자체는 생성이나 무작위의 증거가 아니다. 작업에서는 같은 유약 표면 영상으로 고정 순서와 AI 배열 두 버전을 만들고, 재생 속도와 화면 조건을 맞춰 비교해 보자. 어떤 변화가 흙에서 왔고 어떤 변화가 배열에서 생겼는지 한 줄씩 기록하면 두 종류의 우연을 구별할 수 있다. ([chsi.emuseum.com](https://chsi.emuseum.com/objects/3306/zoetrope?utm_source=openai))"
+        }
+      ]
     }
   ]
 }
