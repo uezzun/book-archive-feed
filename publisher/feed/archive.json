@@ -1302,6 +1302,420 @@
           "body": "조이트로프에서는 회전하는 드럼의 좁은 틈을 통해 조금씩 다른 정지 이미지가 차례로 보인다. 이때 배열은 이미 정해져 있어도 움직임은 새로 지각된다. 따라서 움직여 보인다는 사실 자체는 생성이나 무작위의 증거가 아니다. 작업에서는 같은 유약 표면 영상으로 고정 순서와 AI 배열 두 버전을 만들고, 재생 속도와 화면 조건을 맞춰 비교해 보자. 어떤 변화가 흙에서 왔고 어떤 변화가 배열에서 생겼는지 한 줄씩 기록하면 두 종류의 우연을 구별할 수 있다. ([chsi.emuseum.com](https://chsi.emuseum.com/objects/3306/zoetrope?utm_source=openai))"
         }
       ]
+    },
+    {
+      "id": "book-2026-12-05",
+      "type": "book",
+      "date": "2026-12-05",
+      "title": "The Cinema Effect",
+      "author": "Sean Cubitt (숀 큐빗)",
+      "summary": "움직이는 이미지는 이미 존재하는 시간을 옮겨 담는가, 아니면 관객이 겪는 시간을 새로 만드는가? 큐빗은 뤼미에르의 공장 출구, 멜리에스의 트릭, 에밀 콜의 애니메이션에서 각각 운동의 현재, 경계가 만드는 인과, 변형이 여는 다음 순간을 읽는다. 이어 유성영화와 디지털 합성이 이 가능성들을 어떤 방식으로 조직하고 제한하는지 추적한다. 선정 이유: 목록과 중복되지 않으면서, 도자 표면의 우발적 무늬가 영상으로 배열될 때 무엇이 발견되고 무엇이 편집에 의해 만들어지는지 함께 생각할 수 있는 영화이론서다. ([mitpress.mit.edu](https://mitpress.mit.edu/9780262033121/the-cinema-effect/))",
+      "source": "https://mitpress.mit.edu/9780262033121/the-cinema-effect/",
+      "sections": [
+        {
+          "title": "01. 판본, 저자, 확인 범위",
+          "body": "The MIT Press가 2004년 1월 30일 출간한 영어 하드커버의 ISBN은 9780262033121이다. 2005년 9월 23일 페이퍼백의 ISBN은 9780262532778이다. 출판사 상품 페이지는 472쪽과 도판 48점을, 뉴질랜드 국립도서관은 2004년판을 앞부분 ix쪽과 본문 쪽수 456쪽으로 기록한다. 아래 쪽수는 책에 인쇄된 번호다. MIT Press의 저자 소개에서 큐빗의 스크린 연구 배경과 저서 The Practice of Light, Finite Media를 확인했다. ([mitpress.mit.edu](https://mitpress.mit.edu/9780262033121/the-cinema-effect/))\n\n확인 범위: 2004년판의 표제지·판권면·전체 목차를 대조했고, 웹에서 열람 가능한 원문 PDF와 텍스트판에서 1~14장 각각의 도입부와 아래에 설명하는 분석 대목을 확인했다. 본문 1~366쪽 전체를 순서대로 정독하거나 모든 주석·도판을 대조한 것은 아니다. 따라서 아래 글은 확인한 본문을 중심으로 재구성한 안내이며, 평가와 작업 제안은 책의 주장과 구분했다. ([elcv.art.br](https://elcv.art.br/santoandre/biblioteca/_em_ingles/film_and_cinema_eBooks_collection/The%20Cinema%20Effect%20-%20Sean%20Cubitt.pdf#page=1))",
+          "image": "https://images.booksense.com/images/778/532/9780262532778.jpg",
+          "caption": "The Cinema Effect 영어 페이퍼백(2005) 원서 표지. 주황색 화면을 필름 프레임처럼 나눈 디자인. 이미지 제공: The MIT Press Bookstore. 원서 판권 표기: © 2004 Massachusetts Institute of Technology.",
+          "image_source": "https://mitpressbookstore.mit.edu/book/9780262532778"
+        },
+        {
+          "title": "02. 1장과 전체 구조 — 필름이라는 물건, 상영 중에 생기는 이미지",
+          "body": "1장 Entrée: The Object of Film and the Film Object(1쪽)는 영화가 무엇을 뜻하는지에 앞서 영화가 무엇을 하는지 묻는다. 필름 스트립을 손에 들거나 프레임을 한 장씩 들여다볼 수는 있지만, 거기서 상영 중의 움직이는 이미지를 물건처럼 꺼낼 수는 없다. 반대로 움직임을 관객의 착각이라고만 하면 프레임 사이의 간격, 영사 장치, 소리와 영상의 배열이 경험을 어떻게 바꾸는지 놓친다. 여기서 특수효과는 영화에 나중에 붙는 장식만이 아니다. 정지 이미지들이 움직이는 듯 나타나는 것부터가 영화가 만들어내는 효과다. ([elcv.art.br](https://elcv.art.br/santoandre/biblioteca/_em_ingles/film_and_cinema_eBooks_collection/The%20Cinema%20Effect%20-%20Sean%20Cubitt.pdf#page=1))\n\n책의 실제 순서는 다음과 같다. 제I부 Pioneer Cinema(13쪽)는 2장 픽셀(14쪽), 3장 컷(42쪽), 4장 벡터(70쪽)로 운동을 분석한다. 제II부 Normative Cinema(99쪽)는 5장 음악(100쪽), 6장 소리(130쪽), 7장 대사(160쪽)를 통해 서로 다른 영화가 관객에게 어떻게 하나의 현재를 만들어주는지 비교한다. 제III부 Post Cinema(189쪽)는 8장 신고전주의(190쪽), 9장 신바로크(217쪽), 10장 기술적 영화(245쪽), 11장 몽환적 영화(273쪽), 12장 역사 수정의 영화(300쪽), 13장 코스모폴리탄 영화(331쪽), 14장 매개와 미디어 형성(359쪽)으로 이어진다. 영화 목록은 367쪽, 주석은 383쪽, 참고문헌은 399쪽, 색인은 445쪽에서 시작한다. ([elcv.art.br](https://elcv.art.br/santoandre/biblioteca/_em_ingles/film_and_cinema_eBooks_collection/The%20Cinema%20Effect%20-%20Sean%20Cubitt.pdf#page=1))\n\n이 순서를 기술이 하나씩 발명되고 폐기되는 연표로 읽으면 뒤쪽이 잘 풀리지 않는다. 10장의 디지털 합성 장면 하나에서도 픽셀·컷·벡터가 다시 맞물리기 때문이다. 책의 흐름은 오히려 세 가지 질문이 점점 커지는 과정이다. 화면에 어떤 운동이 생기는가, 그 운동에서 무엇이 하나의 사건으로 선택되는가, 그 사건이 관객에게 어떤 다음 순간을 기대하게 하는가. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))"
+        },
+        {
+          "title": "03. 2장 Temporal Film: The Pixel — 반복되지만 매번 다르게 보이는 공장 출구",
+          "body": "뤼미에르의 〈공장을 나서는 노동자들〉에서 가장 중요한 사건은 화면에 온전히 나오지 않는다. 노동의 끝도 여가의 시작도 직접 보이지 않고, 사람과 자전거 등이 출구를 지나 여러 방향으로 흩어지는 중간만 보인다. 큐빗은 여기서 반복을 세 겹으로 읽는다. 노동자들은 날마다 퇴근하고, 영사되는 프레임들은 서로 조금씩 다르면서 비슷하며, 같은 필름은 다시 상영된다. 어떤 퇴근도 똑같지 않고, 같은 상영본을 다시 보아도 시선은 전과 다른 사람이나 움직임을 좇을 수 있다. 규칙적 반복과 우발적 차이가 서로의 반대가 아니라는 것이 이 사례의 힘이다. ([elcv.art.br](https://elcv.art.br/santoandre/biblioteca/_em_ingles/film_and_cinema_eBooks_collection/The%20Cinema%20Effect%20-%20Sean%20Cubitt.pdf#page=1))\n\n이 장의 픽셀은 LED 모듈의 화소나 디지털 파일의 최소 주소 단위를 뜻하지 않는다. 큐빗이 초점을 맞추는 것은 개별 사진으로 환원되지 않는 운동의 감각, 그리고 그 감각을 성립시키면서도 평상시에는 의식되지 않는 프레임의 경계다. 그는 22쪽에서 “The only truth of cinema is its movement, its ephemeral occupation of the present.”라고 쓴다. 여기서 진실은 카메라가 사실을 완벽히 증명한다는 뜻이 아니다. 영화가 부인하기 어렵게 제시하는 것은, 관객 앞에서 운동이 잠시 현재를 차지한다는 사실이라는 뜻이다. ([elcv.art.br](https://elcv.art.br/santoandre/biblioteca/_em_ingles/film_and_cinema_eBooks_collection/The%20Cinema%20Effect%20-%20Sean%20Cubitt.pdf#page=1))\n\n비판적으로 보면, 뚜렷한 주인공이 없다는 것과 화면에 주의를 유도하는 힘이 없다는 것은 다르다. 공장 문은 이미 하나의 문턱을 만들고, 촬영의 시작과 끝은 군중에서 일부만을 잘라낸다. 이 사례는 ‘아무도 조직하지 않은 이미지’를 증명하기보다, 이미 틀이 주어졌어도 그 안의 운동이 하나의 읽기로 소진되지 않는다는 점에서 설득력이 있다. 바로 그 차이를 다음 장의 컷이 더 선명하게 만든다. ([elcv.art.br](https://elcv.art.br/santoandre/biblioteca/_em_ingles/film_and_cinema_eBooks_collection/The%20Cinema%20Effect%20-%20Sean%20Cubitt.pdf#page=1))"
+        },
+        {
+          "title": "04. 3장 Magical Film: The Cut — 우연이 기술이 되는 순간",
+          "body": "멜리에스의 카메라가 멈췄다 다시 돌아가자 화면 속 버스가 영구차로 바뀌었다는 일화로 시작한다. 큐빗은 그 이야기를 입증된 발명사로 취급하지 않는다. 장치의 우발적 정지가 어떻게 재현 가능한 트릭의 기원으로 이야기되었는지가 중요하다. 43쪽의 짧은 문장, “Innovation is never purely accidental.”은 사고를 부정하지 않는다. 촬영이 끊긴 것은 사고일 수 있지만, 그 전후를 이어 관객에게 하나의 변신으로 보이게 하는 것은 발견하고 반복할 수 있는 형식이라는 뜻이다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n더 좋은 설명은 뤼미에르의 〈물 뿌리는 정원사〉에서 나온다. 장난꾸러기가 중경에서 호스를 밟고, 정원사는 전경에서 물이 나오지 않는 노즐을 들여다본다. 숏을 중간에 자르지 않아도 프레임 안에서 전경과 중경이 분리되고, 관객은 두 층을 원인과 결과로 연결한다. 반면 멜리에스의 〈불가능을 향한 여행〉에서는 얕은 무대 공간과 여러 겹의 배경이 한층 노골적으로 화면을 나눈다. 그래서 컷은 편집점만이 아니라 프레이밍, 무대 배치, 합성이 무엇을 하나의 대상이나 행위로 구별하는가를 가리킨다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n컷은 공간뿐 아니라 기억도 정리한다. 정원사가 호스로 돌아가는 결말을 보고 나면, 관객은 앞서 본 일들을 하나의 장난으로 거슬러 묶을 수 있다. 하지만 큐빗은 컷이 주의를 제한할 수는 있어도 완전히 결정할 수는 없다고 본다. 프레임이 무언가를 배제하는 순간, 관객은 오히려 바깥에 무엇이 있는지 상상할 수 있다. 이 넓은 정의는 유용하지만, 실제 작품을 분석할 때는 화면의 경계, 화면 내부의 층, 시간 순서의 절단 중 무엇이 효과를 냈는지 따로 말해야 한다. 모두를 컷이라고 부르는 것만으로는 설명이 끝나지 않는다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))"
+        },
+        {
+          "title": "05. 4장 Graphical Film: The Vector — 아직 이름 붙일 수 없는 다음 이미지",
+          "body": "픽셀이 운동을 지금 겪게 하고 컷이 무엇을 보았는지 나중에 구별하게 한다면, 벡터는 지금 보이는 것이 다음에 무엇이 될 수 있는지를 연다. 벡터는 화살표나 파일 형식의 이름이 아니다. 큐빗이 에밀 콜의 〈Fantasmagorie〉에서 주목한 것은 선이 하나의 사물을 묘사한 채 움직이는 것이 아니라, 움직이면서 사물의 정체 자체를 바꾸는 일이다. 장에 나오는 펠릭스 고양이의 비교 사례가 이를 잘 보여준다. 꼬리, 물음표, 낚싯대의 연결은 이야기 속 필연적인 인과가 아니라 윤곽의 유사성에 의해 가능해진다. 변형을 보고 나서야 이전의 선에 그런 가능성이 있었음을 알게 된다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n88~90쪽의 손 분석은 이 논의를 제작 과정으로 가져간다. 도입부에는 선을 그리는 손이 촬영되어 있고, 손이 물러난 뒤 그림은 스스로 움직이는 듯 보인다. 후반에는 손이 다시 들어와 부서진 인형을 고친다. 큐빗은 흰 선이 검은 바탕 위에서 움직이는 본편과 촬영된 손이 나타나는 대목이 같은 방식으로 만들어진 것처럼 보이지 않는다는 점에 주목한다. 손에서 그림으로 넘어가는 순간은 작가가 기술을 자유자재로 지배한다는 서명인 동시에, 장치가 개입해야만 그 그림이 움직인다는 사실을 드러낸다. 저자는 촬영된 손이 실제 콜의 손이라는 문헌 증거는 없다고 명시한다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n여기서 변형의 개방성은 무작위와 다르다. 그림의 순서는 구성되어 있지만 관객이 그 선을 언제, 무엇으로 읽을지는 그 순서만으로 모두 정해지지 않는다. 반대로 매번 무작위로 배열해도 변화가 전후의 지각에 아무 영향이 없다면, 이 장이 말하는 벡터의 힘은 약하다. 이 장의 좋은 질문은 ‘몇 가지 결과가 나올 수 있는가’가 아니라 ‘다음 이미지가 앞서 본 이미지의 의미까지 바꾸는가’이다. ([elcv.art.br](https://elcv.art.br/santoandre/biblioteca/_em_ingles/film_and_cinema_eBooks_collection/The%20Cinema%20Effect%20-%20Sean%20Cubitt.pdf#page=1))"
+        },
+        {
+          "title": "06. 5장 Total Film: Music — 하나의 결론을 향해 감각을 정렬하기",
+          "body": "제II부의 첫 장은 에이젠슈테인의 〈알렉산드르 네프스키〉를 통해 음악, 구도, 편집이 어떻게 종합적인 설득의 장치를 만드는지 본다. 큐빗이 강조하는 변화는 소리와 영상의 불일치에서 새로운 효과를 얻으려던 초기 유성영화 구상과, 이 작품에서 선율의 진행과 화면 구성의 선을 서로 대응시키는 방식의 차이다. 이는 단순히 소리와 입 모양을 맞추는 동시성이 아니다. 서로 다른 감각 요소를 하나의 주제가 지배하도록 만드는 구성이다. 얼음 위 전투는 각 숏이 무엇을 찍었는지만으로 장면의 효과를 설명할 수 없는 대표 사례다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n115~116쪽의 눈밭 예시가 논점에 가깝다. 눈밭의 숏 하나는 겨울일 수도, 흰색이나 순수함을 암시할 수도 있다. 숏의 지배적인 특징 하나만 뽑아 이어 붙인다고 의미가 확정되는 것은 아니다. 에이젠슈테인이 탐구한 배음의 몽타주는 그런 부차적 울림까지 구성의 재료로 삼는다. 큐빗의 비판은 그 탐구가 다의성을 발견해 놓고도, 그것을 다시 계획된 주제 아래 넣으려 한다는 데 있다. 그에게 이 형식은 스탈린기 정치와 분리되지 않는다. 관객에게 갈등을 풀어보게 하기보다, 갈등이 이미 더 높은 통일 속에서 해결되었다고 체험하게 하는 방식이기 때문이다. 다만 악보와 영상의 대응을 입증하는 일과 실제 관객이 모두 같은 정치적 효과를 겪었다고 입증하는 일은 별개다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))"
+        },
+        {
+          "title": "07. 6장 Realist Film: Sound — 개구리는 왜 결말에 끼어드는가",
+          "body": "장 르누아르의 〈게임의 규칙〉을 다루는 6장은 우연성과 가장 직접적으로 연결된다. 여기서 사실주의는 카메라가 현실을 손대지 않고 베꼈다는 보증이 아니라 ‘현실처럼 느끼게 하는 효과’다. 깊이 있는 배치와 앙상블 연기는 한 화면에 여러 행동을 두지만, 관객이 그것들을 동시에 같은 정밀도로 볼 수 있는 것은 아니다. 하인들의 식사 장면에서는 배경음악처럼 들리던 소리가 요리사가 라디오를 끄는 순간 극중의 소리였음이 드러난다. 관객의 해석을 바깥에서 안내하던 듯한 음악이, 뒤늦게 다른 시간과 장소에서 흘러온 방송으로 바뀌는 것이다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n146~147쪽에서 큐빗은 결말부의 295번째 숏으로 번호를 붙인 해자 속 개구리 삽입숏을 고른다. 사건의 단서였다면 관객은 결말에서 그 기능을 확인했을 것이다. 큐빗은 굳이 상징을 발굴하기보다, 아무것도 설명하지 않는 세부가 이야기를 다 파악했다는 감각을 흔든다고 본다. 이때 우연성은 촬영 현장에서 정말 개구리가 우연히 나타났는지의 문제가 아니다. 편집자가 남겨둔 이미지가 완성된 영화 안에서도 뚜렷한 역할을 갖지 않을 수 있다는 문제다. 에이젠슈테인의 눈밭과 나란히 놓으면 차이가 또렷하다. 하나는 세부가 일으키는 연상을 주제에 모으려 하고, 다른 하나는 세부가 끝내 주제에 봉사하지 않을 여지를 남긴다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n큐빗은 자신의 해석에도 제동을 건다. 카메라가 산만한 구경꾼의 눈을 흉내 냈다고 해서 관객에게 정말로 자유를 준 것인지는 불분명하다. 여러 시점 역시 감독이 미리 마련한 가능성의 목록일 수 있다. 그래서 이 장은 ‘열린 작품은 관객을 해방한다’는 결론보다 섬세하다. 좋은 판별 기준은 선택지가 많으냐가 아니라, 선택지 중 하나를 고르는 것으로도 설명되지 않는 잔여가 있느냐다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))"
+        },
+        {
+          "title": "08. 7장 Classical Film: Dialogue — 이음매를 지우면서 기교를 자랑하는 영화",
+          "body": "큐빗은 1930년대 RKO를 단일한 제작 공식의 사례로 보지 않는다. 장르와 작품이 서로 달라도, 숏·세트·소리의 불연속을 관객이 따라갈 수 있는 하나의 세계로 바꾸려는 경향이 있다는 것이다. 〈Gunga Din〉 분석에서는 내부 세트, 외부 세트, 사원 미니어처가 연속성 편집으로 같은 장소에 속하는 것처럼 이어진다. 디졸브는 경과한 시간을 건너뛰면서도 그 생략이 서사를 끊지 않도록 한다. 장 제목은 대사지만, 분석 대상은 목소리와 영상, 합성, 편집이 함께 만들어내는 연속성이다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n그렇다고 고전적 영화가 공들인 흔적을 모두 숨기지는 않는다. 〈킹콩〉에서는 모형을 다룬 손의 흔적으로 털이 움직이는데, 관객 앞에 나타나는 것은 제작자의 손이 아니라 살아 있는 듯한 콩의 몸이다. 동시에 관객은 그 몸을 만들어낸 기술에 감탄할 수도 있다. 이 역설 덕분에 7장은 10장의 합성 논의와 연결된다. 이음매를 감추는 능력과, 그 능력을 구경거리로 파는 일은 함께 갈 수 있다. 큐빗이 이를 상품 형식과 연결하는 해석은 흥미롭지만, 한 편의 효과가 어떻게 작동하는지 보여주는 장면 분석이 스튜디오 전체나 관객 경험 전체를 설명하는 주장보다 더 강한 근거를 갖는다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))"
+        },
+        {
+          "title": "09. 8~9장 — 느려지는 사건, 돌아다닐 수 있는 현재",
+          "body": "8장 Neoclassical Film에서 샘 페킨파의 〈와일드 번치〉는 슬로모션을 단순한 강조가 아니라 시점의 문제로 만든다. 절벽에서 몸이 떨어지는 짧은 순간은 늘어나지만, 그 시간을 누구의 지각으로 느껴야 하는지는 오히려 모호해진다. 당사자, 장면 속 목격자, 누구도 설 수 없는 카메라 위치가 교차하기 때문이다. 늘어난 시간은 고통을 가까이 느끼게도 하고, 사건을 멀리서 안무처럼 보게도 한다. 〈팻 개럿과 빌리 더 키드〉에서는 밥 딜런의 노래가 대사와 말 장식의 금속음 같은 극중 소리와 엮이면서, 당장의 행동과 이미 전설이 된 과거를 한 장면에 겹쳐 놓는다. 느려짐과 음악은 화면에 담긴 사건을 꾸미는 것이 아니라, 관객이 사건에 어떤 시간적 거리를 두는지 바꾼다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n9장 Neobaroque Film은 〈퍼플 레인〉에서 공연이 서사의 중간 삽입물이 아니라 스타, 음반, 관객, 영상이 한꺼번에 결집하는 중심이 되는 양상을 짚는다. 이어 〈데스페라도〉에서는 카메라의 이동뿐 아니라 숏을 가로질러 이어지는 음악이 공간을 연결한다. 관객은 인물을 바깥에서 보는 동시에 인물이 주변을 감지하는 방식에 들어간 듯한 위치를 얻는다. 이 사례가 좋은 이유는 장의 부제가 스테디캠 시대를 내세워도 저자가 효과를 카메라 한 대의 기능으로 환원하지 않기 때문이다. 큐빗이 말하는 ‘시간의 공간화’는 이런 경우 서사가 사라진다는 뜻이 아니라, ‘다음에 무슨 일이 일어날까’와 더불어 ‘지금 이 순간의 공간을 어느 방향으로 더 살펴볼 수 있을까’가 관람을 이끈다는 뜻이다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))"
+        },
+        {
+          "title": "10. 10장 Technological Film — 같은 모핑이 왜 한쪽에서는 길을 만들고 다른 쪽에서는 길을 잃게 하는가",
+          "body": "254~257쪽의 〈어비스〉와 〈다크 시티〉 비교가 이 책에서 디지털 영상 작업에 가장 유용하다. 〈어비스〉의 물기둥은 그래픽상 계속 다른 형태가 될 수 있다. 그런데 편집은 그것을 여러 시점에서 잘라 보여주면서, 관객이 같은 존재가 일정한 방향으로 움직인다고 파악하도록 만든다. 큐빗의 용어로는 끝없이 변할 잠재력이 있는 벡터에 컷이 방향과 정체를 주고, 관객에게는 다시 하나의 운동으로 나타난다. 장면의 흥미는 컴퓨터가 물을 얼마나 사실적으로 만들었느냐에만 있지 않다. 거의 무엇이든 될 수 있는 형태를 영화가 어떻게 ‘저것이 이쪽으로 온다’는 사건으로 만드는가에 있다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n〈다크 시티〉에서는 건물이 움직이고 도시가 다시 짜일 때 편집이 그만큼 친절하게 방향을 알려주지 않는다. 컷은 사람의 시점이나 공간의 연속성보다 그래픽의 닮음에 기대기도 한다. 전자가 그래픽 변형을 촬영된 세계에 편입한다면, 후자는 촬영된 요소까지 변형의 논리에 종속시킨다는 것이 큐빗의 비교다. 이어 〈트론〉의 일부 손그림이 디지털처럼 보였다는 사례와, 〈멀홀랜드 폴스〉의 가상 분화구가 시대극 속 자연스러운 장소처럼 들어간 사례를 대조한다. 무엇으로 만들었는가와 무엇처럼 보이게 했는가는 서로 다른 질문이다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n장의 후반에서 큐빗은 빈 곳마저 채워져 있거나 곧 채워질 것처럼 보이는 가상 공간이 관객을 완결된 세계 안에 붙들 수 있다고 비판한다. 하지만 앞의 두 영화가 보여주듯 같은 계열의 기술도 안내와 방향 상실, 봉합과 불연속을 모두 만들 수 있다. 그러므로 ‘디지털은 세계를 닫는다’는 일반화보다 더 오래 쓸 수 있는 결론은 이것이다. 어떤 제어가 어디서 이루어지는지 보려면 생성된 형태와 그 형태를 배열한 편집을 분리해서 봐야 한다. 이 장은 LED 구동이나 현대 생성형 AI를 설명하는 기술 문헌이 아니다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))"
+        },
+        {
+          "title": "11. 11~14장 — 재난 이후의 자연, 다시 쓸 역사, 데이터가 된 관객",
+          "body": "11장 Oneiric Film은 〈델리카트슨〉, 〈잃어버린 아이들의 도시〉 등을 통해 생태 파국을 상상하는 영화가 어떤 자연을 그리워하는지 묻는다. 합성과 후반작업이 정교해질수록, 역설적으로 기술을 거치지 않은 순수한 자연과의 재회를 꿈꾸게 할 수 있다는 것이다. 큐빗은 일부 영화의 마지막 해변을 실제 화해가 아니라 화해의 이미지로 읽는다. 결말이 갈등을 해결했다고 해서, 그 전까지 화면이 만들어낸 인간·환경·기술의 충돌도 해결된 것은 아니라는 비판이다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n12장 Revisionary Film은 역사를 과거의 외양이 아니라 영화가 만드는 효과로 다룬다. 〈왕립우주군: 오네아미스의 날개〉의 증기기관차, 전차, 프로펠러 군용기, 우주 계획은 실제 일본 근대사의 한 시점에 그대로 들어맞지 않는다. 서로 맞지 않을 법한 기술의 시간이 공존하기 때문에, 관객은 근대화가 우리가 아는 한 경로로만 진행될 수 있었는지 되묻게 된다. 같은 장의 인도 영화 〈1942: A Love Story〉 분석은 국가가 어떻게 역사적 행위의 주체가 되는가라는 질문을 더한다. 앞 장의 풍경이 잃어버린 기원으로 돌아가려는 꿈이었다면, 이 장의 대안적 과거는 다른 미래를 상상하는 데 쓰인다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n13장 Cosmopolitan Film에서 〈매트릭스〉와 〈더 원〉은 영화 양식의 국경 횡단을 살피는 사례다. 큐빗의 논점은 세계 여러 곳의 양식을 가져오는 것과, 그 문화의 관객을 대화 상대가 아니라 관리할 데이터로 다루는 것이 한 산업 안에서 양립한다는 데 있다. 14장 Outrée: Mediation and Media Formation은 그 긴장을 풀어버리지 않는다. 관객은 영화에 의해 만들어지는 소비자이면서, 상영과 해석을 통해 영화가 작동하도록 만드는 참여자이기도 하다. 책은 영화가 관객을 완전히 지배한다고 끝맺지 않는다. 세계·장치·관객 사이의 매개가 한 번에 닫히지 않기 때문에, 영화가 지금까지와 다른 관계를 만들어낼 여지도 남는다고 본다. ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))"
+        },
+        {
+          "title": "12. 작업에 적용하기 · 원문과 출판사 링크",
+          "body": "작업 제안: 같은 유약 표면 프레임 묶음으로 세 개의 짧은 루프를 만들어 보라. 첫째는 촬영 순서를 유지하고, 둘째는 밝기나 균열 경계로 구획하고, 셋째는 AI가 제안한 윤곽 유사도로 재배열한다. 먼저 같은 화면에서 세 루프를 비교하고, 그다음 한 루프를 조이트로프와 LED에서 각각 본다. 이렇게 하면 재료가 남긴 차이, 배열이 만든 변형, 재생 장치가 만든 운동을 한꺼번에 ‘우연’이라 부르지 않고 구별할 수 있다.\n\n출판사 공식 도서 페이지(서지·책 소개·추가 자료 항목): https://mitpress.mit.edu/9780262033121/the-cinema-effect/ ([mitpress.mit.edu](https://mitpress.mit.edu/9780262033121/the-cinema-effect/))\n\n출판사 공식 저자 소개: https://mitpress.mit.edu/author/sean-cubitt-13683/ ([mitpress.mit.edu](https://mitpress.mit.edu/author/sean-cubitt-13683/?utm_source=openai))\n\n장별 확인에 사용한 2004년 영어 원문 텍스트판(외부 호스팅, 출판사 공식판 링크 아님): https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt ([academia.edu](https://www.academia.edu/4828958/The_Cinema_Effect_Sean_Cubitt))\n\n판권면과 인쇄 목차를 대조한 영어 원문 PDF(외부 호스팅): https://elcv.art.br/santoandre/biblioteca/_em_ingles/film_and_cinema_eBooks_collection/The%20Cinema%20Effect%20-%20Sean%20Cubitt.pdf ([elcv.art.br](https://elcv.art.br/santoandre/biblioteca/_em_ingles/film_and_cinema_eBooks_collection/The%20Cinema%20Effect%20-%20Sean%20Cubitt.pdf#page=1))"
+        }
+      ],
+      "presentation": "cards",
+      "content_revision": 1,
+      "original_url": "https://mitpress.mit.edu/9780262033121/the-cinema-effect/",
+      "original_label": "책 원문·소개"
+    },
+    {
+      "id": "news-2026-12-05-01",
+      "type": "news",
+      "date": "2026-12-05",
+      "title": "론 네이글 별세: 손바닥 크기의 조각에 유약과 합성수지를 결합한 작가",
+      "summary": "하이퍼알러직은 12월 4일, 광택과 거친 질감을 한 조각에 병치한 도예가 론 네이글이 87세로 별세했다고 보도했다.",
+      "source": "https://hyperallergic.com/ron-nagle-sculptor-of-sublimely-intimate-ceramics-dies-at-87/",
+      "published_date": "2026-12-04",
+      "sections": [
+        {
+          "title": "별세 보도와 작업의 맥락",
+          "body": "하이퍼알러직의 애나 리는 매슈 마크스 갤러리가 미국 현지 12월 3일 네이글의 별세를 알렸다고 보도했다. 기사 발행일과 갤러리 발표일은 다르며, 기사에서 사인은 공개되지 않았다. 네이글은 1961년 피터 볼커스에게 배웠고, 이후 미국 서부 도예계에서 손바닥에 들어올 만큼 작은 추상 조각을 발전시켰다. 갤러리 기록은 그가 2013년 베네치아 비엔날레에도 참여했음을 확인해 준다. ([hyperallergic.com](https://hyperallergic.com/ron-nagle-sculptor-of-sublimely-intimate-ceramics-dies-at-87/?utm_source=openai))"
+        },
+        {
+          "title": "흘러내린 것처럼 보이는 표면",
+          "body": "갤러리 자료에 따르면 네이글은 슬립 캐스팅으로 성형해 소성한 도자에 에폭시 등 합성재료를 더했고, 매끈한 고광택과 회벽처럼 거친 질감을 다르게 처리했다. 2024년작 《Gateway Enabler》의 노란 물질은 검은 둔덕을 타고 흘러내린 듯 보이지만, 갤러리가 공개한 비평 자료는 이 부분을 주조한 방울로 설명한다. 따라서 이 사진만 보고 노란 형태를 소성 중 유약이 우연히 흘러 생긴 자국이라고 판단할 수는 없다. ([matthewmarks.com](https://matthewmarks.com/artists/ron-nagle?utm_source=openai))",
+          "image": "https://cdn.matthewmarks.com/online/nagr-sc-51618/_800xAUTO_fit_center-center_none/51618_01.jpg",
+          "caption": "론 네이글, 《Gateway Enabler》(2024). 검은 둔덕 위의 광택 있는 노란 형태와 거친 바닥이 대비된다. 매슈 마크스 갤러리 공개 작품 이미지.",
+          "image_source": "https://matthewmarks.com/exhibitions/ron-nagle-irrational-discovery-02-2026"
+        },
+        {
+          "title": "쟁점: 우연의 흔적과 우연처럼 보이도록 만든 형상",
+          "body": "네이글은 자신의 조각을 삼차원 회화로 설명했다. 이를 바탕으로 보면 광택과 거칠기의 대비는 재료 견본의 차이를 넘어, 관객의 눈이 어느 부분에 오래 머물고 어디에서 다음 형태로 옮겨 가는지 정하는 구성이기도 하다. 여기서 중요한 구분은 제작 과정에 실제로 개입한 우연과, 치밀하게 만든 형상이 관객에게 주는 우연의 인상이다. 도자 표면 영상에서도 두 종류의 흔적을 따로 촬영하고 배열해 볼 만하다. ([matthewmarks.com](https://matthewmarks.com/exhibitions/ron-nagle-irrational-discovery-02-2026?utm_source=openai))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-05-02",
+      "type": "news",
+      "date": "2026-12-05",
+      "title": "홍콩 M+, 린톈먀오와 왕궁신의 6채널 영상 설치 첫 홍콩 전시",
+      "summary": "12월 4일 개막한 《Here and There》는 두 작가의 유일한 공동작업을 각자의 독립 작업과 나란히 선보인다.",
+      "source": "https://artclub.wtf/post/lin-tianmiao-wang-gongxin-mplus-here-there",
+      "published_date": "2026-12-04",
+      "sections": [
+        {
+          "title": "2002년 상하이에서 2026년 홍콩으로",
+          "body": "아트클럽은 12월 4일 홍콩 M+에서 개막한 전시를 보도했다. 전시의 중심작 《Here? or There?》는 2002년 상하이 비엔날레에서 처음 공개된 뒤 유럽과 미국에서 소개됐으며, 이번이 첫 홍콩 전시다. 현재 M+ 소장품인 이 작품은 두 작가가 지금까지 발표한 유일한 공동작업이다. 전시는 2027년 5월 9일까지이며, 2002년은 작품의 최초 공개 연도, 2026년은 홍콩 전시의 개막 연도다. ([artclub.wtf](https://artclub.wtf/post/lin-tianmiao-wang-gongxin-mplus-here-there))"
+        },
+        {
+          "title": "투사 영상과 물리적 오브제가 한 공간에 놓일 때",
+          "body": "설치에는 린톈먀오가 천과 머리카락으로 만든 조각적 의상, 왕궁신의 6채널 영상 투사와 불연속적인 소리가 함께 놓인다. M+는 이 조합이 2000년대 중국의 급속한 도시화 속에서 느낄 수 있는 불안과 방향 감각의 상실을 환기한다고 설명한다. 여기서 매체상 중요한 사실은 영상이 LED 패널의 자체 발광이 아니라 투사로 제시된다는 점이다. 해석하자면 관객은 영상의 내용뿐 아니라 움직이는 빛 옆에 놓인 의상의 부피와 재질을 함께 읽게 된다. ([mplus.org.hk](https://www.mplus.org.hk/en/exhibitions/lin-tianmiao-wang-gongxin/))"
+        },
+        {
+          "title": "쟁점: 공동작업에 하나의 해석이 필요한가",
+          "body": "아트클럽은 M+가 기록한 두 작가의 설명이 서로 다른 데 주목한다. 왕궁신은 세기 전환기의 사회적 격변과 연결하고, 린톈먀오는 몸의 감각과 심리적 취약성을 강조한다. 전시는 왕궁신의 《Dialogue》와 린톈먀오의 《The Black Sameness》도 별도로 배치한다. 이 구성은 공동작업의 의미를 하나로 정리하기보다, 각자가 다뤄 온 재료와 감각이 같은 공간에서 어떻게 충돌하거나 겹치는지 비교하게 한다. ([artclub.wtf](https://artclub.wtf/post/lin-tianmiao-wang-gongxin-mplus-here-there))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-05-03",
+      "type": "news",
+      "date": "2026-12-05",
+      "title": "《Six Years》 출간: 생성 AI를 사용하거나 비판한 34개 작업을 기록하다",
+      "summary": "DISTANZ와 부르크 휠스호프 문학센터는 2018~2024년의 작업을 개념미술 기록의 전통과 연결한 신간을 발표했다.",
+      "source": "https://www.e-flux.com/announcements/6788667/six-years-the-generativization-of-the-arts-2018-2024",
+      "published_date": "2026-12-04",
+      "sections": [
+        {
+          "title": "출간 발표에서 확인된 내용",
+          "body": "DISTANZ와 부르크 휠스호프 문학센터가 12월 4일 e-flux에 게재한 글은 독립 서평이 아니라 출간 공지다. 예니 본과 다니엘 팔브가 편집한 책은 워크숍 기록을 바탕으로 2018~2024년의 작품 34점을 도판과 개별 설명으로 싣고, 기술 및 동시대 사건의 연표와 정치·생태·미학을 다룬 글을 함께 제시한다. 베를린 출간 행사는 공지일과 별개로 2027년 1월 15일에 열릴 예정이다. ([e-flux.com](https://www.e-flux.com/announcements/6788667/six-years-the-generativization-of-the-arts-2018-2024))",
+          "image": "https://www.distanz.de/media/38/8b/9f/1793794663/9783954768844_Umschlag_RGB.jpg?ts=1793794663",
+          "caption": "DISTANZ가 공개한 《Six Years: The Generativization of the Arts, 2018–2024》 표지. 디자인: Studio Yukiko의 Michelle Phillips.",
+          "image_source": "https://www.distanz.de/en/six-years-the-generativization-of-the-arts"
+        },
+        {
+          "title": "왜 루시 리퍼드의 책을 다시 참조하는가",
+          "body": "편집진이 참조한 것은 루시 R. 리퍼드가 1973년에 펴낸 《Six Years》다. 리퍼드는 개념미술의 변화가 진행되는 동안 문서와 여러 목소리를 엮어, 완성된 물체보다 아이디어와 지시가 앞서는 작업을 기록했다. 새 책은 지시문과 프롬프트가 모두 결과에 앞선다는 공통점을 짚는다. 다만 그 유사성은 출발점이다. 누가 지시를 해석하는지, 해석에 어떤 데이터와 연산이 쓰이는지까지 같다는 뜻은 아니다. ([e-flux.com](https://www.e-flux.com/announcements/6788667/six-years-the-generativization-of-the-arts-2018-2024))"
+        },
+        {
+          "title": "쟁점: 작품 목록을 학습 데이터와 혼동하지 않기",
+          "body": "공지에서 ‘AI Art Dataset’은 편집진이 함께 구성한 작품 목록을 뜻한다. 공지에 제시된 정보만으로 그 목록을 특정 모델의 학습 데이터나 2018~2024년 AI 예술 전체를 대표하는 표본으로 볼 수는 없다. 비평적으로는 무엇이 선별됐는지와 더불어 각 작품에서 모델이 실제로 맡은 역할을 묻는 편이 유용하다. 이미지를 생성하는 일, 기존 이미지를 배열하는 일, 출력물 중 전시할 것을 고르는 일은 서로 다른 결정이기 때문이다. ([e-flux.com](https://www.e-flux.com/announcements/6788667/six-years-the-generativization-of-the-arts-2018-2024))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-05-04",
+      "type": "news",
+      "date": "2026-12-05",
+      "title": "아트 바젤 마이애미 비치: 세라 메요하스가 자성유체의 움직임을 소리로 바꾸다",
+      "summary": "가디언의 12월 3일 현장 보도는 디지털 예술 부문 Zero 10에서 프로그램, 물질, 소리가 결합하는 신작을 소개했다.",
+      "source": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
+      "published_date": "2026-12-03",
+      "sections": [
+        {
+          "title": "발행일과 행사 일정",
+          "body": "가디언의 베로니카 에스포지토가 미국 동부시간 12월 3일 발행한 기사는 아트 바젤 마이애미 비치에서 예술가들이 AI와 첨단 기술을 다루는 여러 방식을 살핀다. 그중 보스키 갤러리가 디지털 시대의 예술을 다루는 Zero 10에 출품한 메요하스의 신작이 《Phase Transition》이다. 기사 발행일은 12월 3일이고, 아트페어의 일반 공개 일정은 현지 12월 4~6일이다. 그에 앞선 12월 2~3일은 프리뷰 기간이었다. ([theguardian.com](https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology))"
+        },
+        {
+          "title": "작동 원리: 자석에서 액체로, 액체에서 소리로",
+          "body": "동물의 몸처럼 보이는 조각 일부에는 작은 유리 탱크가 들어 있고, 탱크 안에는 자기장에 반응하는 검은 자성유체가 있다. 갤러리 설명에 따르면 탱크 아래의 자석은 프로그램으로 제어되며, 액체의 움직임은 받침대 안의 신시사이저를 통해 소리로 변환된다. 화면에 액체의 모습을 재생하는 것이 아니라 전시 공간 안의 물질 자체가 움직인다. 공개 자료는 이 변환 관계를 설명하지만, 감지 방식이나 제어 코드의 세부까지 밝히지는 않는다. ([theguardian.com](https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology))"
+        },
+        {
+          "title": "쟁점: 알고리즘으로 움직인다고 해서 무작위인 것은 아니다",
+          "body": "갤러리는 여러 조각에서 들리는 소리를 뜻을 알아들을 수 없는 집단 대화에 비유하며, 연산 자원이 사회에서 어떻게 분배되는가라는 질문과 연결한다. 이는 작품의 해석이고, 프로그램이 난수를 쓴다거나 전시 중 생성 AI 모델이 구동된다는 확인은 아니다. 관객이 액체의 다음 모양을 예측하기 어렵다는 사실과 제어 과정에 무작위성이 들어 있다는 주장은 서로 구별해야 한다. 이 차이가 작품을 단순한 기술 시연으로 읽지 않는 출발점이다. ([theguardian.com](https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology))"
+        }
+      ]
+    },
+    {
+      "id": "weekly-2026-12-05",
+      "type": "exhibition",
+      "date": "2026-12-05",
+      "title": "주간 주요 전시",
+      "summary": "이번 주 눈여겨볼 전시",
+      "source": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=386",
+      "sections": [
+        {
+          "title": "언폴드엑스 2026 《리얼리티 체크(Reality Check)》",
+          "body": "료이치 쿠로카와, 레이첼 매클린, 바르바라 & 마르, 이진, 문소현 외 · 문화역서울284 (서울)\n2026-11-26 ~ 2026-12-09\n알고리즘이 만든 질서와 결과를 예측하기 어려운 물리적 과정을 한자리에서 비교하기 좋다.\n료이치 쿠로카와는 생물의 골격 데이터를 알고리즘으로 변형·재조립해 세 화면에 펼친다. 바르바라 & 마르의 〈건초더미에서 바늘 찾기〉에서는 로봇이 실제 건초더미에서 바늘을 찾는다. ([sfac.or.kr](https://www.sfac.or.kr/down/daisy/munhwa_202611.pdf#page=14))\n공식 출처: https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=386"
+        },
+        {
+          "title": "공예동행@쇼윈도 #7. Souvenirs: 장소의 기억들",
+          "body": "권혜현 · 서울공예박물관 전시3동 1층 쇼윈도 갤러리 (서울)\n2026-12-16 ~ 2027-01-31\n흘러내린 유약과 불규칙한 표면을 어떻게 촬영하고 확대할지 고민하는 작가에게 가장 직접적인 참고점이다.\n숭례문과 에펠탑을 본뜬 도자 오브제, 백색 도자 집, 확대 이미지를 함께 본다. 확대했을 때 유약의 흐름과 표면 질감이 건축의 윤곽보다 두드러지는지 살펴볼 만하다. ([craftmuseum.seoul.go.kr](https://craftmuseum.seoul.go.kr/exhibit/plan/view/207?utm_source=openai))\n공식 출처: https://craftmuseum.seoul.go.kr/exhibit/plan/view/207"
+        },
+        {
+          "title": "린 허쉬만 리슨: 나의 [나]들",
+          "body": "린 허쉬만 리슨 · 서울시립미술관 서소문본관 2·3층 전시실 및 크리스탈 갤러리 (서울)\n2026-10-21 ~ 2027-02-21\n초기 AI 챗봇과 원격 로봇 설치를 통해 화면이 이미지를 보여주는 장치에서 관계를 맺는 인터페이스로 바뀌는 과정을 볼 수 있다.\n〈에이전트 루비〉는 대화에 따라 표정이 달라지는 초기 웹 기반 AI 챗봇이다. 〈틸리, 텔레로보틱 인형〉과 〈사이버로베르타〉를 함께 보면 화면과 원격 장치가 시점과 신체의 경계를 어떻게 바꾸는지 비교할 수 있다. ([sema.seoul.go.kr](https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068&utm_source=openai))\n공식 출처: https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068"
+        },
+        {
+          "title": "제28회 상명대학교 예술대학 디지털콘텐츠전공 졸업전시회",
+          "body": "상명대학교 예술대학 디지털콘텐츠전공 졸업생 · 갤러리 이즈 (서울)\n2026-12-02 ~ 2026-12-08\n현재 AI미디어콘텐츠전공으로 신입생을 모집하는 학과의 졸업 작업을 서울에서 직접 비교할 수 있다.\n학과는 서울 전시 현장 사진과 졸업전시 영상을 공개했다. 다만 확인한 공식 공지에서 개별 작품명과 제작 방식은 확인되지 않아 특정 AI 기법이나 작품을 단정하지 않았다. ([living.smu.ac.kr](https://living.smu.ac.kr/aimedia/gallery/grad.do?article.offset=0&articleLimit=9&articleNo=770953&mode=view))\n공식 출처: https://living.smu.ac.kr/aimedia/gallery/grad.do?article.offset=0&articleLimit=9&articleNo=770953&mode=view"
+        },
+        {
+          "title": "안창홍: 지상낙원",
+          "body": "안창홍 · 아라리오갤러리 서울 전관 (서울)\n2026-11-04 ~ 2026-12-26\n다게레오타이프를 회화에 접목한 신작은 이미지가 얹히는 물리적 표면 자체를 작업의 변수로 삼는 데 좋은 참고점이다.\n〈지상낙원 – 얼굴〉과 〈지상낙원 – 손〉 연작은 다게레오타이프를 회화에 접목한 첫 결과물이다. 전시 초입에는 약 3m 높이의 무쇠 조각 〈눈먼 자들 – 전쟁〉이 놓인다. ([arariogallery.com](https://www.arariogallery.com/ko/exhibitions/385-solo-exhibition/))\n공식 출처: https://www.arariogallery.com/ko/exhibitions/385-solo-exhibition/"
+        },
+        {
+          "title": "MMCA 뉴미디어 소장품 특별전 《기술의 노스탤지어》",
+          "body": "백남준, 박현기, 김구림, 호 추 니엔, 이안 쳉, 제니 홀저 외 23명 참여 · 국립현대미술관 청주 5층 기획전시실 (청주)\n2026-11-06 ~ 2027-03-14\n브라운관의 전자 신호부터 AI 영상 배열과 라이브 시뮬레이션까지, 화면과 생성 시스템의 역사를 작품으로 비교하기 가장 좋다.\n백남준의 〈TV를 위한 선〉, 호 추 니엔의 〈끝없는 날의 유령들〉, 이안 쳉의 〈천 개의 삶〉을 비교해 보자. 각각 모니터의 전자 신호, 생성형 영상·음성의 알고리즘 배열, 라이브 시뮬레이션에 초점을 맞출 수 있다. ([mmca.go.kr](https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202610220002100&utm_source=openai))\n공식 출처: https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202610220002100"
+        },
+        {
+          "title": "Mater. Gonzalo Borondo",
+          "body": "곤살로 보론도 · Museum Villa Stuck, Neues Atelier (뮌헨)\n2026-10-29 ~ 2027-03-29\n대형 조이트로프를 슬라이드 투사기와 함께 보며, 정지 이미지의 배열이 움직임으로 지각되는 방식을 비교할 수 있다.\nLuzMadrid와 협업해 제작한 대형 조이트로프, 회전식 슬라이드 프로젝터, 엑스레이 이미지가 들어간 유리 미로를 눈여겨볼 만하다. ([villastuck.de](https://www.villastuck.de/programm/detail/mater))\n공식 출처: https://www.villastuck.de/presseinformationen/details?cHash=b3ad0a883146f4c149b801a6b60df6a8&tx_pressemappe_pi2%5Baction%5D=show&tx_pressemappe_pi2%5Bcontroller%5D=Presseinfo&tx_pressemappe_pi2%5Bpresseinfo%5D=38"
+        },
+        {
+          "title": "Agentic Constellations. Cartography of the Hidden",
+          "body": "다니엘 하이스, 마르크 쉬체 · EnBW 그룹 본사 로비(ZKM 기획) (카를스루에)\n2026-10-23 ~ 2027-02-07\nAI가 관계를 고르는 규칙과 대형 LED 벽이 그 관계를 보여 주는 방식을 분리해서 관찰하기 좋다.\n설치 〈Agentic Constellations〉는 새 데이터가 들어올 때 연결과 가설을 다시 평가한다. 화면이 바뀌는 이유를 임의의 셔플이 아니라 새 입력에 따른 재배열이라는 점에서 살펴볼 만하다. ([zkm.de](https://zkm.de/en/2026/10/agentic-constellations-cartography-of-the-hidden?utm_source=openai))\n공식 출처: https://zkm.de/en/2026/10/agentic-constellations-cartography-of-the-hidden"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-05-01",
+      "type": "exhibition",
+      "date": "2026-12-05",
+      "title": "언폴드엑스 2026 《리얼리티 체크(Reality Check)》",
+      "author": "료이치 쿠로카와, 레이첼 매클린, 바르바라 & 마르, 이진, 문소현 외",
+      "venue": "문화역서울284",
+      "location": "서울",
+      "start_date": "2026-11-26",
+      "end_date": "2026-12-09",
+      "period": "2026-11-26 ~ 2026-12-09",
+      "source": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=386",
+      "category": "art",
+      "why": "알고리즘이 만든 질서와 결과를 예측하기 어려운 물리적 과정을 한자리에서 비교하기 좋다.",
+      "summary": "알고리즘과 AI가 만든 이미지가 무엇을 현실로 받아들이는지에 어떤 영향을 미치는지 묻는 아트앤테크 전시다. ([festival.seoul.go.kr](https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=386&utm_source=openai))",
+      "sections": [
+        {
+          "title": "핵심 작품",
+          "body": "료이치 쿠로카와는 생물의 골격 데이터를 알고리즘으로 변형·재조립해 세 화면에 펼친다. 바르바라 & 마르의 〈건초더미에서 바늘 찾기〉에서는 로봇이 실제 건초더미에서 바늘을 찾는다. ([sfac.or.kr](https://www.sfac.or.kr/down/daisy/munhwa_202611.pdf#page=14))"
+        },
+        {
+          "title": "큐레토리얼 논점",
+          "body": "레이첼 매클린의 딥페이크 영상 〈덕〉은 진짜와 가짜를 구별하는 문제에서 한 걸음 더 나아가, 관객이 어떤 단서를 근거로 화면을 믿는지 묻게 한다. ([sfac.or.kr](https://www.sfac.or.kr/down/daisy/munhwa_202611.pdf#page=14))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-05-02",
+      "type": "exhibition",
+      "date": "2026-12-05",
+      "title": "공예동행@쇼윈도 #7. Souvenirs: 장소의 기억들",
+      "author": "권혜현",
+      "venue": "서울공예박물관 전시3동 1층 쇼윈도 갤러리",
+      "location": "서울",
+      "start_date": "2026-12-16",
+      "end_date": "2027-01-31",
+      "period": "2026-12-16 ~ 2027-01-31",
+      "source": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/207",
+      "category": "art",
+      "why": "흘러내린 유약과 불규칙한 표면을 어떻게 촬영하고 확대할지 고민하는 작가에게 가장 직접적인 참고점이다.",
+      "summary": "장소를 본뜬 작은 도자와 확대 이미지를 기념품 진열장처럼 배열해 기억 속 거리와 크기를 다시 구성한다. ([craftmuseum.seoul.go.kr](https://craftmuseum.seoul.go.kr/exhibit/plan/view/207?utm_source=openai))",
+      "sections": [
+        {
+          "title": "핵심 작품",
+          "body": "숭례문과 에펠탑을 본뜬 도자 오브제, 백색 도자 집, 확대 이미지를 함께 본다. 확대했을 때 유약의 흐름과 표면 질감이 건축의 윤곽보다 두드러지는지 살펴볼 만하다. ([craftmuseum.seoul.go.kr](https://craftmuseum.seoul.go.kr/exhibit/plan/view/207?utm_source=openai))"
+        },
+        {
+          "title": "큐레토리얼 논점",
+          "body": "전시는 장소를 정확히 복제하기보다 고르고, 빚고, 모으고, 다시 배열하는 과정에 주목한다. 도자 표면과 확대 이미지를 비교하면 물질의 흔적이 기억의 단서로 바뀌는 방식을 읽을 수 있다. ([craftmuseum.seoul.go.kr](https://craftmuseum.seoul.go.kr/exhibit/plan/view/207?utm_source=openai))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-05-03",
+      "type": "exhibition",
+      "date": "2026-12-05",
+      "title": "린 허쉬만 리슨: 나의 [나]들",
+      "author": "린 허쉬만 리슨",
+      "venue": "서울시립미술관 서소문본관 2·3층 전시실 및 크리스탈 갤러리",
+      "location": "서울",
+      "start_date": "2026-10-21",
+      "end_date": "2027-02-21",
+      "period": "2026-10-21 ~ 2027-02-21",
+      "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068",
+      "category": "art",
+      "why": "초기 AI 챗봇과 원격 로봇 설치를 통해 화면이 이미지를 보여주는 장치에서 관계를 맺는 인터페이스로 바뀌는 과정을 볼 수 있다.",
+      "summary": "비디오, 영화, 인터넷, AI 작업을 가로지르며 기술이 자아와 감시, 사생활의 경계를 어떻게 바꾸는지 살펴보는 개인전이다. ([sema.seoul.go.kr](https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068&utm_source=openai))",
+      "sections": [
+        {
+          "title": "핵심 작품",
+          "body": "〈에이전트 루비〉는 대화에 따라 표정이 달라지는 초기 웹 기반 AI 챗봇이다. 〈틸리, 텔레로보틱 인형〉과 〈사이버로베르타〉를 함께 보면 화면과 원격 장치가 시점과 신체의 경계를 어떻게 바꾸는지 비교할 수 있다. ([sema.seoul.go.kr](https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068&utm_source=openai))"
+        },
+        {
+          "title": "큐레토리얼 논점",
+          "body": "생성형 AI 이전의 챗봇을 오늘날의 AI와 구분해 볼 수 있는 전시다. 응답의 자연스러움보다 관객이 화면 속 인물에게 언제 자아를 부여하는지에 주목해 보자. ([sema.seoul.go.kr](https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-05-04",
+      "type": "exhibition",
+      "date": "2026-12-05",
+      "title": "제28회 상명대학교 예술대학 디지털콘텐츠전공 졸업전시회",
+      "author": "상명대학교 예술대학 디지털콘텐츠전공 졸업생",
+      "venue": "갤러리 이즈",
+      "location": "서울",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "period": "2026-12-02 ~ 2026-12-08",
+      "source": "https://living.smu.ac.kr/aimedia/gallery/grad.do?article.offset=0&articleLimit=9&articleNo=770953&mode=view",
+      "category": "school",
+      "why": "현재 AI미디어콘텐츠전공으로 신입생을 모집하는 학과의 졸업 작업을 서울에서 직접 비교할 수 있다.",
+      "summary": "디지털콘텐츠전공 졸업생들의 창작 결과를 선보이는 인사동 2차 전시다. ([living.smu.ac.kr](https://living.smu.ac.kr/aimedia/gallery/grad.do?article.offset=0&articleLimit=9&articleNo=770953&mode=view))",
+      "sections": [
+        {
+          "title": "출품작 확인 범위",
+          "body": "학과는 서울 전시 현장 사진과 졸업전시 영상을 공개했다. 다만 확인한 공식 공지에서 개별 작품명과 제작 방식은 확인되지 않아 특정 AI 기법이나 작품을 단정하지 않았다. ([living.smu.ac.kr](https://living.smu.ac.kr/aimedia/gallery/grad.do?article.offset=0&articleLimit=9&articleNo=770953&mode=view))"
+        },
+        {
+          "title": "관람 포인트",
+          "body": "학생마다 디지털 이미지를 어떤 방식으로 관객에게 제시하는지 비교해 보자. 화면에서 재생되는 결과뿐 아니라 작품을 설명하고 배치하는 방식도 졸업전 기획의 참고점이다."
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-05-05",
+      "type": "exhibition",
+      "date": "2026-12-05",
+      "title": "안창홍: 지상낙원",
+      "author": "안창홍",
+      "venue": "아라리오갤러리 서울 전관",
+      "location": "서울",
+      "start_date": "2026-11-04",
+      "end_date": "2026-12-26",
+      "period": "2026-11-04 ~ 2026-12-26",
+      "source": "https://www.arariogallery.com/ko/exhibitions/385-solo-exhibition/",
+      "category": "art",
+      "why": "다게레오타이프를 회화에 접목한 신작은 이미지가 얹히는 물리적 표면 자체를 작업의 변수로 삼는 데 좋은 참고점이다.",
+      "summary": "새로운 사진·회화 연작과 대형 무쇠 조각을 포함한 39점으로 평온한 사회 질서 뒤의 폭력을 드러낸다. ([arariogallery.com](https://www.arariogallery.com/ko/exhibitions/385-solo-exhibition/?utm_source=openai))",
+      "sections": [
+        {
+          "title": "핵심 작품",
+          "body": "〈지상낙원 – 얼굴〉과 〈지상낙원 – 손〉 연작은 다게레오타이프를 회화에 접목한 첫 결과물이다. 전시 초입에는 약 3m 높이의 무쇠 조각 〈눈먼 자들 – 전쟁〉이 놓인다. ([arariogallery.com](https://www.arariogallery.com/ko/exhibitions/385-solo-exhibition/))"
+        },
+        {
+          "title": "큐레토리얼 논점",
+          "body": "‘지상낙원’이라는 제목은 평화와 질서의 외관을 역설적으로 뒤집는다. 오래된 사진술이 현재의 회화로 옮겨올 때 무엇이 기록으로 남고 무엇이 새롭게 해석되는지 살펴볼 만하다. ([arariogallery.com](https://www.arariogallery.com/ko/exhibitions/385-solo-exhibition/))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-05-06",
+      "type": "exhibition",
+      "date": "2026-12-05",
+      "title": "MMCA 뉴미디어 소장품 특별전 《기술의 노스탤지어》",
+      "author": "백남준, 박현기, 김구림, 호 추 니엔, 이안 쳉, 제니 홀저 외 23명 참여",
+      "venue": "국립현대미술관 청주 5층 기획전시실",
+      "location": "청주",
+      "start_date": "2026-11-06",
+      "end_date": "2027-03-14",
+      "period": "2026-11-06 ~ 2027-03-14",
+      "source": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202610220002100",
+      "category": "art",
+      "why": "브라운관의 전자 신호부터 AI 영상 배열과 라이브 시뮬레이션까지, 화면과 생성 시스템의 역사를 작품으로 비교하기 가장 좋다.",
+      "summary": "초기 비디오 아트에서 생성형 알고리즘까지 이어지는 매체의 변화를 전자 신호, 편집, 지각의 관점에서 살핀다. ([mmca.go.kr](https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202610220002100&utm_source=openai))",
+      "sections": [
+        {
+          "title": "핵심 작품",
+          "body": "백남준의 〈TV를 위한 선〉, 호 추 니엔의 〈끝없는 날의 유령들〉, 이안 쳉의 〈천 개의 삶〉을 비교해 보자. 각각 모니터의 전자 신호, 생성형 영상·음성의 알고리즘 배열, 라이브 시뮬레이션에 초점을 맞출 수 있다. ([mmca.go.kr](https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202610220002100&utm_source=openai))"
+        },
+        {
+          "title": "큐레토리얼 논점",
+          "body": "화면은 같은 내용을 담는 중립적 용기가 아니다. 전시는 신호를 만드는 방식과 이미지가 이어지는 규칙이 바뀔 때 관객이 시간과 움직임을 경험하는 방식도 달라진다고 본다. ([mmca.go.kr](https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202610220002100))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-05-07",
+      "type": "exhibition",
+      "date": "2026-12-05",
+      "title": "Mater. Gonzalo Borondo",
+      "author": "곤살로 보론도",
+      "venue": "Museum Villa Stuck, Neues Atelier",
+      "location": "뮌헨",
+      "start_date": "2026-10-29",
+      "end_date": "2027-03-29",
+      "period": "2026-10-29 ~ 2027-03-29",
+      "source": "https://www.villastuck.de/presseinformationen/details?cHash=b3ad0a883146f4c149b801a6b60df6a8&tx_pressemappe_pi2%5Baction%5D=show&tx_pressemappe_pi2%5Bcontroller%5D=Presseinfo&tx_pressemappe_pi2%5Bpresseinfo%5D=38",
+      "category": "art",
+      "why": "대형 조이트로프를 슬라이드 투사기와 함께 보며, 정지 이미지의 배열이 움직임으로 지각되는 방식을 비교할 수 있다.",
+      "summary": "헬레나 페레냐가 기획한 개인전으로, 광학 장치와 유리, 소리, 빛을 결합해 전시장을 걸어 들어갈 수 있는 이미지 장치로 만든다. ([villastuck.de](https://www.villastuck.de/presseinformationen/details?cHash=b3ad0a883146f4c149b801a6b60df6a8&tx_pressemappe_pi2%5Baction%5D=show&tx_pressemappe_pi2%5Bcontroller%5D=Presseinfo&tx_pressemappe_pi2%5Bpresseinfo%5D=38))",
+      "sections": [
+        {
+          "title": "핵심 작품",
+          "body": "LuzMadrid와 협업해 제작한 대형 조이트로프, 회전식 슬라이드 프로젝터, 엑스레이 이미지가 들어간 유리 미로를 눈여겨볼 만하다. ([villastuck.de](https://www.villastuck.de/programm/detail/mater))"
+        },
+        {
+          "title": "큐레토리얼 논점",
+          "body": "기계의 물리적 움직임과 관객이 지각하는 이미지의 움직임을 구분해 보자. 동화와 종교 도상을 광학 장치로 다시 보여 주는 구성은 무생물이 살아 움직인다는 감각이 어디서 생기는지 묻는다. ([villastuck.de](https://www.villastuck.de/programm/detail/mater))"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-2026-12-05-08",
+      "type": "exhibition",
+      "date": "2026-12-05",
+      "title": "Agentic Constellations. Cartography of the Hidden",
+      "author": "다니엘 하이스, 마르크 쉬체",
+      "venue": "EnBW 그룹 본사 로비(ZKM 기획)",
+      "location": "카를스루에",
+      "start_date": "2026-10-23",
+      "end_date": "2027-02-07",
+      "period": "2026-10-23 ~ 2027-02-07",
+      "source": "https://zkm.de/en/2026/10/agentic-constellations-cartography-of-the-hidden",
+      "category": "art",
+      "why": "AI가 관계를 고르는 규칙과 대형 LED 벽이 그 관계를 보여 주는 방식을 분리해서 관찰하기 좋다.",
+      "summary": "여러 AI 에이전트가 공개 데이터에서 관계를 찾아 가설을 갱신하고, 대형 LED 벽에 변화하는 도표와 지도로 보여 주는 설치다. ([zkm.de](https://zkm.de/en/2026/10/agentic-constellations-cartography-of-the-hidden?utm_source=openai))",
+      "sections": [
+        {
+          "title": "핵심 작품",
+          "body": "설치 〈Agentic Constellations〉는 새 데이터가 들어올 때 연결과 가설을 다시 평가한다. 화면이 바뀌는 이유를 임의의 셔플이 아니라 새 입력에 따른 재배열이라는 점에서 살펴볼 만하다. ([zkm.de](https://zkm.de/en/2026/10/agentic-constellations-cartography-of-the-hidden?utm_source=openai))"
+        },
+        {
+          "title": "큐레토리얼 논점",
+          "body": "기계가 찾아낸 연결은 새로운 지식인가, 데이터와 모델의 선택을 반영한 해석인가? 전시는 이 질문을 인간과 기계의 저자성 문제로 확장한다. LED 벽은 결과를 보여 주는 매체이며, 공식 안내는 패널의 구동 원리나 사양을 다루지 않는다. ([zkm.de](https://zkm.de/en/2026/10/agentic-constellations-cartography-of-the-hidden?utm_source=openai))"
+        }
+      ]
     }
   ]
 }
