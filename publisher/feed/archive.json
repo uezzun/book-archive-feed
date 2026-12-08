@@ -2108,6 +2108,174 @@
           "body": "전통적 조이트로프는 회전하는 통의 틈을 통해 연속 그림이 차례로 보이게 하고, 직시형 RGB LED 화면은 픽셀의 적·녹·청 발광 소자를 구동해 영상을 표시한다. 두 장치 모두 이미 정해진 순서를 재현할 수 있으므로, 움직이는 화면을 썼다는 사실만으로 배열이 생성되는 것은 아니다. 적용 제안: 같은 유약 표면 사진으로 고정 순서와 AI가 순서를 고르는 버전을 만들고, LED에서는 두 버전의 재생 속도를 같게 두어 배열만의 효과를 비교해보자. ([collection.sciencemuseumgroup.org.uk](https://collection.sciencemuseumgroup.org.uk/objects/co18312/zoetrope?utm_source=openai))"
         }
       ]
+    },
+    {
+      "id": "book-2026-12-08",
+      "type": "book",
+      "date": "2026-12-08",
+      "title": "Software Takes Command: Extending the Language of New Media",
+      "author": "Lev Manovich (레프 마노비치)",
+      "summary": "소프트웨어는 사진·영화·문자를 디지털 파일로 옮기는 데 그치지 않는다. 각 매체에서 쓰이던 기법을 떼어 내 다른 재료에 적용할 수 있게 하고, 그 결과 새로운 영상 문법과 제작 방식을 만든다. 마노비치는 이 주장을 초기 개인용 컴퓨터의 구상에서 출발해 Photoshop, Google Earth, After Effects와 실제 영상 작품으로 검증한다. 특히 5장의 핵심 질문은 이것이다. 카메라 없이 만든 이미지에 렌즈 효과를 줄 때, 우리는 카메라를 모방하는가, 아니면 전혀 다른 표현 도구를 발명하는가? ([manovich.net](https://manovich.net/index.php/projects/software-takes-command))",
+      "source": "https://www.bloomsbury.com/us/software-takes-command-9781623567453/",
+      "sections": [
+        {
+          "title": "01. 책의 지도 — 발명, 혼성화, 제작 현장",
+          "body": "Bloomsbury Academic이 2013년 7월 4일에 출간한 초판이다. 출판사 표기 기준 페이퍼백 376쪽, ISBN 9781623567453. 부제는 원서 판권면의 도서관 서지에 나온다. 저자 공식 사이트는 한국어판을 『소프트웨어가 지배한다』(커뮤니케이션북스, 2014)로 안내한다. 마노비치는 디지털 문화와 미디어 이론을 연구하는 뉴욕시립대 대학원 교수다. 이전 목록의 『The Language of New Media』와 저자는 같고 합성 등 일부 논점도 이어지지만, 이번 책은 별개의 저작이다. 분석의 중심이 디지털 작품의 형식에서 그 형식을 가능하게 한 제작 도구와 인터페이스의 역사로 옮겨간다. 유약의 흔적을 영상으로 옮길 때 무엇이 보존되고 무엇이 새로 설계되는지를 묻기에 적합해 골랐다. ([bloomsbury.com](https://www.bloomsbury.com/us/software-takes-command-9781623567453/))\n\n실제 목차는 서론(1쪽), 제1부 ‘미디어 소프트웨어의 발명’의 1장 Alan Kay’s Universal Media Machine(55쪽)과 2장 Understanding Metamedia(107쪽), 제2부 ‘혼성화와 진화’의 3장 Hybridization(161쪽)과 4장 Soft Evolution(199쪽), 제3부 ‘작동하는 소프트웨어’의 5장 Media Design(243쪽), 결론(329쪽), 색인(343쪽) 순이다. 책은 먼저 옛 매체의 기법이 어떻게 프로그램으로 옮겨졌는지, 다음으로 그 기법들이 어떻게 교차하는지, 마지막으로 그 교차가 실제 화면과 작업 순서를 어떻게 바꿨는지를 따진다. 아래 11개 섹션은 이 흐름을 따르되, 가장 긴 5장을 세 번에 나누어 읽는다. 쪽수는 PDF 뷰어의 페이지 번호가 아니라 원서에 인쇄된 번호다. ([bloomsbury.com](https://www.bloomsbury.com/us/software-takes-command-9781623567453/))"
+        },
+        {
+          "title": "02. 서론 — 문서를 읽는 것과 소프트웨어를 경험하는 것은 다르다",
+          "body": "서론에서 먼저 바뀌는 것은 비평의 대상이다. 인쇄물의 내용이나 영상의 장면만 분석해도 작품에 관해 많은 것을 말할 수 있다. 그러나 동적 웹페이지나 게임에서 관객이 실제로 보는 것은 미리 준비된 파일 하나와 일치하지 않는다. 템플릿, 로컬 파일, 서버 데이터, 이용자의 입력이 실행 시점에 결합하기 때문이다. 마노비치는 이를 “software performances”라고 부른다(33쪽). 여기서 공연이란 화면이 화려하거나 관객 앞에서 실시간으로 상연된다는 뜻이 아니라, 경험이 그때그때 실행된다는 뜻이다. ([academia.edu](https://www.academia.edu/542750/Software_Takes_Command))\n\n그가 PDF와 JPEG처럼 정적인 파일까지 예로 드는 이유가 중요하다. JPEG를 열어도 확대할 수 있는지, 검색이나 공유가 가능한지, 무엇을 바꾸고 무엇을 저장할 수 있는지는 파일 하나만으로 설명되지 않는다. 작품의 내용과 그 내용에 접근하는 방식은 분리해서 조사해야 한다. 반대로 둘을 전부 ‘실행’이라고 부르면, 정해진 영상을 재생하는 장치와 입력에 따라 다음 장면 자체를 바꾸는 시스템의 차이가 흐려진다. 이 책의 관점을 구체적으로 쓰려면 ‘무엇이 고정돼 있는가, 실행 때 무엇이 결정되는가, 관객은 그 결정에 어디까지 관여하는가’를 따로 물어야 한다. 앞의 구분은 저자의 논증이고, 마지막 세 질문은 그 논증을 작품 분석에 쓰기 위한 해석이다. ([academia.edu](https://www.academia.edu/542750/Software_Takes_Command))"
+        },
+        {
+          "title": "03. 1장 — 종이처럼 보이는 화면이 종이와 다르게 작동할 때",
+          "body": "1장은 겉모습과 기능을 먼저 분리한다(55쪽). 이어 앨런 케이의 다이나북(Dynabook) 구상과 시뮬레이션(64쪽), 지속적인 확장 가능성(91쪽), 메타미디어로서의 컴퓨터(101쪽)로 나아간다. 다이나북이 중요한 이유는 휴대 가능한 책을 상상했기 때문만이 아니다. 케이와 아델 골드버그의 구상에서 컴퓨터는 글, 그림, 음악, 애니메이션을 담는 동시에, 사용자가 그것을 만드는 규칙에 개입할 수 있는 환경이다. 장에 나오는 Smalltalk 사례에서는 애니메이션의 대상을 손으로 그릴 수도 있고, 물체가 방 안에서 튀는 행동을 코드로 정의할 수도 있다. 그림을 제작하는 행위와 그림의 행동 규칙을 제작하는 행위가 같은 환경에 놓인다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n이 차이를 더 선명하게 보여주는 사례가 이반 서덜랜드의 Sketchpad다(86–88쪽). 사용자가 여러 선을 어림잡아 그린 뒤 평행 조건을 주면 프로그램이 배치를 조정한다. 원본 요소와 그 인스턴스의 관계를 정의해 두면 원본을 바꿀 때 인스턴스들도 갱신된다. 결과물의 선만 보면 종이 도면과 비슷하다. 하지만 종이에 남는 것이 그린 선이라면, 여기에는 다음 수정에도 작동하는 관계가 남는다. 마노비치에게 시뮬레이션은 외관의 복제가 아니라 기존 매체에 없던 작동을 더하는 계기다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n이 장을 후반부와 함께 읽으면 한 가지 긴장이 보인다. 사용자가 규칙까지 고쳐 쓸 수 있다는 케이의 이상과, 상용 프로그램이 정해진 메뉴와 매개변수 안에서 선택하게 하는 경험은 같지 않다. 따라서 ‘확장 가능하다’는 말은 누가 확장하는지까지 물을 때 의미가 있다. 제작자에게 편한 도구여도, 제작자가 그 도구의 규칙을 바꿀 수 있다는 뜻은 아니다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))"
+        },
+        {
+          "title": "04. 2장 — Photoshop의 메뉴를 매체사로 읽는 법",
+          "body": "2장은 컴퓨터를 하나의 거대한 매체라고 부르는 데서 멈추지 않고, 그 안의 구성 요소를 나눈다. 데이터 유형, 특정 매체에 특화된 기법, 여러 매체에 걸쳐 쓰이는 기법이다(107–123쪽). 영상의 길이를 잘라내는 조작과 달리 복사·붙이기, 검색, 정렬은 서로 다른 종류의 자료에 적용할 수 있다. 또 하나의 구분은 기존 물리적 기법을 모사한 것과 컴퓨터 환경에서 생긴 것이다. Photoshop에서 붓 자국 계열 필터와 ‘노이즈 추가’를 대비하는 대목이 그 예다. 저자는 확대나 가상 공간 탐색 같은 경계 사례도 인정한다. 분류의 목적은 모든 기능을 깔끔하게 배치하는 것이 아니라, 그 기능이 무엇을 이어받았고 어디까지 이동할 수 있는지 추적하는 데 있다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\nPhotoshop의 레이어를 다루는 대목(144–146쪽)은 특히 유용하다. 레이어를 단순히 셀 애니메이션의 투명판을 디지털화한 것이라고 보면 절반만 설명된다. 저자는 셀의 적층뿐 아니라 영화·비디오의 합성, 멀티트랙 녹음, 그리고 토머스 포터와 토머스 더프가 설명한 디지털 합성의 모듈식 사고를 함께 놓는다. 장면의 구성 요소를 따로 만들고 투명도 정보를 이용해 나중에 합치면, 일부를 수정하거나 다른 조합에 재사용할 수 있다. 이 계보에서 레이어는 화면을 겹쳐 보이게 하는 효과인 동시에, 작업을 여러 부분으로 나누고 다시 조립하는 제작 방식이다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n장 말미의 도발적인 주장은 같은 사진이 단순 뷰어에서는 전달할 이미지이고, Photoshop에서는 색을 치환하거나 윤곽을 검출하고 다른 사진과 합성할 수 있는 작업 대상이라는 비교로 읽는 편이 정확하다(149–152쪽). 저자는 데이터 형식이나 감각적 차이가 없다고 주장하지 않는다. 그가 문제 삼는 것은 특정 프로그램이 제공하는 능력을 사진 파일 자체에 내재한 능력처럼 말하는 습관이다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))"
+        },
+        {
+          "title": "05. 3장 — 나란히 놓인 멀티미디어와 서로의 역할을 바꾸는 혼성체",
+          "body": "3장은 멀티미디어와 혼성화를 구별하는 데서 시작한다(161쪽). 한 화면에 글, 사진, 영상을 함께 싣는 것만으로는 이 장에서 말하는 혼성화의 핵심을 설명할 수 없다. 다른 매체의 기법을 받아들인 요소가 이전과 다르게 작동하거나, 결합된 요소들이 각각으로는 제공할 수 없던 탐색 방식을 만드는지가 관건이다. 글자가 가상 카메라 앞을 지나간다면 글자가 영상에 단지 삽입된 것이 아니다. 그 글자를 읽는 순서와 속도가 공간 배치와 카메라 움직임의 영향을 받기 시작한다. 저자가 ‘수렴’보다 ‘혼성화’를 선호하는 이유도 여기에 있다. 모두가 같은 형식이 되는 것이 아니라, 교차를 통해 서로 다른 능력을 얻는다고 보기 때문이다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\nGoogle Earth 사례(192–195쪽)에서 혼성화는 두 층위에 걸쳐 일어난다. 지형의 높낮이, 사진 영상, 도로·경계·지명 등은 하나의 공간 표상에 결합된다. 여기에 줌과 기울이기 같은 가상 카메라 조작이 더해지면서, 영화 촬영에서 발전한 시점 이동의 어휘가 지리 정보를 탐색하는 도구가 된다. 반대로 Mappr 사례에서는 사진과 지도의 기존 형식을 꼭 바꿀 필요가 없다. 지도가 사진에 접근하는 인터페이스가 되는 것만으로도 둘의 관계가 달라진다(196쪽). 이렇게 보면 혼성화는 새 표상을 만드는 일과 이미 있는 표상을 조작하는 방식을 바꾸는 일로 나누어 분석할 수 있다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n혼성화가 많을수록 좋은 것은 아니다. 마노비치 자신이 여러 탐색 은유를 한데 모은 Acrobat 8.0을 혼란스러운 사례로 읽는다. 이 반례 덕분에 장의 판단 기준이 분명해진다. 선택지가 몇 개 늘었는지보다, 결합 후 관객이 이전에는 할 수 없던 무엇을 할 수 있는지, 그리고 그 가능성을 실제로 알아차릴 수 있는지가 중요하다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))"
+        },
+        {
+          "title": "06. 4장 — 모든 것이 숫자라면, 왜 여전히 여러 매체가 있는가",
+          "body": "4장은 알고리즘과 데이터 구조(199쪽)에서 시작해 매체의 정의(204쪽), 단일 매체가 되었는가라는 질문(225쪽), 매체 종의 진화(233쪽)로 이어진다. 논점은 ‘모두 숫자로 저장된다’는 설명이 너무 거칠다는 것이다. 비트맵은 픽셀 격자로, 벡터 이미지는 수학적으로 정의된 선과 도형으로 조직된다. 겉보기에 비슷한 윤곽도 무엇을 직접 바꿀 수 있는지는 다르다. 이때 저자가 쓰는 ‘데이터 구조’는 배열이나 트리 같은 엄밀한 컴퓨터과학 용례만이 아니라, 비트맵·벡터 이미지·3D 모델 같은 상위 수준의 표상까지 포함한다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n장 후반의 흥미로운 역전은 매체 개념을 위협하는 것이 단일화가 아니라 증식이라는 주장이다. 디지털 동영상은 그림자극, 19세기 광학 완구, 영화, 애니메이션의 역사와 함께 읽을 수 있다. 공통된 컴퓨터 환경이 그 역사와 관람 관습을 지우지는 않는다. 그런데 새 기능이나 조합이 생길 때마다 별도의 매체라고 부르면, 같은 서비스의 데스크톱판과 기능이 제한된 모바일판까지 다른 매체로 셀 것인가 하는 문제가 생긴다. 그래서 저자는 고정된 칸에 이름을 붙이는 대신, 서로 겹치는 기능과 변화의 계보를 찾는 ‘종’의 비유를 꺼낸다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n비유의 이점은 경계를 억지로 긋지 않고 친연성을 설명할 수 있다는 데 있다. 한계는 기능이 왜 살아남았는가를 비유 자체가 설명해 주지는 않는다는 점이다. 호환성은 설계자의 결정이고, 기능의 확산에는 업체의 지원, 작업자의 숙련과 채택, 장비의 보급도 관여한다. ‘진화했다’는 표현을 원인으로 쓰기보다, 어떤 조건에서 어느 기능이 이동했는지를 물을 때 이 장의 모델이 가장 설득력 있다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))"
+        },
+        {
+          "title": "07. 5장 ① — 《Go!》 한 장면에서 ‘깊은 리믹스’ 식별하기",
+          "body": "5장은 After Effects와 ‘보이지 않는 혁명’(243쪽), 혼성의 미학(254쪽), 깊은 리믹스(267쪽) 순으로 문을 연다. 마노비치가 ‘벨벳 혁명’이라 부르는 것은 디지털 영상의 발명 자체가 아니라, 1990년대 제작 환경이 바뀌면서 그래픽 디자인·타이포그래피·애니메이션·촬영의 기법을 한 작업 안에서 교차시키는 일이 일상화된 변화다. 변화가 널리 보이는 화면을 만들었는데도, 웹이나 상호작용성만큼 뚜렷한 기술적 사건으로 비평의 주목을 받지 못했다는 것이 명명의 취지다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\nCommon의 2005년 뮤직비디오 《Go!》를 두 번 읽는 대목이 장의 핵심이다(270–274쪽). 첫 번째로 보면 실사, 사진, 글자, 생성된 도형 등 출처가 다른 재료가 섞여 있다. 두 번째로 보면 재료보다 기법의 이동이 눈에 들어온다. 약 7–11초에는 단색의 기하학적 구조물이 자라면서 회전하고, 방으로 알아볼 만한 위치에 이른 뒤 바닥 질감과 가구, 창 밖 풍경을 얻는다. 저자의 독해에서 중요한 것은 추상 장면 다음에 사실적인 장면이 나온다는 사실만이 아니다. 그래픽 디자인의 평면적 구성과 3D 애니메이션의 공간 조작이 같은 방의 형성에 관여한다. 약 15–22초의 렌즈 반사는 더 간명하다. 촬영 장치에서 생기던 현상이 합성 장면 전체를 가로질러 움직일 수 있는 효과로 바뀐다. 렌즈의 흔적을 닮았지만, 그 자리에 실제 렌즈가 있을 필요는 없다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n이 사례가 주는 비평의 기준은 ‘화면 안에 몇 종류의 재료가 있는가’가 아니라 ‘한 매체의 기법이 다른 매체의 요소를 어떻게 움직이거나 보이게 하는가’다. 다만 이를 근거로 디지털 이전에는 기법의 교차 자체가 없었다고 결론 내릴 수 없다. 같은 장이 광학 프린팅과 셀 애니메이션을 선례로 다룬다. 더 강한 역사적 주장은 교차의 발명이 아니라, 교차를 반복하고 수정하며 다른 프로젝트에 옮겨 쓰는 비용과 절차가 달라졌다는 것이다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))"
+        },
+        {
+          "title": "08. 5장 ② — 타임라인이 있어도, 작업의 중심은 화면 구성이 될 수 있다",
+          "body": "이어지는 실제 소절은 레이어·투명도·합성(277쪽), 시간 중심에서 컴포지션 중심으로(282쪽), 디자인 플랫폼으로서의 3D 공간(289쪽), 가져오기·내보내기와 작업 흐름(296쪽)이다. ‘컴포지션 중심’은 타임라인이 없어졌다는 뜻이 아니다. 장면의 전체 배치를 보면서 요소를 옮기고 크기와 위치를 조절하며, 그 배치의 변화를 시간에 걸쳐 설계한다는 뜻이다. 마노비치는 오스카 피싱어의 《Motion Painting No. 1》과 대비한다. 피싱어는 그림을 조금씩 바꾸고 한 프레임씩 노출했지만 한동안 결과 영상을 볼 수 없었다. After Effects의 컴포지션 창은 그래픽 디자이너처럼 화면을 보며 고친다는 작업 방식을 영상 제작 안으로 데려온다. 저자는 복잡한 장면에서는 렌더링을 기다려야 한다는 단서도 붙인다. 차이는 기다림이 완전히 사라졌다는 데 있지 않고, 중간 결과를 어떤 단계에서 확인하고 되돌릴 수 있는가에 있다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n2D 합성에서는 서로 다른 소스를 평면 레이어로 만들어 겹친다. 3D 합성에서는 사진이나 문자를 평평한 카드에 얹되 그 카드 자체를 서로 다른 깊이에 두고, 3D 모델은 입체로 남겨 둔다. 그러면 가상 카메라가 카드 사이로 움직일 수 있고, 조명·그림자·초점 같은 공간 연산이 구성에 참여한다. 즉 3D는 새로운 피사체의 종류일 뿐 아니라, 서로 다른 종류의 이미지가 만나고 또 가려지는 방식을 정하는 공통 작업 공간이 된다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n여기에 파일 호환성이 합류한다. Illustrator에서 만든 구성 요소를 After Effects로 가져와 움직일 수 있게 되면, 이미지를 한 장 건네는 것과 달리 그래픽 디자인 단계에서 나눈 요소를 다음 단계에서 활용할 수 있다. 저자가 가져오기·내보내기를 미학의 문제로 다루는 이유다. 반대로 제작 경로가 특정 형식이나 앱에 종속되면, 소프트웨어의 이론적인 확장 가능성과 실제로 이동할 수 있는 기법 사이에 간극이 생긴다. 어떤 표현이 가능했는지 알려면 완성 영상뿐 아니라 그 프로젝트에서 무엇이 편집 가능한 상태로 전달됐는지도 봐야 한다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))"
+        },
+        {
+          "title": "09. 5장 ③ — 가변적 형식은 무작위도, 영원한 움직임도 아니다",
+          "body": "‘가변적 형식’(307쪽)은 애니메이션의 단위가 꼭 움직이는 캐릭터일 필요가 없다는 데서 시작한다. 인터페이스 안에서는 형상의 위치뿐 아니라 투명도와 색, 조명의 강도, 카메라의 방향이 서로 별개의 변화 채널로 나타난다. 위치를 바꾸는 것과 빛의 세기를 바꾸는 것이 작업상 비슷한 조작이 될 때, 화면의 분위기나 질감까지 시간 구성의 중심이 될 수 있다. 저자는 이 관점을 건축에도 옮긴다. 요코하마 국제여객터미널을 읽으면서, 시간에 따라 달라지는 영상과 공간을 따라 형상이 연속적으로 달라지는 건축을 나란히 놓는다. 건물이 실제로 움직인다는 뜻이 아니라, 변화가 조직되는 축이 시간일 수도, 공간일 수도 있다는 비교다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n제러미 블레이크의 《Sodium Fox》와 《Winchester Trilogy》는 이 장을 단순한 속도 예찬으로 읽지 않게 해준다(315–319쪽). 마노비치의 분석에서 이 작품들은 컷 없이 이어지고, 움직이는 물체의 활발한 애니메이션보다 이미지가 천천히 겹쳐 나타나는 방식으로 변한다. 사진과 그림, 영상이 연속적인 흐름을 이루면서도 각자의 시각적 성격을 남긴다. 저자 스스로 이를 깊은 리믹스만이 소프트웨어화의 가능한 결과는 아니라는 증거로 읽는다. 이 반례를 기준으로 보면, 새 도구의 가치는 화면을 더 요란하게 만드는 데만 있지 않다. 차이를 지우지 않고 연속성을 만드는 데도 있다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n마지막 ‘증폭’(323쪽)의 피사계 심도 사례는 앞선 논증을 한 번 더 압축한다. 원래 렌즈를 통한 기록에 얽혀 있던 초점 효과를 가상 이미지에 적용하고, 초점 영역을 조절하는 값을 독립적으로 움직일 수 있게 되면, 그 효과는 사실적인 촬영의 모사에 머물지 않는다. 글자나 평면 그림이 놓인 가상 공간에서 선명한 영역이 어디로 이동하느냐가 장면의 사건이 될 수 있다. 여기서도 가변성은 우연과 다르다. 무엇이 바뀔 수 있는지, 무엇이 그 변화를 결정하는지, 매번 같은 변화가 재생되는지는 각각 다른 문제다. 책은 첫 번째 문제를 특히 잘 설명하지만, 물질적 우연이나 난수의 철학을 체계적으로 다루지는 않는다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))"
+        },
+        {
+          "title": "10. 결론 — 소프트웨어는 무엇을 보이게 하고, 무엇을 안다고 착각하게 하는가",
+          "body": "결론은 소프트웨어·하드웨어·소셜미디어(329쪽), 소프트웨어 이후의 매체(335쪽), 소프트웨어 인식론(337쪽)으로 구성된다. 앞부분에서 저자는 디스플레이, 저장장치, 네트워크, 렌더링 환경이 실제로 만들고 볼 수 있는 것의 범위를 제한한다는 점을 인정한다. 따라서 책 제목을 ‘모든 효과의 원인은 소프트웨어다’로 읽으면 결론을 놓친다. 소프트웨어는 장비를 대신해 모든 것을 설명하는 것이 아니라, 같은 장비와 자료로 무엇을 할 수 있는지 설명하는 데 빼놓을 수 없는 층위다. 다만 이 책은 LED 패널의 구동 원리나 조이트로프의 광학을 설명하는 기술서는 아니다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n마지막 소절은 안토니오니의 《Blowup》에서 사진을 거듭 확대해 단서를 읽는 장면으로 시작한다. 이어 저자는 과거의 RAW 촬영 데이터를 새 처리 방식으로 다시 해석하는 일, 영상에서 촬영 카메라의 위치를 추정하는 일, 여러 사진을 파노라마로 배열해 각 사진의 맥락을 바꾸는 일을 비교한다. 여기서 한 걸음 더 구분할 필요가 있다. 이미 기록된 신호에서 세부를 드러내는 것, 모델로 관측되지 않은 값을 추정하는 것, 배열을 바꿔 새로운 의미를 만드는 것은 모두 새롭게 보이게 하지만, 같은 종류의 증거를 생산하지는 않는다. 이 구분이 특히 중요한 것은 영상의 설득력이 강할수록 관객이 추정된 것까지 실제로 기록된 것으로 받아들이기 쉽기 때문이다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n작업 적용은 한 가지면 충분하다. 같은 유약 표면 사진으로 조이트로프용 고정 루프와 AI가 정한 순서의 LED 루프를 각각 만들고, 원본은 그대로 둔 채 배열만 비교해 보라. 소성에서 생긴 흔적과 화면에서 생긴 리듬을 분리하면, 관객이 ‘유약의 우연’으로 읽은 것이 물질의 흔적인지 배열의 효과인지 이야기할 수 있다."
+        },
+        {
+          "title": "11. 원문·출판사 링크와 확인 범위",
+          "body": "출판사 서지·공식 목차: https://www.bloomsbury.com/us/software-takes-command-9781623567453/\n저자 공식 책 소개: https://manovich.net/index.php/projects/software-takes-command\n저자 공식 약력: https://manovich.net/index.php/about\n확인에 사용한 2013년 출판본 원문 PDF 사본: https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf\n5장과 대조할 수 있는 저자의 선행 논문: https://manovich.net/index.php/projects/after-effects-part-2 ([bloomsbury.com](https://www.bloomsbury.com/us/software-takes-command-9781623567453/))\n\n확인 범위: 출판사 페이지의 서지·대목차와 원서 PDF의 판권면·상세 목차를 대조했다. 원문 전체가 들어 있는 PDF에 접근했으나 처음부터 끝까지 통독한 것은 아니다. 본문에서 직접 대조한 주요 대목은 서론의 문서와 실행(33쪽 이하), 1장의 Sketchpad와 인터페이스 논의(85–101쪽 중), 2장의 분류·레이어·사진 사례(111–113, 139–152쪽 중), 3장의 혼성화 구분과 사례(168–171, 188–198쪽 중), 4장의 데이터 구조 및 매체 구분·증식(199–202, 225–235쪽 중), 5장의 제작 환경·《Go!》·컴포지션·3D 공간·가변 형식·피사계 심도(248–249, 269–274, 286–293, 306–314, 315–319, 324–327쪽 중), 결론의 하드웨어와 인식론(329–333, 337–340쪽 중)이다. 장별 해설은 이 대목들과 원서 목차에 근거했고, 각주와 도판 전체를 개별 검증한 것은 아니다. ([arabaacs.com](https://www.arabaacs.com/uploads/2/8/4/0/28402165/software_takes_command___extending_the_language_of_new_media___pdfdrive__.pdf))\n\n출판사는 오픈액세스로 안내하지만, 확인 시 공식 Bloomsbury Collections 연결은 오류 페이지를 표시했다. 위 원문 링크는 실제 본문을 확인한 외부 호스팅 사본이며 출판사 서버가 아니다. 저자 페이지의 표지 링크도 직접 이미지 응답을 확인하지 못했으므로 이미지 필드는 넣지 않았다. ([bloomsbury.com](https://www.bloomsbury.com/us/software-takes-command-9781623567453/))"
+        }
+      ],
+      "presentation": "cards",
+      "content_revision": 1,
+      "original_url": "https://www.bloomsbury.com/us/software-takes-command-9781623567453/",
+      "original_label": "책 원문·소개"
+    },
+    {
+      "id": "news-2026-12-08-01",
+      "type": "news",
+      "date": "2026-12-08",
+      "title": "아트바젤 마이애미비치 결산: 관객의 움직임이 작품의 입력이 된 ‘Zero 10’",
+      "summary": "아트바젤은 디지털 부문 ‘Generation’에 21개 출품처가 19개 프로젝트를 선보였다고 발표했다.",
+      "source": "https://d2u3kfwd92fzu7.cloudfront.net/ABMB26_l_Post_show_Report_l_EN.pdf",
+      "published_date": "2026-12-06",
+      "sections": [
+        {
+          "title": "공식 결산에서 확인된 사실",
+          "body": "아트바젤이 12월 6일 현지 날짜로 공개한 폐막 보고서에 따르면, 마이애미비치의 두 번째 Zero 10은 캐런 아키와 일라이 샤인먼이 기획한 ‘Generation’으로, 21개 출품처의 프로젝트 19개를 선보였다. 주최 측은 비트폼스 갤러리가 대니얼 로진의 작품 두 점을 각각 32만 5천 달러와 15만 달러에 판매했다고 밝혔다. 이는 주최 측이 공개한 개별 거래 사례이지, 디지털 부문 전체의 매출이나 시장 성장률을 보여주는 수치는 아니다. ([d2u3kfwd92fzu7.cloudfront.net](https://d2u3kfwd92fzu7.cloudfront.net/ABMB26_l_Post_show_Report_l_EN.pdf#page=1))"
+        },
+        {
+          "title": "같은 관객 입력, 다른 물리적 결과",
+          "body": "스튜디오 DRIFT는 TAEX와 함께 움직이는 블록 설치 《Murmuring Minds》와 화면 기반 작업 《Coded Nature》를 전시했다. 전자는 관객이 움직이면 블록의 집단 배치가 달라지고, 후자는 관객의 움직임에 화면 속 형상이 반응한다. 두 작품의 비교에서 중요한 것은 어느 쪽이 더 예측하기 어렵냐가 아니라, 같은 종류의 입력이 바닥 위 물체의 이동과 화면 속 형상의 변화라는 서로 다른 결과를 낳는다는 점이다. 관객 반응 때문에 결과가 매번 다르다고 해서 난수를 사용했다고 단정할 수는 없다. ([studiodrift.com](https://studiodrift.com/drift-at-art-basel-miami-beach-2026/))",
+          "image": "https://i0.wp.com/studiodrift.com/wp-content/uploads/2026/12/StudioDRIFT_ArtBaselMiami03_PhotoBabetteDohmen.jpg?resize=1024%2C681&ssl=1",
+          "caption": "아트바젤 마이애미비치 2026 Zero 10의 스튜디오 DRIFT 전시 전경. 앞쪽에 《Murmuring Minds》의 검은 블록이 보인다. 사진: 바베트 도멘.",
+          "image_source": "https://studiodrift.com/drift-at-art-basel-miami-beach-2026/"
+        },
+        {
+          "title": "역사적 맥락: 생성예술은 생성형 AI보다 오래됐다",
+          "body": "라틴아메리카미술연구소(ISLAA)는 1969년 부에노스아이레스에서 처음 열린 《Arte y Cibernética》의 사진, 도록, 보도자료, 기록 영상을 소개했다. 이 자료가 최신 설치와 나란히 놓였다는 사실은 컴퓨터와 규칙을 사용한 미술을 최근의 생성형 AI 붐만으로 설명하기 어렵다는 점을 보여준다. 다만 같은 전시 구역에 놓인 초기 컴퓨터 작업, 센서 반응형 설치, 생성형 AI 작업을 하나의 기술로 묶어서는 안 된다. 각각 무엇을 입력으로 받고, 어떤 규칙을 실행하며, 무엇을 출력하는지가 다르다. ([artbasel.com](https://www.artbasel.com/stories/digital-artists-zero-10-shaping-art-basel-miami-beach-2026))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-08-02",
+      "type": "news",
+      "date": "2026-12-08",
+      "title": "《폐허와 재생》: 베벌리 뷰캐넌의 테라코타와 풍화된 표면을 다시 읽다",
+      "summary": "하이퍼앨러직의 12월 7일 전시 비평은 뷰캐넌을 오두막 조각으로만 설명할 때 놓치는 작업을 짚었다.",
+      "source": "https://hyperallergic.com/beverly-buchanan-made-ruins-bloom/",
+      "published_date": "2026-12-07",
+      "sections": [
+        {
+          "title": "새로 나온 것은 전시가 아니라 비평이다",
+          "body": "아루나 디수자의 하이퍼앨러직 비평은 12월 7일에 게재됐다. 뉴욕 앤드루 에들린 갤러리의 《Beverly Buchanan: Ruination and Regeneration》은 11월 6일에 시작해 12월 19일까지 열리는 전시다. 갤러리는 1970년대 회화와 종이 작업, 조지아에서 제작한 콘크리트 조각, 테라코타 구조물, 목조 조각, 사진을 한자리에 놓았다. 비평이 제기한 질문은 이처럼 여러 매체에 걸친 작업이 왜 대표작 일부로 좁혀 읽혀 왔는가이다. ([hyperallergic.com](https://hyperallergic.com/beverly-buchanan-made-ruins-bloom/))"
+        },
+        {
+          "title": "표면은 어떻게 작품의 자료가 되었나",
+          "body": "갤러리 자료에 따르면 뷰캐넌은 벽과 외벽의 닳고 갈라진 표면을 초기 회화의 출발점으로 삼았다. 조지아에서는 오래된 건물을 촬영하고 여러 사진에 지명을 적었으며, 정원에 콘크리트 조각을 두기도 했다. 전시에 나온 테라코타 구조물과 건물 사진은 표면을 보고 기록하는 일과 새 형태를 만드는 일이 어떻게 이어졌는지 보여준다. 다만 전시 자료는 테라코타의 유약 조성이나 소성 방식을 밝히지 않는다. 표면에 관한 해석을 구체적인 제작기법의 확인으로 바꿔 읽어서는 안 된다. ([edlingallery.com](https://edlingallery.com/exhibitions/beverly-buchanan-ruination-and-regeneration/press-release))"
+        },
+        {
+          "title": "쟁점: 풍화를 추상적 질감으로만 읽을 때",
+          "body": "디수자는 뷰캐넌의 오두막 조각을 짐 크로 시대 이후 미국 남부 흑인 주민들이 지어 살았던 건축에 대한 경의로 읽는다. 또한 여러 기관이 그의 작업을 소개했지만 뉴욕에서는 여전히 본격적인 회고전이 필요하다고 평가한다. 이 관점에서 보면 거친 표면을 보편적인 ‘폐허의 미학’으로만 설명할 때 그 장소를 만들고 유지해 온 사람들의 역사가 사라진다. 반대로 사회사만 강조하면 작가가 표면을 관찰하고 기록해 서로 다른 재료로 옮긴 방식이 잘 보이지 않는다. ([hyperallergic.com](https://hyperallergic.com/beverly-buchanan-made-ruins-bloom/))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-08-03",
+      "type": "news",
+      "date": "2026-12-08",
+      "title": "디자인 마이애미 특별 프로젝트 결산: 도자와 직조가 보여주는 재료 지식",
+      "summary": "아트 마이애미 매거진은 우크라이나 도자를 포함한 《Doloni》와 이그보 직조를 다룬 《Ifeoma》를 조명했다.",
+      "source": "https://artmiamimagazine.com/design-miami-2026-special-projects-expanding-the-language-of-contemporary-design/",
+      "published_date": "2026-12-06",
+      "sections": [
+        {
+          "title": "도자를 촉각과 기억의 맥락에 놓다",
+          "body": "아트 마이애미 매거진이 12월 6일 발행한 결산과 디자인 마이애미의 공식 목록을 대조하면, 스트롱 앤드 프레셔스 아트 파운데이션은 《Doloni: Objects of Presence》에서 우크라이나의 도자, 장신구, 가구, 직물을 함께 소개했다. 기획이 내세운 주제는 촉각과 재료, 기억의 관계였다. 여기서 촉각은 전시를 해석하는 관점으로 확인된다. 공개 자료만으로는 관객이 작품을 실제로 만질 수 있었는지, 개별 도자에 어떤 유약이나 표면 가공법이 쓰였는지 판단할 수 없다. ([artmiamimagazine.com](https://artmiamimagazine.com/design-miami-2026-special-projects-expanding-the-language-of-contemporary-design/))"
+        },
+        {
+          "title": "직조를 ‘알고리즘’이라고 부르는 이유",
+          "body": "마일스 이그웨부이케의 《Ifeoma》는 이그보의 아크웨테 직조를 바탕으로 한 네 부분의 직물 연작이다. 주최 측은 장력, 반복, 하중을 조율하는 전승 지식을 ‘알고리즘’에 빗댔다. 이는 전통 직조가 소프트웨어를 사용했다는 뜻이 아니다. 일정한 규칙을 반복하면서도 재료의 상태에 맞춰 판단하는 제작 지식에 주목하자는 설명이다. 알고리즘이라는 비유는 규칙을 드러내는 데 유용하지만, 직조자의 몸에 밴 기술과 지식이 전해지는 사회적 맥락까지 대신 설명하지는 못한다. ([artmiamimagazine.com](https://artmiamimagazine.com/design-miami-2026-special-projects-expanding-the-language-of-contemporary-design/))"
+        },
+        {
+          "title": "쟁점: 표면을 보여주는 일과 제작법을 설명하는 일",
+          "body": "같은 특별 프로그램에 한국공예·디자인문화진흥원도 재료와 제작 기술, 예술적 표현의 관계를 다루는 현대 공예 작품을 출품했다. 다만 매체의 결산 기사는 디자인 마이애미 공식 자료를 출처로 명시하므로, 두 문서가 일치해도 제작법을 독립적으로 검증한 셈은 아니다. 세 전시를 나란히 읽을 때 확인할 수 있는 것은 도자와 직물이 어떤 기획 맥락에 놓였는가이다. 특정 표면이 어떻게 생겼는지 설명하려면 작가의 제작 기록이나 작품별 기술 자료가 별도로 필요하다. ([artmiamimagazine.com](https://artmiamimagazine.com/design-miami-2026-special-projects-expanding-the-language-of-contemporary-design/?utm_source=openai))"
+        }
+      ]
+    },
+    {
+      "id": "theory-2026-12-08",
+      "type": "news",
+      "date": "2026-12-08",
+      "title": "필립 갤런터의 생성예술론: 작가는 무엇을 정하고 무엇을 시스템에 맡기는가",
+      "summary": "생성예술의 기준은 결과가 무작위로 보이는지가 아니라, 작가가 결과를 만드는 결정의 일부를 작동하는 시스템에 맡겼는가이다.",
+      "source": "https://www.generativeart.com/on/cic/papersGA2003/a22.pdf",
+      "sections": [
+        {
+          "title": "쉬운 정의: 결과 대신 결과를 만드는 조건을 정한다",
+          "body": "갤런터에게 생성예술은 작가가 규칙, 프로그램, 기계 같은 시스템을 작동시키고 그 시스템이 어느 정도 자율적으로 작품의 일부나 전부를 만들게 하는 방식이다. 예를 들어 이미지 조각의 위치를 하나씩 지정하는 대신, 어떤 조각끼리 이웃할 수 있는지 정하고 실제 위치는 절차에 맡길 수 있다. 규칙이 정해져 있어 매번 같은 결과가 나와도 생성적일 수 있다. 반대로 결과가 불규칙해 보인다는 사실만으로 작가가 무엇을 시스템에 맡겼는지는 알 수 없다. ([generativeart.com](https://www.generativeart.com/on/cic/papersGA2003/a22.pdf?utm_source=openai#page=1))"
+        },
+        {
+          "title": "주요 저작: 무질서가 많다고 더 복잡한 것은 아니다",
+          "body": "갤런터는 2003년 논문 《What Is Generative Art?》에서 시스템을 중심으로 생성예술을 정의했고, 2016년 《Generative Art Theory》에서 이를 더 자세히 전개했다. 그는 머리 겔만과 세스 로이드의 ‘유효 복잡성’을 빌려, 완전히 규칙적인 격자도 규칙을 거의 찾을 수 없는 잡음도 이 관점에서는 단순할 수 있다고 설명한다. 중요한 것은 무작위 값의 양이 아니라 설명할 만한 구조가 얼마나 풍부한가이다. 예컨대 패턴이 반복되다가 일부 구간에서만 변형된다면, 반복과 변형이 어디서 어떻게 관계를 맺는지 물을 수 있다. 이는 작품의 우열을 매기는 공식은 아니다. ([generativeart.com](https://www.generativeart.com/on/cic/papersGA2003/a22.pdf?utm_source=openai#page=1))"
+        },
+        {
+          "title": "작품 사례: 베라 몰나르의 플로터 드로잉",
+          "body": "미국 국립미술관이 소장한 베라 몰나르의 《Interruptions》(1969)는 플로터용 종이에 검은 잉크로 그린 컴퓨터 드로잉이다. 짧은 선들이 서로 다른 각도로 놓여 있고, 선이 성긴 곳과 밀집한 곳이 한 화면 안에 나타난다. 몰나르는 인터뷰에서 격자 안에 선이나 빈칸을 두는 규칙과 무작위로 생긴 공백에 관해 설명했다. 이 사례에서 공백은 단순한 출력 누락이 아니다. 반복되는 배치가 있어야 공백이 주변과 관계를 맺으며 하나의 형상으로 읽힌다. 아래 이미지는 같은 작가가 훗날 제작한 별개의 작품이다. ([nga.gov](https://www.nga.gov/artworks/216160-interruptions))",
+          "image": "https://assets-cdn.vam.ac.uk/2026/08/26/10/24/40/9767018b-6973-450f-a9b3-9f58fda6ce9b/320.jpg",
+          "caption": "비교 이미지: 베라 몰나르, 《Untitled (Imaginer, Construire)》(1985), 컴퓨터 생성 드로잉의 석판화. V&A 소장번호 E.999-2008. © Victoria and Albert Museum, London.",
+          "image_source": "https://www.vam.ac.uk/exhibitions/degrees-of-disruption-vera-molnar-and-generative-art"
+        },
+        {
+          "title": "영상사의 구분: 이미지를 만드는 장치와 보여주는 장치",
+          "body": "조이트로프는 회전통의 좁은 틈을 통해 미리 배열된 그림을 차례로 보게 해 움직임의 인상을 만든다. 반면 갤런터가 예로 든 스타이나와 우디 바술카의 비디오 피드백에서는 카메라가 자기 신호를 내보내는 화면을 다시 촬영하므로, 직전의 출력이 다음 이미지의 입력이 된다. 직접 발광형 LED 화면에서는 적·녹·청 발광 소자가 영상 신호를 표시하고, 픽셀 피치는 이웃 픽셀 중심 사이의 거리다. 이 세 사례를 구분하면 조이트로프나 LED 화면의 반복 재생 자체와, 새 이미지 상태를 계속 산출하는 생성 절차를 혼동하지 않게 된다. ([mhs.ox.ac.uk](https://www.mhs.ox.ac.uk/exhibits/fancy-names-and-fun-toys/zoetrope/index.html?utm_source=openai))"
+        },
+        {
+          "title": "비판과 한계: 자율성이 저자성과 책임을 대신하지 않는다",
+          "body": "갤런터의 틀은 작가가 어느 결정을 위임했는지 설명하는 데 강하지만, 그 결정이 정당했는지나 결과가 왜 좋은 작품인지는 판정하지 못한다. 비평적으로 보면 같은 ‘변동’이라도 유약 표면에서 작가가 미리 예측하지 못한 차이, 코드가 정해진 범위에서 의사난수로 내린 선택, AI 모델이 입력에 따라 제안한 배열은 다른 사건이다. 특히 AI가 고른 순서라도 원본 이미지의 사용 권한, 후보를 걸러낸 기준, 최종 채택과 전시의 책임까지 모델에 넘어가는 것은 아니다. ([ems.andrew.cmu.edu](https://ems.andrew.cmu.edu/2016-60212/resources/galanter_generative.pdf?utm_source=openai#page=6))"
+        },
+        {
+          "title": "짧은 적용: 표면은 고정하고 순서만 바꾼다",
+          "body": "제작 제안: 같은 유약 표면 영상 묶음으로 고정 순서, 난수 순서, AI가 유사한 표면끼리 이은 순서를 각각 만들어 같은 LED 화면에서 비교해 보라. 이 비교의 목적은 가장 화려한 버전을 고르는 것이 아니다. 원본 영상에 이미 있는 변화와 편집 순서 때문에 새로 느껴지는 리듬을 구분하는 데 있다. 세 버전에서 영상 길이와 화면 조건을 같게 두면 무엇이 달라졌는지 설명하기도 쉬워진다."
+        }
+      ]
     }
   ]
 }
