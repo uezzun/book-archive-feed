@@ -2639,6 +2639,212 @@
           "body": "조이트로프의 슬롯은 회전 중 각 그림이 보이는 시간을 짧게 잘라 움직임의 흐림을 줄인다. 직시형 LED 화면에서는 영상의 초당 프레임 수와 패널이 픽셀을 구동하는 갱신 타이밍이 같은 값일 필요가 없고, 그 타이밍과 카메라 노출이 어긋나면 촬영본에 줄무늬가 나타날 수 있다. ([cambridge.org](https://www.cambridge.org/core/journals/public-humanities/article/artful-evolutions-of-victorian-era-optical-devices/0612D81520BFC728365EF5F9A8C44F0A?utm_source=openai)) 적용 제안: 같은 유약 표면 사진을 AI가 질감 유사도로 배열한 버전과 무작위로 섞은 버전을 같은 속도로 재생해, 움직임의 인상이 배열에서 왔는지 재생 장치에서 왔는지 비교해 보라."
         }
       ]
+    },
+    {
+      "id": "book-2026-12-11",
+      "type": "book",
+      "date": "2026-12-11",
+      "title": "Screen Genealogies: From Optical Device to Environmental Medium",
+      "author": "Craig Buckley, Rüdiger Campe, Francesco Casetti (편저)",
+      "summary": "스크린은 이미지를 보여주는 표면인 동시에, 빛과 시선과 사람의 움직임을 걸러 공간을 조직하는 장치다. 이 책은 어느 쪽이 스크린의 진짜 본질인지 고르는 대신, 두 기능이 역사적으로 언제 결합하고 언제 갈라졌는지 추적한다. 도자 표면의 물성과 영상 배열을 한 작품 안에서 다루려는 작업에 특히 잘 맞는다. 화면에 무엇을 띄울지뿐 아니라, 그 표면 때문에 무엇이 보이고 무엇이 보이지 않게 되는지를 묻게 하기 때문이다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))",
+      "source": "https://www.routledge.com/Screen-Genealogies-From-Optical-Device-to-Environmental-Medium/Buckley-Campe/p/book/9789463729000",
+      "sections": [
+        {
+          "title": "01 | 판본과 확인 범위",
+          "body": "Amsterdam University Press의 MediaMatters 시리즈로 나온 영어 이론 논문집이다. 세 사람은 단독 저자가 아니라 공동 편집자이자 서론 집필자다. 원서 판권면과 JSTOR의 출판 기록을 따라 2019년판으로 표기했다. 종이책 ISBN은 978-94-6372-900-0, 전자책 ISBN은 978-90-4854-395-3, 원서 DOI는 10.5117/9789463729000이다. Routledge의 공식 상품 페이지는 저작권 연도를 2020년으로 표시하므로, 아래의 장 번호와 쪽수는 그 페이지의 연도 표기가 아니라 2019년 원서 PDF를 기준으로 삼았다. 편집진의 배경은 각각 건축사, 독문학·비교문학, 영화·미디어 연구로, 예일대의 공식 소개에서도 이 협업의 구성을 확인할 수 있다. ([uplopen.com](https://uplopen.com/books/1605/files/eda6e8a5-d50f-40ed-a934-a80841ea9067.pdf#page=3))\n\n확인 범위: 공개 PDF에서 판권면, 전체 목차, 서론, 1~11장의 본문을 열람했다. 전 페이지를 연속해서 정독한 것은 아니다. 전체 흐름은 목차와 서론의 장별 안내를 대조해 재구성했고, 아래에서 분석하는 논증과 사례는 해당 장의 본문 구간과 도판 캡션에서 확인했다. 각 장이 인용한 역사 자료와 작품 실물까지 모두 독립적으로 검증한 것은 아니다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))"
+        },
+        {
+          "title": "02 | 서론: 화면은 무엇을 보여주고, 무엇을 바꾸는가",
+          "body": "서론(7쪽)은 오늘날 화면이 많아졌다는 관찰에서 시작하지만, 그 변화를 영화관의 스크린이 휴대전화와 건물 외벽으로 복제된 결과로 설명하지 않는다. 이미지를 상영하는 표면이라는 뜻이 우세해지기 전에도 스크린은 열이나 바람을 막고, 공간을 나누고, 누군가를 시선에서 보호하는 것이었다. 편집자들이 강조하는 것은 이 옛 기능이 광학적 화면의 등장과 함께 사라지지 않았다는 점이다. 원문은 두 의미의 관계를 “the paradoxical coexistence of its two connotations”라고 부른다(9쪽). 예컨대 유리 뒤 영상이 거리에 보인다고 해서 유리가 안과 밖을 가르는 경계이기를 그만두는 것은 아니다. 영상을 볼 수 있는 사람과 안으로 들어갈 수 있는 사람이 다를 수도 있다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n이 때문에 제목은 단수의 ‘기원’이 아니라 복수의 ‘계보들’이다. 여기에 쓰인 계보학은 무엇이 최초의 화면이었는지 정하는 방법이 아니다. 한 용도로 쓰이던 표면이나 기술이 다른 목적에 편입되는 장면을 찾아, 그 변화를 가능하게 한 조건을 묻는 방법이다. 책의 실제 순서도 연대기가 아니다. 1부 *Becoming Screen*(1~2장)은 사물과 관행이 어떻게 스크린이 되는지, 2부 *Spaces*(3~5장)는 그것이 관객의 위치와 공간을 어떻게 바꾸는지, 3부 *Atmospheres*(6~8장)는 빛·안개·공기 같은 환경 조건이 어떻게 매체가 되는지, 4부 *Formats*(9~11장)는 무대의 경계·손짓·화면 방향 같은 형식이 그 관계를 어떻게 정하는지 묻는다. 마지막에 별도 결론 장은 없으며, 세로 화면을 다룬 11장이 마지막 논문이다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))"
+        },
+        {
+          "title": "03 | 1–2장: 방패·벽·창, 그리고 보호를 배분하는 제도",
+          "body": "1장 Francesco Casetti, *Primal Screens*(27쪽). 아테나의 방패, 부타데스의 딸이 연인의 그림자를 따라 그린 벽, 알베르티의 창은 영화의 세 가지 조상이 아니다. 방패 이야기는 반사상이 보는 사람의 위치와 행동을 바꾸면서도 방패의 보호 기능을 없애지 않는다는 점을 보여준다. 그림자 이야기에서는 얼굴이 빛을 막고, 벽이 그 결과를 받아들이며, 손이 잠깐 나타난 윤곽을 선으로 남긴다. 여기서 ‘차단하는 스크린’과 ‘받아들이는 스크린’은 서로 다른 위치에 있다. 알베르티의 창은 세상을 그대로 통과시키는 투명한 개구부처럼 보이지만, 격자와 베일을 쓰면 고정된 시점에서 장면을 나누고 옮겨 그리는 도구가 된다. 세 사례를 나란히 놓으면 ‘보여준다’는 말 아래 구분되어야 할 반사, 투사, 기록, 좌표화가 드러난다. 이 신화와 비유가 실제 발명사를 입증한다고 읽으면 장의 취지를 거꾸로 읽는 셈이다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n2장 Rüdiger Campe, *‘Schutz und Schirm’: Screening in German During Early Modern Times*(51쪽). 독일어에서 영화의 영사막은 *Filmleinwand*, 전자 영상 화면은 *Bildschirm*이라는 차이에서 출발한다. 캄페는 체들러의 백과사전에서 *Schirm*이 가리키던 창문 가리개, 사냥용 은폐물, 특별한 법적 보호의 권리 등을 대조한다. 특히 법적 보호는 상대를 가려주는 물체가 아니라, 누가 누구에게 어떤 조건으로 보호를 청하고 제공할 수 있는지 정하는 관계다. 보호를 베푼다는 이유만으로 상대에 대한 통치권이 자동으로 생기지는 않는다. 따라서 장의 결론은 ‘보호가 발전해 디스플레이가 됐다’가 아니다. 전자 화면을 알고 난 뒤 과거의 보호 관행을 새로 읽을 수는 있지만, 단어의 연속성이 장치나 제도의 연속성을 증명하지는 않는다. 1장이 사물의 기능 전환을 보여준다면, 2장은 그 전환을 닮은꼴이나 어원만으로 설명하지 못하게 제동을 건다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))"
+        },
+        {
+          "title": "04 | 3장: 미디어 파사드는 건물에 붙인 대형 TV가 아니다",
+          "body": "Craig Buckley, *Face and Screen: Toward a Genealogy of the Media Façade*(73쪽). 건물의 ‘얼굴’은 안과 밖을 구분하면서 건물의 성격을 거리에 드러낸다. 반면 인터페이스는 떨어져 있는 사람, 기계, 정보원을 연결한다. 미디어 파사드에는 이 두 기능이 공존한다. 버클리가 검토하는 오스카 니치케의 미실현 광고관 설계가 좋은 예다. 1934~1936년 입면도에는 얼굴 사진, 문자, 로고, 영화 이미지가 철제 격자 위에 공존한다. 건물 안에서 그래픽을 제작하고 겉에서 교체한다는 계획까지 포함해서 보면 외벽은 단순히 이미지를 매다는 자리가 아니다. 무엇을 어느 위치에 얼마나 오래 노출할지 운영하는 장치다. 전자 픽셀이 없는데도 이미지의 교체와 조합이 설계의 핵심이라는 점이 중요하다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n이 장은 전간기의 사례가 1960년대에 다시 읽힐 때 그 의미도 바뀌었다고 본다. 앞선 설계들이 뉴스와 광고를 새로운 건축 구조에 통합하려 했다면, 후대에는 상업 간판의 대중적 도상이 건축을 해석하는 근거가 될 수 있었다. 따라서 오늘날의 파사드를 향한 매끈한 발전사가 아니다. 장 말미에서 버클리는 폴 비릴리오의 비판도 일부 받아들이고 일부 거부한다. 원격 접속을 만드는 인터페이스와 내외부를 가르는 외벽은 실제로 다른 일을 한다. 그렇다고 화면을 매개로 한 만남을 직접 대면의 타락으로만 보면, 건물의 얼굴도 애초부터 도시의 만남을 매개해 왔다는 사실을 놓친다. 이 장의 강점은 외벽을 영상의 물리적 지지체로만 보지 않으면서도, 네트워크에 접속한다고 해서 외벽의 물리적 경계가 없어지지는 않는다고 설명하는 데 있다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))",
+          "image": "https://www.moma.org/media/W1siZiIsIjIyMTY4MiJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=4fb34c384c842886",
+          "caption": "원서 도판 3.12와 동일한 소장 작품의 MoMA 공식 이미지. Oscar Nitzchke, 《Maison de la Publicité Project, Paris, France (Elevation)》, 1934–36. MoMA 소장품 424.1976.2, Lily Auchincloss·Barbara Jakobson·Walter Randel 기증. 원서 디지털 이미지 권리 표기: The Museum of Modern Art / Licensed by SCALA / Art Resource, NY. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))",
+          "image_source": "https://www.moma.org/collection/works/608"
+        },
+        {
+          "title": "05 | 4장 집중 해설: LED가 데이터를 보여줄 때 사라지는 것",
+          "body": "Nanna Verhoeff, *Sensing Screens: From Surface to Situation*(115쪽). 토론토의 《In the Air Tonight》에서 옥상 기상관측소가 읽은 온도와 풍속은 LED 외벽의 푸른 파동으로 나타난다. 해시태그 게시물은 붉은 맥동을 만들고, 기부가 들어오면 외벽은 간헐적으로 흰색으로 바뀐다. 웹캠은 멀리 있는 참여자에게도 그 변화를 보여준다. 한 표면에 나타나지만 이 신호들은 같은 종류의 사실이 아니다. 기온과 바람은 센서가 측정한 값이고, 게시물은 플랫폼에서 일어난 행동이며, 기부는 또 다른 종류의 참여다. 푸른색을 보고 추위를 떠올릴 수는 있지만, 그 색이 노숙의 원인이나 규모를 측정한 것은 아니다. 베르후프의 핵심은 이런 차이를 지우지 않고도 작품이 서로 다른 장소와 경험을 연결해 관객의 주의를 바꿀 수 있다고 보는 데 있다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n그래서 이 장에서 장소는 작품을 설치하기 전에 완성된 배경이 아니다. 거리를 지나는 사람, 건물, 옥상의 센서, 원격 접속자가 서로의 행동에 영향을 줄 때 작품의 장소가 형성된다. 레픽 아나돌의 《Infinity Rooms》는 이 문제를 다른 방향에서 시험한다. 방 전체의 경계를 지각하기 어렵게 만들어 한 장의 스크린에 시선을 모으는 대신 관객이 자기 몸의 위치를 의식하게 한다. 《Virtual Depictions: San Francisco》에서는 유리 뒤 영상 벽이 모서리를 감싸며 거리에서 보인다. 데이터가 움직이는 추상 이미지로 표현되지만 눈금과 범례가 없어 관객이 그 화면을 보고 원래 수치를 읽어낼 수는 없다. 저자는 이 차이를 통해 두 종류의 성취를 구분할 수 있게 한다. 감각을 움직여 관객을 가까이 오게 하는 것과, 입력이 무엇이고 어떻게 처리되었는지 이해하게 하는 것은 별개의 일이다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n비판적으로 읽으면, 이 장이 설득력 있게 보여주는 것은 참여를 요청하는 형식이지 참여의 사회적 효과 자체는 아니다. 흰빛이 기부를 표시한다고 해서 지나가는 사람이 그 의미를 알아보았는지, 혹은 작품이 문제에 대한 이해를 바꾸었는지까지 입증되지는 않는다. 이 구분은 생성 영상에도 중요하다. 출력이 복잡하고 감각적으로 풍부하다는 사실만으로 그 배후의 데이터나 배열 규칙이 관객에게 전달되는 것은 아니다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))"
+        },
+        {
+          "title": "06 | 5–6장: 화면이 사라지는 느낌과, 대기가 보이는 그림",
+          "body": "5장 Ariel Rogers, *‘Taking the Plunge’: The New Immersive Screens*(135쪽). 출발점은 2016년 《Variety》의 VR 삽화다. 헤드셋을 쓴 사람들이 발아래가 픽셀로 무너지는 듯한 다이빙대 끝에 서 있다. 로저스가 주목하는 것은 ‘가상 세계로 뛰어든다’는 비유에 실제 몸과 공간의 감각이 이미 들어 있다는 점이다. 헤드셋을 쓰면 장치 자체는 의식에서 물러날 수 있지만, 머리의 움직임과 그에 따라 바뀌는 시야의 관계는 경험을 계속 조직한다. 한편으로 시야는 관객을 중심으로 배열되고, 다른 한편으로 보이는 경계는 극장의 고정 프레임처럼 한곳에 머물지 않는다. 이 장의 요점은 VR을 극장보다 더 강한 몰입으로 순위 매기는 데 있지 않다. 매체마다 관객의 몸, 화면의 경계, 주변 공간을 서로 다르게 엮는다는 것이다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n6장 Antonio Somaini, *The Atmospheric Screen: Turner, Hazlitt, Ruskin*(159쪽). 터너의 회화에서 안개와 빛은 이미 그려진 사물을 나중에 흐려 보이게 하는 효과에 그치지 않는다. 애초에 무엇이 얼마나 또렷하게 보일지를 정하는 조건이다. 소마이니는 헤이즐릿과 러스킨의 상반된 평가를 비교하며, 대기가 화면을 지배하는 이 회화를 무엇의 재현으로 볼 것인지 되묻는다. 《눈보라—항구 어귀의 증기선》이나 《비, 증기, 속도》에선 물체를 대기에서 깔끔히 분리하기 어렵고, 《레굴루스》에선 눈부심 자체가 관찰을 방해하면서 그림의 주제가 된다. 소마이니는 이 대목에서 조너선 크래리의 카메라 옵스큐라 논의를 직접 불러온다. 다만 여기서 더 붙드는 문제는 관찰자와 대상의 분리만이 아니라, 그 사이의 공기와 빛을 매체라고 부를 수 있느냐다. 5장이 물리적 화면이 의식에서 사라져도 하는 일을 묻는다면, 6장은 평소 의식하지 않던 대기가 회화 속에서 전면으로 나올 때의 효과를 묻는다. ([degruyterbrill.com](https://www.degruyterbrill.com/document/doi/10.1515/9789048543953-007/html?utm_source=openai))"
+        },
+        {
+          "title": "07 | 7장 집중 해설: 안개는 가리면서 드러낸다",
+          "body": "Yuriko Furuhata, *The Fog Medium: Visualizing and Engineering the Atmosphere*(187쪽). 중심 사례는 나카야 후지코가 1970년 오사카 엑스포 펩시 파빌리온에서 선보인 안개 조각이다. 후루하타는 이를 환등기나 확장영화의 후손으로만 읽지 않는다. 첫 번째 계보는 안개를 이용해 빛이나 공기의 움직임을 보이게 하는 실천이다. 앤서니 맥콜의 《Line Describing a Cone》에서는 공기 중에 떠 있는 입자 덕분에 투사광의 경로 자체가 조각처럼 보인다. 두 번째 계보는 기상 현상을 실험실과 야외에서 인공적으로 만들어 관찰하고 제어해 온 과학·공학의 실천이다. 파빌리온에서는 두 계보가 만난다. 건물의 윤곽은 안개에 가려지지만, 그 안개가 흩어지는 방식 때문에 공기의 흐름은 오히려 눈에 들어온다. 보이는 양이 단순히 줄어든 것이 아니라 보이는 대상이 바뀐 것이다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n이 장이 특히 좋은 이유는 그 시각적 발견을 작가의 발명담으로 끝내지 않기 때문이다. 후루하타는 미일 예술가·과학자·엔지니어의 협업을 냉전기의 문화 교류와 대기 연구에 놓고 읽는다. 또 실험실, 파빌리온, 지역 규모의 기상 개입을 비교하면서, 규모가 커지면 단순히 안개의 양만 달라지는 것이 아니라 작업의 제도적·정치적 조건도 달라진다고 강조한다. 말미에는 안개 생성 장치에서 파생된 증발 냉각 기술이 데이터센터의 열을 식히는 데 쓰인 사례가 나온다. 이때 디지털 ‘클라우드’와 물리적 구름의 연결은 수사적 유사성만이 아니라 장치가 다른 용도로 옮겨간 역사에 있다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n비판적으로는 세 층위를 구별해야 한다. 같은 재료나 장치를 썼다는 사실, 서로 연결된 기관이 기술을 개발했다는 사실, 그 결과물이 같은 정치적 목적을 가졌다는 주장은 서로 다르다. 안개 조각을 날씨 제어와 함께 읽는다고 해서 작품을 제어 기술의 부산물로 환원할 필요는 없다. 오히려 이 장의 가장 생산적인 질문은 ‘장치가 무엇을 통제했는가’와 ‘작품의 형태 중 무엇이 여전히 현장의 조건에 맡겨졌는가’를 분리해 묻는 데 있다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))"
+        },
+        {
+          "title": "08 | 8장: 이미지가 세계의 기록이면서 세계에 일어난 사건일 때",
+          "body": "John Durham Peters, *The Charge of a Light Barricade: Optics and Ballistics in the Ambiguous Being of Screens*(215쪽). 피터스는 세계의 이미지와 세계 안의 물질을 서로 배타적인 것으로 보지 않는다. 같은 장에 에저턴의 우유 방울 고속사진과 핵시대의 기록 사진을 나란히 놓는 이유는, 카메라가 눈에 보이는 장면을 그저 복사하는 것이 아니라 어떤 시간 구간을 잘라야 사건을 볼 수 있는지 정한다는 점을 드러내기 위해서다. 히로시마의 버섯구름 사진을 다룰 때도 구름의 가시성 자체에 머물지 않는다. 멀리서 촬영된 추상적인 형태가 사진을 대표 이미지로 만들면서도 지상의 피해를 시야에서 지운다는 점을 지적한다. 7장의 안개가 공기의 움직임을 보이게 한다면, 이 장의 구름은 동시에 어떤 현실을 가린다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n또 하나 흥미로운 대목은 텔레비전의 잡음이다. 화면에서 나타난 불규칙성이 의도적 간섭인지, 아니면 우연한 요동인지는 모양만 보고 단정할 수 없다. 피터스는 이 판별 문제를 노버트 위너와 냉전기의 신호 해석에 연결하고, 제임스 조이스와 블라디미르 나보코프의 문학을 통해 텔레비전 화면이 촉발하는 상상을 읽는다. 다만 문학적 비유와 장치의 개발사는 같은 종류의 증거가 아니다. 이 장은 아무 결함이나 정치적 징후로 읽으라는 주장보다, 우리가 ‘그저 노이즈’라고 분류하는 데에도 원인에 대한 가정이 들어 있다는 논점에서 가장 설득력 있다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))"
+        },
+        {
+          "title": "09 | 9–10장: 천이 없어도 성립하는 화면, 손으로 연출하는 화면",
+          "body": "9장 Gundula Kreuzer, *Flat Bayreuth: A Genealogy of Opera as Screened*(237쪽). 현대 오페라에 비디오가 들어와서야 무대가 스크린이 되었다는 설명을 뒤집는다. 바로크의 액자형 무대에는 처음부터 깊은 공간을 하나의 일관된 광경처럼 보이게 하면서 그것을 만드는 장비와 인력을 숨겨야 하는 문제가 있었다. 바이로이트 축제극장의 이중 프로시니엄, 어두운 객석, 아래로 내려가 가려진 오케스트라 피트는 관객에게 보이고 들리는 것과 그 효과를 실제로 만드는 공간을 분리한다. 이때 무대와 객석 사이의 ‘보이지 않는 막’은 상시 설치된 투사막이 아니라, 무대의 깊이와 소리의 출처를 하나의 경험으로 묶는 경계다. 따라서 제목의 ‘평면’은 입체가 사라졌다는 말이 아니다. 서로 다른 깊이에 놓인 요소를 관객이 하나의 장면으로 받아들이도록 조직했다는 뜻이다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n10장 Ruggero Eugeni, *Imaginary Screens: The Hypnotic Gesture and Early Film*(269쪽). 알리스 기의 《Chez le Magnétiseur》와 조르주 멜리에스의 《L’Antre des Esprits》 같은 자료를 바탕으로 초기영화 속 최면 손짓을 읽는다. 유제니는 손가락으로 보이지 않는 힘을 보낸다고 상상한 몸짓과, 피시술자의 눈앞을 반복해서 가로지르는 손짓을 구분한다. 후자의 손은 바깥 시야를 차단하고 내적인 이미지가 출현할 자리를 만드는 표면처럼 연출된다. 관객은 그 장면을 실제 영사막에서 보기 때문에, 영화 속 손짓은 관객 자신에게 이미지가 나타나는 조건을 비유하는 장치가 된다. 초기 관객이 문자 그대로 최면에 걸렸다는 말은 아니다. 9장이 관객의 자리에서 지각되는 건축적 경계를 분석한다면, 10장은 영화가 자신의 상영 조건을 화면 안의 몸짓으로 상상하는 방식을 분석한다. ([publicatt.unicatt.it](https://publicatt.unicatt.it/retrieve/e309db6d-e054-0599-e053-3705fe0a55db/2019_Imaginary_Screens_Article_%2B_Cover.pdf#page=1))"
+        },
+        {
+          "title": "10 | 11장 집중 해설: 세로 화면은 가로 영상의 잘린 버전이 아니다",
+          "body": "Noam M. Elcott, *Material. Human. Divine. Notes on the Vertical Screen*(293쪽). 엘콧은 세로 화면을 스마트폰에서 갑자기 유행한 규격으로 보지 않고, 서로 겹칠 수 있는 세 가지 계보로 읽는다. ‘물질적’ 계보에서는 영사기를 통과하는 필름 스트립의 방향과 극장 화면의 가로 방향이 반드시 같지 않다는 점이 중요하다. 타시타 딘은 테이트 모던 터빈홀의 《FILM》(2011)에서 가로로 늘리는 데 쓰던 아나모픽 렌즈를 90도 돌려 세로로 긴 공간에 맞는 작업을 구상했다. 폴 샤리츠의 《Frozen Film Frame》 계열은 필름 스트립을 물체로 전시해, 평소 스크린의 이미지에 가려지는 물질적 지지체를 전면에 놓는다. 두 사례는 화면비가 이미지 파일의 속성에 그치지 않고, 영사 장치와 전시 건축이 함께 정하는 형식임을 보여준다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n‘인간적’ 계보에서 세로 형식은 얼굴이나 직립한 몸을 두드러지게 한다. 그러나 엘콧의 관심은 세로가 인물의 크기에 잘 맞는다는 데서 멈추지 않는다. 그는 가로 프레임이 사건이 벌어질 무대를 펼쳐 보이는 방식과, 세로 프레임이 관객 앞에 어떤 존재가 당장 나타난 듯한 효과를 내는 방식을 대조한다. ‘신성한’ 계보에서는 인물이 없어도 빛의 수직성이 강한 현존감을 만들 수 있다. 고딕 스테인드글라스, 앤서니 맥콜의 수직적인 빛 작업, 토머스 윌프레드의 루미아가 이 대목에서 만난다. 같은 세로 비율도 필름을 의식시키거나, 몸을 마주하게 하거나, 출처가 쉽게 파악되지 않는 빛을 경험하게 할 수 있는 셈이다. 이 세 가지는 화면비가 의미를 자동 결정한다는 법칙이 아니라, 형식의 효과를 비교하기 위한 역사적 유형이다. ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n표지와 본문 도판 11.11에 쓰인 윌프레드의 《Opus 161》은 이 점을 시간의 문제로 확장해서 읽기 좋다. 작품의 한 주기는 1년 315일 12시간이므로, 이미지가 다시 돌아올 규칙이 있다는 사실과 관객이 그 반복을 지각할 수 있다는 사실은 별개다. 관객에게 매번 다르게 보인다고 해서 생성 과정이 무작위라는 뜻은 아니다. 아래 이미지는 같은 작품의 스미스소니언 공개 스틸이며, 원서 표지나 도판 11.11의 파일 자체는 아니다. 원서는 작품 연도를 1966년, 스미스소니언은 1965년으로 표기한다. ([uplopen.com](https://uplopen.com/books/1605/files/eda6e8a5-d50f-40ed-a934-a80841ea9067.pdf#page=3))",
+          "image": "https://d3ec1vt3scx7rr.cloudfront.net/files/styles/ui_small/public/images/2017-09/Untitled_Opus%20161_COMP%205.jpg?itok=ITpdz1iz",
+          "caption": "Thomas Wilfred, 《Untitled, Op. 161》. Smithsonian American Art Museum 전시 페이지가 공개한 컬러 스틸. Carol and Eugene Epstein Collection. 같은 작품의 홍보 이미지 사진 크레디트: Rebecca Vera-Martinez. 원서 표지나 흑백 도판의 복제본은 아니다. ([americanart.si.edu](https://americanart.si.edu/exhibitions/lumia))",
+          "image_source": "https://americanart.si.edu/exhibitions/lumia"
+        },
+        {
+          "title": "11 | 책의 한계와 작업에 옮길 한 가지 실험",
+          "body": "가장 큰 강점은 같은 표면이 보여주고, 가리고, 공간을 나눈다는 사실을 구체적인 사례로 판별할 언어를 준다는 점이다. 반대로 환경에 영향을 주는 모든 것을 스크린이라고 부르기 시작하면 개념은 힘을 잃는다. 편집자들도 서론에서 그 무제한 확장을 거부한다. 이 책을 읽을 때는 ‘무엇이 스크린인가’보다 ‘무엇이 통과하고 무엇이 걸러지는가, 그 차이가 누구의 위치를 바꾸는가’를 기준으로 삼는 편이 좋다. 또한 이 책에서 우발성은 주로 기술과 용도가 역사적으로 만나는 방식에 관한 말이다. 난수의 통계나 LED 픽셀 구동, 조이트로프의 운동 지각을 배우는 교본으로는 범위가 맞지 않는다. ([degruyterbrill.com](https://www.degruyterbrill.com/document/doi/10.1515/9789048543953/pdf#page=16))\n\n작업 적용: 같은 유약 표면 영상과 같은 AI 배열을 평면 LED와 실제 도자 표면 위 투사에 각각 제시해 보라. 첫 비교에서는 배열 순서를 고정하고 관객의 이동에 따라 반사·곡률·가림이 만드는 차이만 본다. 두 번째에는 표면을 고정하고 배열 순서만 바꾼다. 그러면 관객이 느낀 우연성이 소성의 흔적, 디지털 순서, 관람 위치 중 어디에서 비롯됐는지 구분해서 설명할 수 있다. 이 실험은 책의 사례가 아니라 1·4·7장의 질문을 작업에 옮긴 제안이다."
+        },
+        {
+          "title": "12 | 원문·출판사·공식 표지 링크",
+          "body": "공개 원문 PDF(U P L Open, 목차 5쪽부터): https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=5 ([uplopen.com](https://uplopen.com/books/1605/files/5ec1d335-f967-486d-91c7-ca8a37f68849.pdf#page=9))\n\n장별 원문과 안정 식별자(JSTOR, Amsterdam University Press 공개판): https://www.jstor.org/stable/j.ctvs32t6s ([jstor.org](https://www.jstor.org/content/oa_book_edited/j.ctvs32t6s))\n\n공식 출판사 도서 페이지(Routledge, ISBN 9789463729000): https://www.routledge.com/Screen-Genealogies-From-Optical-Device-to-Environmental-Medium/Buckley-Campe/p/book/9789463729000 ([routledge.com](https://www.routledge.com/Screen-Genealogies-From-Optical-Device-to-Environmental-Medium/Buckley-Campe/p/book/9789463729000?utm_source=openai))\n\n원서 표지가 실린 Amsterdam University Press 공식 홍보 PDF: https://assets.ctfassets.net/4wrp2um278k7/x0sVSX2K5NLUjNJOFgMjY/125c758358b875f85af4f26c077577a2/Screen_Genealogies_Book_Flyer_2019.pdf#page=1 — 표지 도판은 토머스 윌프레드의 《Opus 161》(원서 표기 1966), 사진 Rebecca Vera-Martinez, Carol and Eugene Epstein Collection, 표지 디자인 Suzan Beijer. 이 주소는 독립 표지 이미지 파일이 아니라 출판사가 공개한 홍보 PDF다. ([assets.ctfassets.net](https://assets.ctfassets.net/4wrp2um278k7/x0sVSX2K5NLUjNJOFgMjY/125c758358b875f85af4f26c077577a2/Screen_Genealogies_Book_Flyer_2019.pdf?utm_source=openai#page=1))"
+        }
+      ],
+      "presentation": "cards",
+      "content_revision": 1,
+      "original_url": "https://www.routledge.com/Screen-Genealogies-From-Optical-Device-to-Environmental-Medium/Buckley-Campe/p/book/9789463729000",
+      "original_label": "책 원문·소개"
+    },
+    {
+      "id": "news-2026-12-11-01",
+      "type": "news",
+      "date": "2026-12-11",
+      "title": "다타랜드 《Plus Ultra》: AI로 움직임을 만드는 일과 오래된 영상을 복원하는 일",
+      "summary": "첫 레지던시를 다룬 조리 핀켈의 비평은 무작위 상영, 무성영화 복원, 실시간 작곡을 비교하며 AI가 작품마다 다른 역할을 한다고 짚는다.",
+      "source": "https://www.theartnewspaper.com/2026/12/10/dataland-artists-in-residence-exhibition-plus-ultra-artificial-intelligence",
+      "published_date": "2026-12-10",
+      "sections": [
+        {
+          "title": "보도와 전시 일정",
+          "body": "《더 아트 뉴스페이퍼》에 12월 10일 실린 글은 개막 속보가 아니라 조리 핀켈의 전시 비평이다. 다타랜드와 구글 아트 앤 컬처는 6개월 레지던시에 지원자 500여 명 가운데 네 명을 선정했다. 결과전은 로스앤젤레스 더 그랜드 LA의 임시 전시 공간에서 2026년 12월 2일부터 2027년 3월 15일까지 열린다. 핀켈은 네 작업에 공통된 AI 미학을 찾기보다, 작가마다 무엇을 기술에 맡겼는지 비교한다. ([theartnewspaper.com](https://www.theartnewspaper.com/2026/12/10/dataland-artists-in-residence-exhibition-plus-ultra-artificial-intelligence))"
+        },
+        {
+          "title": "생성과 무작위 선택은 다른 단계다",
+          "body": "페니 슬링어는 오랫동안 제작한 사진과 콜라주를 바탕으로 64개의 다키니 형상을 움직이는 영상으로 만들었다. 핀켈에 따르면 관객은 그중 무작위로 선택된 형상과 마주한다. 여기서 AI를 사용해 형상의 움직임을 만드는 과정과, 이미 만들어진 영상 중 무엇을 보여줄지 고르는 과정은 구별된다. 반면 마야 맨의 노래방 형식 설치에서는 수집한 대중가요 가사와 함께 들리는 음악이 AI 모델을 통해 실시간으로 생성된다. ([theartnewspaper.com](https://www.theartnewspaper.com/2026/12/10/dataland-artists-in-residence-exhibition-plus-ultra-artificial-intelligence))"
+        },
+        {
+          "title": "손상은 제거할 결함인가, 보존할 기록인가",
+          "body": "제스 스타른스의 《Picture Palace》는 아카이브 무성영화와 AI로 복원한 영상을 단일 채널 투사로 나란히 보여준다. 다타랜드 설명에 따르면 필름은 집을 정리하던 중 우연히 발견됐고, 설치에는 관객이 초기 상영의 해설자처럼 읽어볼 수 있는 대본도 있다. 해석: 긁힘을 지우는 일과 사라진 화면을 새로 채우는 일은 같지 않다. 전자는 필름이 겪은 시간을 덜 보이게 할 수 있고, 후자는 실제로 남아 있는 기록과 복원자가 추정한 장면의 경계를 흐릴 수 있다. ([dataland.art](https://www.dataland.art/blog/announcing-plus-ultra-datalands-ai-artist-residency-exhibition))",
+          "image": "https://storage.googleapis.com/dataland-static/original_images/Work_Jess_Starns.jpg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=133009400086-compute%40developer.gserviceaccount.com%2F20261211%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261211T130630Z&X-Goog-Expires=172800&X-Goog-Signature=23e95cdc6fd86fed42c4ea060fe970a4211056a1d4087b21b1814b648af415b41b2c021cd72749a7e858086ac0bd1aded0a5410c29b2bd6bd74866017b4044bdd1f457c7e0774b4a632aac29f4cf5c0afbedc88200ef972b0da4804fb54c5091b108c80bf629291752070ad7ff6bda839b08a4abdfeeaff652540321a72a9c227fdb9a4f3079e6b15c967e2912d85b04fda08290be67274e8fd1e8c15c331066214ce74b582f116222d8e66dbfc339f8fa39f400f7e3fb3f21c758a38b5d1130ad9d596dd898b23957bc6665eb79a6ac0944980bc6f0cef097944604b41d1f540a774c2c701facc0cd429bdcbe0e1c300f3aeda87a73edede7de2b89c04ff5b7&X-Goog-SignedHeaders=host",
+          "caption": "제스 스타른스, 《Picture Palace》(2026). 손상된 무성영화 프레임과 AI를 활용해 복원한 버전의 비교 이미지. 다타랜드 공개 자료이며, 이미지 주소는 만료될 수 있다.",
+          "image_source": "https://www.dataland.art/blog/announcing-plus-ultra-datalands-ai-artist-residency-exhibition"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-11-02",
+      "type": "news",
+      "date": "2026-12-11",
+      "title": "뮌헨 피나코테크 데어 모데르네, 인터넷 춤을 여덟 채널로 편집한 《Universal Tongue》 공개",
+      "summary": "아누크 크라위토프의 신소장작이 온라인 춤 영상을 한 사람의 피드가 아닌 여러 화면에 걸친 공동의 리듬으로 재배열한다.",
+      "source": "https://artclub.wtf/post/anouk-kruithof-universal-tongue-pinakothek",
+      "published_date": "2026-12-10",
+      "sections": [
+        {
+          "title": "신작 발표가 아니라 신소장작의 첫 공개",
+          "body": "ARTCLUB의 12월 10일 기사는 뮌헨 피나코테크 데어 모데르네의 소장품전 《Can You Imagine? Part III》를 예고했다. 개막 행사는 2026년 12월 10일로 예고됐고, 미술관이 공지한 정규 전시 기간은 2026년 12월 11일부터 2029년 12월 31일까지다. 새로 소장한 8채널 영상은 동관 27·28실에서 춤을 주제로 한 전시실과 함께 소개된다. 작품 자체는 2018년 암스테르담에서 처음 선보인 프로젝트다. ([artclub.wtf](https://artclub.wtf/post/anouk-kruithof-universal-tongue-pinakothek))"
+        },
+        {
+          "title": "수집한 250시간과 관객이 보는 4시간",
+          "body": "작가에 따르면 52명의 연구자가 유튜브·페이스북·인스타그램에서 영상 8,800편, 약 250시간 분량을 수집했다. 설치는 이 가운데 총 32시간 분량을 여덟 화면에 나눠 채널당 4시간의 반복 영상으로 제시한다. 편집에는 춤의 리듬과 등장 인원수가 쓰였고, 원본에서 가져온 음악을 재편집한 공통 사운드트랙이 화면을 잇는다. 핵심은 AI 생성이 아니라 이미 유통되던 영상의 수집, 선별, 동시 배치다. ([universaltongue.com](https://www.universaltongue.com/about?utm_source=openai))",
+          "image": "https://anoukkruithof.com/wp-content/uploads/2021/07/16-Kunsthall-Rotterdam-1024x723.jpg",
+          "caption": "아누크 크라위토프, 《Universal Tongue》의 2024년 쿤스트할 로테르담 설치 전경. 작가 공식 사이트 공개 사진으로, 이번 뮌헨 전시 전경은 아니다.",
+          "image_source": "https://anoukkruithof.com/?portfolio=universal-tongue2018-2022"
+        },
+        {
+          "title": "보편적 리듬이라는 주장과 검색의 편향",
+          "body": "포를린던 미술관의 설명을 인용한 기사에 따르면, 연구자들이 서로 다른 지역에서 같은 검색어를 입력했을 때 다른 결과가 나왔다. 해석: 여러 화면에서 비슷한 몸짓을 나란히 보는 경험은 춤의 공통성을 드러낼 수 있지만, 애초에 검색에 잡히지 않은 춤까지 대표하지는 않는다. 또한 확인한 자료가 명시하는 것은 영상 채널 수와 배열 방식이다. 뮌헨 설치가 직시형 LED인지, 다른 디스플레이를 썼는지는 이 자료만으로 판단할 수 없다. ([voorlinden.nl](https://www.voorlinden.nl/exhibition/anouk-kruithof-universal-tongue-2/?lang=en))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-11-03",
+      "type": "news",
+      "date": "2026-12-11",
+      "title": "서울 백아스튜디오 29인전, 같은 흙에서 출발해 다른 형태를 빚다",
+      "summary": "아트플렉스는 도예 단체전 《백아, 저마다 피는》을 12월 12일부터 서울 피시스 아카이브에서 연다고 발표했다.",
+      "source": "https://www.newswire.co.kr/newsRead.php?no=1049170",
+      "published_date": "2026-12-10",
+      "sections": [
+        {
+          "title": "주최 측이 공개한 일정과 참여 규모",
+          "body": "이 소식의 원문은 독립 취재 기사가 아니라 공동 주최·주관사 아트플렉스가 12월 10일 14시 15분에 배포한 보도자료다. 한지웅이 기획하고 이경환을 포함한 백아스튜디오 작가 29명이 참여한다. 발표된 일정은 2026년 12월 12일부터 20일까지이며, 서울 마포구 피시스 아카이브에서 무료로 열린다. 12월 14일은 휴관으로 공지됐다. 브리핑 기준일인 12월 11일에는 아직 개막 전이다. ([newswire.co.kr](https://www.newswire.co.kr/newsRead.php?no=1049170&utm_source=openai))",
+          "image": "https://file.newswire.co.kr/data/datafile2/thumb_640/2026/12/31017998_20261210110136_8543822925.png",
+          "caption": "《백아, 저마다 피는》 공식 포스터. 물레에서 흙을 빚는 장면과 전시 일정이 담겨 있다. 아트플렉스 제공.",
+          "image_source": "https://www.newswire.co.kr/newsRead.php?no=1049170"
+        },
+        {
+          "title": "공통 재료가 같다고 제작 과정까지 같은 것은 아니다",
+          "body": "기획 측은 ‘같은 흙, 다른 시선’을 전시의 출발점으로 제시한다. 참여자들은 흙을 만지면서 무엇을 좋아하게 되었는지라는 공통 질문에서 시작하고, 보도자료는 기다림, 반복, 작은 실패, 불완전함을 그 과정에서 발견한 경험으로 소개한다. 해석: 이 전시는 같은 결과를 반복해서 보여주기보다, 공통 재료와 질문 아래에서도 작업자의 판단과 몸의 습관에 따라 다른 결과가 나올 수 있다는 점에 주목하게 한다. ([newswire.co.kr](https://www.newswire.co.kr/newsRead.php?no=1049170))"
+        },
+        {
+          "title": "불완전함을 받아들이는 태도와 유약의 우연성은 구별해야 한다",
+          "body": "공개 자료에는 개별 작품의 유약 조성, 소성 조건, 표면 변화 기록이 제시되지 않았다. 따라서 전시가 유약의 우연성을 실험했다거나 특정 표면 효과를 의도적으로 설계했다고 볼 근거는 없다. 해석상 확인할 만한 쟁점은 기획이 말하는 불완전함이 실제 작품에서 재료가 남긴 흔적으로 드러나는지, 아니면 완성 단계에서 작가가 선택한 형태나 질감을 가리키는지다. 둘의 차이는 전시 소개만으로 판단하기 어렵다. ([newswire.co.kr](https://www.newswire.co.kr/newsRead.php?no=1049170&utm_source=openai))"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-12-11-04",
+      "type": "news",
+      "date": "2026-12-11",
+      "title": "알렉스 다 코르테, 마리솔의 조각을 장편 스톱모션 오페라로 옮기다",
+      "summary": "버펄로 AKG에서 세계 초연되는 《The Party》는 1960년대 군상 조각에 움직임과 목소리를 부여한 90분 영상 설치다.",
+      "source": "https://ink.com/en/articles/691063/1965-sculpture-transformed-opera",
+      "published_date": "2026-12-09",
+      "sections": [
+        {
+          "title": "기사 날짜와 세계 초연 일정",
+          "body": "INK는 12월 9일 알렉스 다 코르테의 《The Party》를 소개했다. 버펄로 AKG 미술관의 공식 일정에 따르면 세계 초연 전시는 2026년 12월 11일부터 2027년 5월 3일까지다. 6년에 걸쳐 제작한 90분 분량의 컬러·사운드 영상은 작가가 설계한 전시 구조물과 함께 제시된다. 버펄로 AKG와 필라델피아 미술관의 공동 기획이며, 버펄로 전시의 큐레이터는 캐슬린 채피다. ([ink.com](https://ink.com/en/articles/691063/1965-sculpture-transformed-opera))",
+          "image": "https://buffaloakg.org/sites/default/files/styles/728w/public/2026-10/promo_05.jpg?itok=nUtA2tx8",
+          "caption": "알렉스 다 코르테, 《The Party》(2026) 스틸. 저택 실내에 모인 인물들의 모습. 작가 제공, 버펄로 AKG 미술관 공개.",
+          "image_source": "https://buffaloakg.org/art/exhibitions/alex-da-corte-party"
+        },
+        {
+          "title": "조각의 재현과 인물의 재해석",
+          "body": "출발점은 팝아트 작가 마리솔이 1965~1966년에 만든 동명의 군상 설치다. 다 코르테는 조각을 원래 크기의 3분의 1로 재제작하면서 마리솔이 쓴 재료를 구하려 했고, 인물의 행동과 감정을 표현하기 위해 자기 얼굴을 여러 형태로 본떴다. 동시에 등장인물에 베네수엘라 출신 이모·고모 등 자신의 가족을 투영했다. 따라서 외형과 재료를 공들여 재현한 부분과, 새로운 관계와 서사를 부여한 부분을 나누어 볼 수 있다. ([ink.com](https://ink.com/en/articles/691063/1965-sculpture-transformed-opera))"
+        },
+        {
+          "title": "조각의 동시성을 영상의 순서로 바꾸는 일",
+          "body": "오페라에서 열두 여성은 1년에 단 하루 빛이 돌아오는 세계의 저택에 모인다. 오스틴 피셔가 다 코르테와 협업해 음악을 만들었고, 노래는 주로 스페인어로 불린다. 해석: 군상 조각 앞에서는 관객이 인물들을 살피는 순서를 고르지만, 스톱모션과 오페라에서는 편집과 음악이 어떤 표정에 언제 주목할지 이끈다. 이 각색에서 새로 생긴 것은 움직임과 목소리만이 아니라 관객이 인물들을 만나는 순서다. ([buffaloakg.org](https://buffaloakg.org/art/exhibitions/alex-da-corte-party))"
+        }
+      ]
+    },
+    {
+      "id": "theory-2026-12-11",
+      "type": "news",
+      "date": "2026-12-11",
+      "title": "프리더 나케의 알고리즘 예술: 우연이 일어날 범위를 설계하기",
+      "summary": "생성 작품을 이해하려면 최종 이미지뿐 아니라 무엇을 고정하고, 어떤 선택을 확률에 맡기고, 결과를 어떻게 보여주는지 살펴야 한다.",
+      "source": "https://leonardo.info/node/21099",
+      "sections": [
+        {
+          "title": "쉬운 정의: 그림 한 장 대신 그림이 나오는 절차를 정한다",
+          "body": "알고리즘 예술에서 작가는 결과를 한 획씩 정하는 대신, 결과를 만들어내는 실행 가능한 절차를 설계한다. 예를 들어 선이 움직일 수 있는 방향은 네 가지로 제한하되, 어느 쪽으로 얼마나 이동할지는 확률적으로 정하게 할 수 있다. 나케에게 정밀한 명세와 뜻밖의 결과는 모순이 아니다. 규칙이 분명하면 결과가 하나로 고정되지 않더라도 무엇이 달라질 수 있었는지, 그 변화가 어떤 제약 안에서 생겼는지 설명할 수 있다. ([leonardo.info](https://leonardo.info/node/21099))"
+        },
+        {
+          "title": "주요 저작: 화면에 보이는 것과 계산되는 것은 같지 않다",
+          "body": "수학을 공부하고 막스 벤제의 강의를 들은 나케는 초기 컴퓨터 드로잉에서 출발해, 1974년 저서 《Ästhetik als Informationsverarbeitung》에서 미학과 정보처리의 관계를 다뤘다. 2014년 《Leonardo》에 실린 〈Algorithmic Art〉에서는 알고리즘 예술을 자동 실행할 수 있는 개념적 작업으로 설명한다. 후속 글의 표면과 하부 구조라는 구분을 빌리면, 관객이 보는 선은 표면이고 그 선의 방향·길이·배치를 계산하게 하는 명세는 하부 구조다. 보이는 형식만으로 그 명세를 전부 읽을 수는 없다. ([zkm.de](https://zkm.de/en/persons/frieder-nake?utm_source=openai))"
+        },
+        {
+          "title": "작품 사례: 같은 프로그램에서 허용 방향과 거리의 제약을 바꾸기",
+          "body": "나케는 1965년 전후의 다각선 드로잉을 돌아보며, 같은 프로그램으로도 선분이 나아갈 방향과 길이의 허용 범위를 바꿔 서로 다른 구성을 만들 수 있었다고 설명한다. 초기 두 실험에서는 수평과 수직을 번갈아 사용했지만, 세 번째에는 여덟 방향을 허용하고 거리 선택의 폭도 넓혔다. 해석: 결과의 차이는 난수 자체만으로 설명되지 않는다. 어떤 변화는 허용하고 어떤 변화는 금지할지 정하는 일이 화면의 형태를 좌우한다. ([dam.org](https://dam.org/museum/wp-content/uploads/2020/10/DAM-Nake-ThreeDrawings.pdf#page=8))",
+          "image": "https://dam.org/museum/wp-content/uploads/2020/09/Nake1965AchsenparallelerPolygonzug.png.jpg",
+          "caption": "프리더 나케, 《Achsenparalleler Polygonzug》(1965). 수평·수직 선분이 겹치는 초기 알고리즘 드로잉. 작품: 프리더 나케, 이미지 공개: DAM Museum.",
+          "image_source": "https://dam.org/museum/artists_ui/artists/nake-frieder/"
+        },
+        {
+          "title": "비판과 한계: 매번 다르다고 모두 같은 종류의 우연은 아니다",
+          "body": "나케는 2014년 글에서 인간 작가를 결정권자로, 컴퓨터를 절차의 실행자로 본다. 작가가 규칙을 직접 짠 플로터 작업에는 명료한 설명이지만, 학습 데이터와 외부 모델, 인터페이스가 결과에 관여하는 생성 AI에 그대로 적용하면 결정이 어디서 내려졌는지 놓칠 수 있다. 이 브리핑의 해석으로는 코드가 정한 확률적 선택, 제작자가 다 파악하지 못한 물질 조건에서 생기는 표면 변화, 관객이 어느 순간 화면을 보았는지에 따른 우연한 만남을 구분하는 편이 더 정확하다. ([leonardo.info](https://leonardo.info/node/21099))"
+        },
+        {
+          "title": "짧은 적용: 표면의 변화와 배열의 변화를 따로 기록하기",
+          "body": "적용 제안: 같은 도자 표면 사진 묶음을 두고, 촬영 순서대로 재생한 버전과 정해 둔 규칙에 따라 재배열한 버전을 비교해 보자. 조이트로프와 LED 화면으로 옮길 때도 먼저 이미지 순서를 고정하면, 유약 표면에 이미 있던 차이와 재생 장치에서 다르게 느껴지는 움직임을 따로 관찰할 수 있다. 이는 장치의 효과를 미리 단정하는 설명이 아니라, 나케처럼 한 번에 무엇을 바꿀지 정해 두자는 실험 제안이다. ([leonardo.info](https://leonardo.info/node/21099))"
+        }
+      ]
     }
   ]
 }
